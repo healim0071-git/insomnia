@@ -1,0 +1,477 @@
+{{/* Canonical URL & SEO / AEO / GEO Meta Tags */}}
+<link rel="canonical" href="{{ with .Params.canonical }}{{ . }}{{ else }}https://healim-insomnia.com{{ .RelPermalink }}{{ end }}" />
+
+{{/* Primary Meta Tags for Google, Naver, and Generative AI (GEO/AEO) */}}
+<meta name="keywords" content="{{ with .Params.keywords }}{{ if reflect.IsSlice . }}{{ delimit . ", " }}{{ else }}{{ . }}{{ end }}{{ else }}불면증, 불면증한의원, 불면증치료, 만성불면증, 입면장애, 수면유지장애, 조기각성, 새벽각성, 수면제감약, 수면장애한의원, 갱년기불면증, 교감신경항진 불면증, 불면증 인지행동치료, 수면클리닉, 해아림한의원{{ end }}" />
+<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}입면장애, 수면유지장애, 조기각성, 만성 불면증, 갱년기 불면증, 수면제 의존 고민 등 다양한 수면장애를 16년 임상 노하우와 객관적 뇌파·HRV 정밀 검사, 1:1 맞춤 한방 치료로 다스립니다. 전국 16개 지점 해아림한의원.{{ end }}" />
+<meta name="author" content="해아림한의원 의료진 (한방신경정신과 전문의·한의학 박사)" />
+<meta name="subject" content="불면증 한방 치료 및 정밀 수면·뇌기능 진단" />
+<meta name="coverage" content="전국" />
+<meta name="distribution" content="Global" />
+<meta name="rating" content="General" />
+{{- if or .Params.private (eq .Params.robots "noindex, nofollow") (in .RelPermalink "/admin/") (in .RelPermalink "/login/") (in .RelPermalink "/register/") (in .RelPermalink "/site_join_type_choice/") -}}
+<meta name="robots" content="noindex, nofollow" />
+{{- else -}}
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+{{- end -}}
+
+{{/* Open Graph / Facebook / Naver / Kakao */}}
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}" />
+<meta property="og:site_name" content="해아림한의원 불면증클리닉" />
+<meta property="og:title" content="{{ with .Title }}{{ . }} | 해아림한의원 불면증클리닉{{ else }}불면증 치료 | 해아림한의원{{ end }}" />
+<meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}잠들기 어려운 입면장애, 자주 깨는 수면유지장애, 새벽 조기각성, 만성 불면증. 16년 임상 노하우의 해아림한의원 불면증클리닉에서 정밀 검사와 1:1 맞춤 한방 치료로 자연스러운 숙면 리듬을 되찾으세요.{{ end }}" />
+<meta property="og:url" content="{{ with .Params.canonical }}{{ . }}{{ else }}https://healim-insomnia.com{{ .RelPermalink }}{{ end }}" />
+<meta property="og:image" content="https://healim-insomnia.com/media/sharing.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="해아림한의원 불면증 치료 클리닉" />
+
+{{/* Twitter Card */}}
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="{{ with .Title }}{{ . }} | 해아림한의원 불면증클리닉{{ else }}불면증 치료 | 해아림한의원{{ end }}" />
+<meta name="twitter:description" content="{{ with .Description }}{{ . }}{{ else }}입면장애, 수면유지장애, 조기각성, 만성 불면증. 16년 임상 노하우의 해아림한의원 불면증클리닉.{{ end }}" />
+<meta name="twitter:image" content="https://healim-insomnia.com/media/sharing.jpg" />
+
+{{/* Fonts Preconnect, Pretendard Dynamic Subset & Favicon */}}
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png" />
+
+{{/* ═══════════════════════════════════════════════════════════════════════
+   JSON-LD Structured Data (Comprehensive GEO, AEO, and Google/Naver SEO)
+   Fully Connected Schema.org Knowledge Graph — Healim Insomnia Clinic
+   ═══════════════════════════════════════════════════════════════════════ */}}
+{{- $currentUrl := printf "https://healim-insomnia.com%s" .RelPermalink -}}
+{{- with .Params.canonical -}}
+  {{- $currentUrl = . -}}
+{{- end -}}
+
+{{- $pageTitle := "불면증 치료 | 해아림한의원" -}}
+{{- with .Title -}}
+  {{- $pageTitle = printf "%s | 해아림한의원 불면증클리닉" . -}}
+{{- end -}}
+
+{{- $pageDesc := "입면장애, 수면유지장애, 조기각성, 만성 불면증, 갱년기 불면증 등 다양한 수면장애를 16년 임상 노하우와 객관적 뇌파·HRV 정밀 검사, 1:1 맞춤 한방 치료로 다스립니다. 전국 16개 지점 해아림한의원." -}}
+{{- with .Description -}}
+  {{- $pageDesc = . -}}
+{{- end -}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://healim-insomnia.com/#website",
+      "url": "https://healim-insomnia.com/",
+      "name": "해아림한의원 불면증클리닉",
+      "alternateName": [
+        "해아림한의원",
+        "해아림 불면증클리닉",
+        "해아림 수면장애 클리닉",
+        "Healim Insomnia Clinic"
+      ],
+      "description": "입면장애, 수면유지장애, 조기각성, 만성 불면증 등 다양한 수면장애를 16년 임상 노하우와 객관적 뇌파·HRV 정밀 검사, 1:1 맞춤 한방 치료로 다스립니다. 전국 16개 지점 해아림한의원.",
+      "inLanguage": "ko-KR",
+      "publisher": {
+        "@id": "https://healim-insomnia.com/#clinic"
+      },
+      "about": {
+        "@id": "https://healim-insomnia.com/insomnia-overview/#condition"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://healim-insomnia.com/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": ["WebPage", "MedicalWebPage"],
+      "@id": "{{ $currentUrl }}#webpage",
+      "url": {{ $currentUrl | jsonify | safeJS }},
+      "name": {{ $pageTitle | jsonify | safeJS }},
+      "description": {{ $pageDesc | jsonify | safeJS }},
+      "inLanguage": "ko-KR",
+      "isPartOf": {
+        "@id": "https://healim-insomnia.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "{{ $currentUrl }}#breadcrumb"
+      },
+      "about": [
+        {
+          "@id": "https://healim-insomnia.com/insomnia-overview/#condition"
+        }
+      ],
+      "mainEntity": {
+        "@id": "https://healim-insomnia.com/#clinic"
+      },
+      "publisher": {
+        "@id": "https://healim-insomnia.com/#clinic"
+      },
+      "datePublished": "2024-01-01T09:00:00+09:00",
+      "dateModified": {{ now.Format "2006-01-02T15:04:05-07:00" | jsonify | safeJS }}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ $currentUrl }}#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://healim-insomnia.com/"
+        }
+        {{- if not .IsHome }}
+        ,
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": {{ with .Title }}{{ . | jsonify | safeJS }}{{ else }}"클리닉 안내"{{ end }},
+          "item": {{ $currentUrl | jsonify | safeJS }}
+        }
+        {{- end }}
+      ]
+    },
+    {
+      "@type": ["MedicalClinic", "MedicalBusiness", "Organization"],
+      "@id": "https://healim-insomnia.com/#clinic",
+      "name": "해아림한의원 불면증클리닉",
+      "alternateName": [
+        "해아림한의원",
+        "해아림 불면증클리닉",
+        "Healim Insomnia Clinic"
+      ],
+      "url": "https://healim-insomnia.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://healim-insomnia.com/#logo",
+        "url": "https://healim-insomnia.com/media/logo.png",
+        "contentUrl": "https://healim-insomnia.com/media/logo.png",
+        "caption": "해아림한의원 불면증클리닉 공식 로고"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://healim-insomnia.com/#mainImage",
+        "url": "https://healim-insomnia.com/media/sharing.jpg",
+        "contentUrl": "https://healim-insomnia.com/media/sharing.jpg",
+        "caption": "해아림한의원 불면증 치료 클리닉"
+      },
+      "description": "입면장애, 수면유지장애, 조기각성, 만성 불면증, 갱년기 불면증 치료 16여년 임상 노하우의 전국 16개 네트워크 한방신경정신과 전문의 및 한의학 박사 의료진 클리닉",
+      "medicalSpecialty": [
+        "Psychiatric",
+        "CommunityMedicine"
+      ],
+      "telephone": "053-751-0071",
+      "priceRange": "$$",
+      "currenciesAccepted": "KRW",
+      "paymentAccepted": "Cash, Credit Card, ZeroPay",
+      "areaServed": [
+        { "@type": "Country", "name": "대한민국" },
+        { "@type": "AdministrativeArea", "name": "서울" },
+        { "@type": "AdministrativeArea", "name": "경기" },
+        { "@type": "AdministrativeArea", "name": "인천" },
+        { "@type": "AdministrativeArea", "name": "대구" },
+        { "@type": "AdministrativeArea", "name": "대전" },
+        { "@type": "AdministrativeArea", "name": "부산" },
+        { "@type": "AdministrativeArea", "name": "제주" }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KR",
+        "addressRegion": "대구광역시",
+        "addressLocality": "수성구",
+        "streetAddress": "범어동 179번지 두산위브더제니스 상가 3층 (해아림한의원 본원)",
+        "postalCode": "42019"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 35.8584,
+        "longitude": 128.6288
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Friday"],
+          "opens": "12:00",
+          "closes": "20:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "11:00",
+          "closes": "16:00"
+        }
+      ],
+      "sameAs": [
+        "https://healim.com",
+        "https://blog.naver.com/healim_official",
+        "https://www.youtube.com/@healimtv",
+        "https://m.place.naver.com/hospital/13550882/home"
+      ],
+      "parentOrganization": {
+        "@type": "MedicalOrganization",
+        "@id": "https://healim.com/#network",
+        "name": "해아림한의원 전국 16개 네트워크",
+        "url": "https://healim.com",
+        "sameAs": [
+          "https://healim.com",
+          "https://blog.naver.com/healim_official",
+          "https://www.youtube.com/@healimtv"
+        ]
+      },
+      "employee": [
+        {
+          "@id": "https://healim-insomnia.com/#physician"
+        }
+      ],
+      "medicalDirector": {
+        "@id": "https://healim-insomnia.com/#physician"
+      },
+      "knowsAbout": [
+        {
+          "@id": "https://healim-insomnia.com/insomnia-overview/#condition"
+        }
+      ],
+      "treats": [
+        {
+          "@id": "https://healim-insomnia.com/insomnia-overview/#condition"
+        }
+      ],
+      "availableService": [
+        {
+          "@type": "MedicalTherapy",
+          "name": "불면증 1:1 체질 맞춤 안신 한약 처방",
+          "description": "뇌 과각성 진정, 심신 안정 및 야간 부교감신경 전환을 돕는 1:1 개인별 맞춤 청정 한약 처방"
+        },
+        {
+          "@type": "MedicalTest",
+          "name": "HRV(심박변이도) 자율신경·수면 각성도 정밀 검사",
+          "description": "야간 이완을 방해하는 교감신경 항진과 부교감신경 회복력을 정량적으로 평가"
+        },
+        {
+          "@type": "MedicalTest",
+          "name": "정량적 뇌파(QEEG) 및 수면 심각도 척도(ISI) 검사",
+          "description": "입면·수면유지 단계의 대뇌 과각성 패턴과 불면 심각도, 스트레스 저항도를 정밀 진단"
+        },
+        {
+          "@type": "MedicalTherapy",
+          "name": "두개천골요법(CST) 및 경추 이완 추나요법",
+          "description": "뇌간 주변 긴장과 상부 경추 압박을 완화하여 깊은 수면 진입을 돕는 수기 치료"
+        },
+        {
+          "@type": "MedicalTherapy",
+          "name": "생기능 자기조절훈련(HRV/Neurofeedback) 및 불면증 인지행동치료(CBT-I)",
+          "description": "수면 강박과 예기불안을 완화하고 스스로 숙면 리듬을 회복하도록 돕는 비약물 훈련"
+        }
+      ]
+    },
+    {
+      "@type": ["Physician", "Person"],
+      "@id": "https://healim-insomnia.com/#physician",
+      "name": "해아림한의원 전문 의료진 네트워크",
+      "jobTitle": "한방신경정신과 전문의 / 한의학 박사 / 한의사",
+      "worksFor": {
+        "@id": "https://healim-insomnia.com/#clinic"
+      },
+      "hospitalAffiliation": {
+        "@id": "https://healim-insomnia.com/#clinic"
+      },
+      "medicalSpecialty": [
+        "Psychiatric",
+        "CommunityMedicine"
+      ],
+      "description": "대학병원 수련 한방신경정신과 전문의 및 한의학 박사·석사로 구성된 전국 16개 지점 16년 임상 노하우의 불면증·수면장애 진료 의료진",
+      "sameAs": [
+        "https://healim.com",
+        "https://blog.naver.com/healim_official"
+      ],
+      "knowsAbout": [
+        {
+          "@id": "https://healim-insomnia.com/insomnia-overview/#condition"
+        }
+      ]
+    },
+    {
+      "@type": "MedicalCondition",
+      "@id": "https://healim-insomnia.com/insomnia-overview/#condition",
+      "name": "불면증 (Insomnia Disorder)",
+      "alternateName": [
+        "만성 불면증",
+        "입면장애",
+        "수면유지장애",
+        "조기각성",
+        "비회복성 수면장애",
+        "Insomnia"
+      ],
+      "code": [
+        {
+          "@type": "MedicalCode",
+          "code": "G47.0",
+          "codingSystem": "ICD-10",
+          "name": "Disorders of initiating and maintaining sleep (insomnias)"
+        },
+        {
+          "@type": "MedicalCode",
+          "code": "F51.0",
+          "codingSystem": "KCD-8",
+          "name": "비기질성 불면증"
+        }
+      ],
+      "sameAs": [
+        "https://ko.wikipedia.org/wiki/%EB%B6%88%EB%A9%B4%EC%A6%9D",
+        "https://en.wikipedia.org/wiki/Insomnia",
+        "https://www.wikidata.org/wiki/Q1869874"
+      ],
+      "associatedAnatomy": {
+        "@type": "AnatomicalStructure",
+        "name": "시상하부 수면-각성 중추 및 자율신경계 (Hypothalamus & Autonomic Nervous System)"
+      },
+      "possibleTreatment": [
+        {
+          "@type": "MedicalTherapy",
+          "name": "체질 맞춤 안신 한약 처방 (뇌 과각성 진정 및 수면 리듬 회복)"
+        },
+        {
+          "@type": "MedicalTherapy",
+          "name": "불면증 인지행동치료(CBT-I) 및 수면 위생 교정"
+        },
+        {
+          "@type": "MedicalTherapy",
+          "name": "생기능 자기조절훈련 (HRV 바이오피드백 & 뉴로피드백)"
+        },
+        {
+          "@type": "MedicalTherapy",
+          "name": "두개천골요법(CST), 경추추나, 전침 및 약침 요법"
+        }
+      ],
+      "signOrSymptom": [
+        { "@type": "MedicalSymptom", "name": "입면장애 (잠자리에 누운 뒤 30분~1시간 이상 잠들지 못함)" },
+        { "@type": "MedicalSymptom", "name": "수면유지장애 (밤사이 2~3회 이상 자주 깨고 다시 잠들기 어려움)" },
+        { "@type": "MedicalSymptom", "name": "조기각성 (새벽 3~4시에 깨어 아침까지 뒤척임)" },
+        { "@type": "MedicalSymptom", "name": "비회복성 수면 및 잦은 꿈(다몽)으로 인한 극심한 주간 피로" },
+        { "@type": "MedicalSymptom", "name": "취침 전 가슴 두근거림, 생각 꼬리 물기, 예기불안" },
+        { "@type": "MedicalSymptom", "name": "주간 졸림, 집중력·기억력 저하 및 브레인포그" },
+        { "@type": "MedicalSymptom", "name": "갱년기 야간 열감·발한 동반 수면장애" },
+        { "@type": "MedicalSymptom", "name": "수면제 장기 복용에 따른 내성·의존 우려 및 잔여 몽롱함" }
+      ],
+      "subjectOf": {
+        "@id": "{{ $currentUrl }}#webpage"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://healim-insomnia.com/faq#faqpage",
+      "url": "https://healim-insomnia.com/faq",
+      "isPartOf": {
+        "@id": "https://healim-insomnia.com/#website"
+      },
+      "about": {
+        "@id": "https://healim-insomnia.com/insomnia-overview/#condition"
+      },
+      "publisher": {
+        "@id": "https://healim-insomnia.com/#clinic"
+      },
+      "mainEntity": [
+        {{- $faqs := hugo.Data.healim_community_hub.faq -}}
+        {{- range $i, $item := $faqs -}}
+        {{- if $i }},{{ end }}
+        {
+          "@type": "Question",
+          "name": {{ $item.title | jsonify | safeJS }},
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": {{ $item.summary | default $item.title | jsonify | safeJS }}
+          }
+        }
+        {{- end }}
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://healim-insomnia.com/columns#columns",
+      "url": "https://healim-insomnia.com/columns",
+      "name": "해아림한의원 불면증 임상 치료 칼럼",
+      "description": "한방신경정신과 전문의가 집필한 불면증 및 수면장애 심층 분석 칼럼",
+      "isPartOf": {
+        "@id": "https://healim-insomnia.com/#website"
+      },
+      "about": {
+        "@id": "https://healim-insomnia.com/insomnia-overview/#condition"
+      },
+      "numberOfItems": {{ len hugo.Data.healim_community_hub.columns }},
+      "itemListElement": [
+        {{- $cols := hugo.Data.healim_community_hub.columns -}}
+        {{- range $j, $col := $cols -}}
+        {{- if $j }},{{ end }}
+        {
+          "@type": "ListItem",
+          "position": {{ add $j 1 }},
+          "item": {
+            "@type": "MedicalWebPage",
+            "headline": {{ $col.title | jsonify | safeJS }},
+            "description": {{ $col.summary | jsonify | safeJS }},
+            "url": {{ printf "https://healim-insomnia.com/columns/?id=%s" $col.id | jsonify | safeJS }},
+            "author": {
+              "@id": "https://healim-insomnia.com/#physician"
+            },
+            "publisher": {
+              "@id": "https://healim-insomnia.com/#clinic"
+            },
+            "datePublished": {{ $col.date | replaceRE "\\." "-" | jsonify | safeJS }}
+          }
+        }
+        {{- end }}
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://healim-insomnia.com/youtube#videos",
+      "url": "https://healim-insomnia.com/youtube",
+      "name": "해아림한의원 불면증 전문의 유튜브 영상 칼럼",
+      "description": "해아림한의원 원장단이 설명하는 불면증 원인 진단 및 숙면 회복 영상",
+      "isPartOf": {
+        "@id": "https://healim-insomnia.com/#website"
+      },
+      "numberOfItems": {{ len hugo.Data.healim_community_hub.youtube }},
+      "itemListElement": [
+        {{- $yts := hugo.Data.healim_community_hub.youtube -}}
+        {{- range $k, $yt := $yts -}}
+        {{- $ytId := $yt.youtube_id | default (replaceRE `^.*/embed/([a-zA-Z0-9_-]{11}).*$` "$1" ($yt.videoEmbed | default "")) -}}
+        {{- $ytThumb := $yt.thumb | default $yt.thumbnail | default (printf "https://img.youtube.com/vi/%s/hqdefault.jpg" $ytId) -}}
+        {{- if $k }},{{ end }}
+        {
+          "@type": "ListItem",
+          "position": {{ add $k 1 }},
+          "item": {
+            "@type": "VideoObject",
+            "name": {{ $yt.title | jsonify | safeJS }},
+            "description": {{ $yt.summary | default $yt.content | default $yt.title | jsonify | safeJS }},
+            "thumbnailUrl": [{{ $ytThumb | jsonify | safeJS }}],
+            "uploadDate": {{ $yt.date | replaceRE "\\." "-" | jsonify | safeJS }},
+            "embedUrl": {{ printf "https://www.youtube.com/embed/%s" $ytId | jsonify | safeJS }}
+          }
+        }
+        {{- end }}
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://healim-insomnia.com/reviews#reviews",
+      "url": "https://healim-insomnia.com/reviews",
+      "name": "해아림한의원 불면증 환자 치료후기 및 호전사례 (의료법 제56조 준수)",
+      "description": "정회원 인증 후 열람 가능한 실제 불면증 환자 치료후기 및 호전사례",
+      "isPartOf": {
+        "@id": "https://healim-insomnia.com/#website"
+      },
+      "numberOfItems": {{ len hugo.Data.healim_community_hub.reviews }}
+    }
+  ]
+}
+</script>

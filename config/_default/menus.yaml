@@ -1,0 +1,20 @@
+# Navigation Menus for Healim Insomnia Clinic (healim-tic GNB layout)
+main:
+  - name: 해아림 불면증 치료 클리닉 소개
+    url: /insomnia-clinic/
+    weight: 10
+  - name: 불면증이란?
+    url: /insomnia-overview/
+    weight: 20
+  - name: 불면증 증상과 유형
+    url: /insomnia-symptoms/
+    weight: 30
+  - name: 불면증 원인 검사/진단
+    url: /insomnia-diagnosis/
+    weight: 40
+  - name: 불면증 치료방법/생활관리
+    url: /insomnia-treatment/
+    weight: 50
+  - name: 커뮤니티
+    url: /community/
+    weight: 60
