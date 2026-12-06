@@ -1,5 +1,6 @@
 {{/* Canonical URL & SEO / AEO / GEO Meta Tags */}}
 <link rel="canonical" href="{{ with .Params.canonical }}{{ . }}{{ else }}https://healim-insomnia.com{{ .RelPermalink }}{{ end }}" />
+<meta name="naver-site-verification" content="5ce75aa33f9b660a1a913692d56767ddbd7f7453" />
 
 {{/* Primary Meta Tags for Google, Naver, and Generative AI (GEO/AEO) */}}
 <meta name="keywords" content="{{ with .Params.keywords }}{{ if reflect.IsSlice . }}{{ delimit . ", " }}{{ else }}{{ . }}{{ end }}{{ else }}불면증, 불면증한의원, 불면증치료, 만성불면증, 입면장애, 수면유지장애, 조기각성, 새벽각성, 수면제감약, 수면장애한의원, 갱년기불면증, 교감신경항진 불면증, 불면증 인지행동치료, 수면클리닉, 해아림한의원{{ end }}" />
