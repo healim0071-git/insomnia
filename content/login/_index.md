@@ -204,14 +204,17 @@ sections:
 
         // Helper: Retrieve SNS configuration from storage
         function getSnsConfig() {
+          var DEFAULT_INSOMNIA_NAVER_ID = 'gqKdqSKTt7rz8gEdWuQx';
           try {
             var raw = localStorage.getItem('healim_sns_config');
             var parsed = raw ? JSON.parse(raw) : {};
-            return {
-              naverClientId: (parsed.naverClientId && parsed.naverClientId.trim().length > 5) ? parsed.naverClientId.trim() : 'h2nuQi_Y9Z0DOB0j6kby'
-            };
+            var savedId = (parsed.naverClientId || '').trim();
+            if (!savedId || savedId.length <= 5 || savedId === 'h2nuQi_Y9Z0DOB0j6kby') {
+              savedId = DEFAULT_INSOMNIA_NAVER_ID;
+            }
+            return { naverClientId: savedId };
           } catch(e) {
-            return { naverClientId: 'h2nuQi_Y9Z0DOB0j6kby' };
+            return { naverClientId: DEFAULT_INSOMNIA_NAVER_ID };
           }
         }
 
@@ -232,7 +235,7 @@ sections:
 
             if (accessToken) {
               var config = getSnsConfig();
-              var clientId = config.naverClientId || 'h2nuQi_Y9Z0DOB0j6kby';
+              var clientId = config.naverClientId || 'gqKdqSKTt7rz8gEdWuQx';
 
               var hasCompleted = false;
               var fallbackTimer = setTimeout(function() {
@@ -306,7 +309,7 @@ sections:
         // Social Login Handler (Naver Official OAuth with Fixed Callback URL)
         function handleSocialLogin(provider) {
           if (provider === 'naver') {
-            const clientId = getSnsConfig().naverClientId || 'h2nuQi_Y9Z0DOB0j6kby';
+            const clientId = getSnsConfig().naverClientId || 'gqKdqSKTt7rz8gEdWuQx';
 
             // 원래 돌아가고자 했던 페이지를 로컬스토리지에 안전하게 보관 (URL 파라미터 오염 방지)
             const targetBackUrl = getBackUrl();

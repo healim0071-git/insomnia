@@ -204,14 +204,17 @@ sections:
         }
 
         function getSnsConfig() {
+          var DEFAULT_INSOMNIA_NAVER_ID = 'gqKdqSKTt7rz8gEdWuQx';
           try {
             var raw = localStorage.getItem('healim_sns_config');
             var parsed = raw ? JSON.parse(raw) : {};
-            return {
-              naverClientId: (parsed.naverClientId && parsed.naverClientId.trim().length > 5) ? parsed.naverClientId.trim() : 'h2nuQi_Y9Z0DOB0j6kby'
-            };
+            var savedId = (parsed.naverClientId || '').trim();
+            if (!savedId || savedId.length <= 5 || savedId === 'h2nuQi_Y9Z0DOB0j6kby') {
+              savedId = DEFAULT_INSOMNIA_NAVER_ID;
+            }
+            return { naverClientId: savedId };
           } catch(e) {
-            return { naverClientId: 'h2nuQi_Y9Z0DOB0j6kby' };
+            return { naverClientId: DEFAULT_INSOMNIA_NAVER_ID };
           }
         }
 
@@ -260,7 +263,7 @@ sections:
 
         function handleSocialRegister(provider) {
           if (provider === 'naver') {
-            const clientId = getSnsConfig().naverClientId || 'h2nuQi_Y9Z0DOB0j6kby';
+            const clientId = getSnsConfig().naverClientId || 'gqKdqSKTt7rz8gEdWuQx';
 
             const targetBackUrl = getBackUrl();
             localStorage.setItem('healim_naver_back_url', (targetBackUrl && targetBackUrl !== '/' && !targetBackUrl.includes('/login') && !targetBackUrl.includes('/site_join_type_choice')) ? targetBackUrl : '/reviews');
