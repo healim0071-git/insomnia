@@ -113,6 +113,15 @@
       "mainEntity": {
         "@id": "https://healim-insomnia.com/#clinic"
       },
+      "author": {
+        "@id": "https://healim-insomnia.com/#physician"
+      },
+      "reviewedBy": {
+        "@id": "https://healim-insomnia.com/#physician"
+      },
+      "medicalAudience": {
+        "@type": "Patient"
+      },
       "publisher": {
         "@id": "https://healim-insomnia.com/#clinic"
       },
@@ -276,8 +285,8 @@
     {
       "@type": ["Physician", "Person"],
       "@id": "https://healim-insomnia.com/#physician",
-      "name": "해아림한의원 전문 의료진 네트워크",
-      "jobTitle": "한방신경정신과 전문의 / 한의학 박사 / 한의사",
+      "name": "김대억 대표원장 외 해아림한의원 한방신경정신과 원장단",
+      "jobTitle": "한의학 박사 · 한방신경정신과 전문의 · 대표원장",
       "worksFor": {
         "@id": "https://healim-insomnia.com/#clinic"
       },
@@ -288,7 +297,7 @@
         "Psychiatric",
         "CommunityMedicine"
       ],
-      "description": "대학병원 수련 한방신경정신과 전문의 및 한의학 박사·석사로 구성된 전국 16개 지점 16년 임상 노하우의 불면증·수면장애 진료 의료진",
+      "description": "김대억 대표원장(한의학 박사) 및 대학병원 수련 한방신경정신과 전문의·석박사로 구성된 전국 16개 지점 16년 임상 노하우의 불면증·수면장애 진료 의료진 (공저: 토닥토닥 틱장애, 걱정마 공황장애)",
       "sameAs": [
         "https://healim.com",
         "https://blog.naver.com/healim_official"
@@ -365,11 +374,12 @@
       "subjectOf": {
         "@id": "{{ $currentUrl }}#webpage"
       }
-    },
+    }
+    {{- if eq .RelPermalink "/faq/" -}},
     {
       "@type": "FAQPage",
-      "@id": "https://healim-insomnia.com/faq#faqpage",
-      "url": "https://healim-insomnia.com/faq",
+      "@id": "https://healim-insomnia.com/faq/#faqpage",
+      "url": "https://healim-insomnia.com/faq/",
       "isPartOf": {
         "@id": "https://healim-insomnia.com/#website"
       },
@@ -393,11 +403,13 @@
         }
         {{- end }}
       ]
-    },
+    }
+    {{- end -}}
+    {{- if eq .RelPermalink "/columns/" -}},
     {
       "@type": "ItemList",
-      "@id": "https://healim-insomnia.com/columns#columns",
-      "url": "https://healim-insomnia.com/columns",
+      "@id": "https://healim-insomnia.com/columns/#columns",
+      "url": "https://healim-insomnia.com/columns/",
       "name": "해아림한의원 불면증 임상 치료 칼럼",
       "description": "한방신경정신과 전문의가 집필한 불면증 및 수면장애 심층 분석 칼럼",
       "isPartOf": {
@@ -430,13 +442,15 @@
         }
         {{- end }}
       ]
-    },
+    }
+    {{- end -}}
+    {{- if eq .RelPermalink "/youtube/" -}},
     {
       "@type": "ItemList",
-      "@id": "https://healim-insomnia.com/youtube#videos",
-      "url": "https://healim-insomnia.com/youtube",
+      "@id": "https://healim-insomnia.com/youtube/#videos",
+      "url": "https://healim-insomnia.com/youtube/",
       "name": "해아림한의원 불면증 전문의 유튜브 영상 칼럼",
-      "description": "해아림한의원 원장단이 설명하는 불면증 원인 진단 및 숙면 회복 영상",
+      "description": "해아림한의원 원장단이 설명하는 불면증 원인 진단 및 숙면 회복 영상 모음",
       "isPartOf": {
         "@id": "https://healim-insomnia.com/#website"
       },
@@ -444,28 +458,22 @@
       "itemListElement": [
         {{- $yts := hugo.Data.healim_community_hub.youtube -}}
         {{- range $k, $yt := $yts -}}
-        {{- $ytId := $yt.youtube_id | default (replaceRE `^.*/embed/([a-zA-Z0-9_-]{11}).*$` "$1" ($yt.videoEmbed | default "")) -}}
-        {{- $ytThumb := $yt.thumb | default $yt.thumbnail | default (printf "https://img.youtube.com/vi/%s/hqdefault.jpg" $ytId) -}}
         {{- if $k }},{{ end }}
         {
           "@type": "ListItem",
           "position": {{ add $k 1 }},
-          "item": {
-            "@type": "VideoObject",
-            "name": {{ $yt.title | jsonify | safeJS }},
-            "description": {{ $yt.summary | default $yt.content | default $yt.title | jsonify | safeJS }},
-            "thumbnailUrl": [{{ $ytThumb | jsonify | safeJS }}],
-            "uploadDate": {{ $yt.date | replaceRE "\\." "-" | jsonify | safeJS }},
-            "embedUrl": {{ printf "https://www.youtube.com/embed/%s" $ytId | jsonify | safeJS }}
-          }
+          "name": {{ $yt.title | jsonify | safeJS }},
+          "url": {{ printf "https://healim-insomnia.com/videos/insomnia-video-%02d/" (add $k 1) | jsonify | safeJS }}
         }
         {{- end }}
       ]
-    },
+    }
+    {{- end -}}
+    {{- if eq .RelPermalink "/reviews/" -}},
     {
       "@type": "ItemList",
-      "@id": "https://healim-insomnia.com/reviews#reviews",
-      "url": "https://healim-insomnia.com/reviews",
+      "@id": "https://healim-insomnia.com/reviews/#reviews",
+      "url": "https://healim-insomnia.com/reviews/",
       "name": "해아림한의원 불면증 환자 치료후기 및 호전사례 (의료법 제56조 준수)",
       "description": "정회원 인증 후 열람 가능한 실제 불면증 환자 치료후기 및 호전사례",
       "isPartOf": {
@@ -473,6 +481,7 @@
       },
       "numberOfItems": {{ len hugo.Data.healim_community_hub.reviews }}
     }
+    {{- end }}
   ]
 }
 </script>
