@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#072228"/>
+      <stop offset="55%" stop-color="#0d3a42"/>
+      <stop offset="100%" stop-color="#19616d"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="78%" cy="46%" r="34%">
+      <stop offset="0%" stop-color="#7fe3ec" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7fe3ec" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moon1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg1)"/>
+  <rect width="800" height="450" fill="url(#glow1)"/>
+  <rect x="24" y="24" width="752" height="402" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Soft sleep wave background -->
+  <path d="M24 345 C140 305, 250 375, 390 330 C520 288, 635 352, 776 312" fill="none" stroke="#8de4ec" stroke-opacity="0.18" stroke-width="2.5"/>
+  <path d="M24 365 C160 330, 270 390, 415 348 C545 310, 650 368, 776 334" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.5"/>
+
+  <!-- Top Pill Badge -->
+  <rect x="52" y="54" width="232" height="30" rx="15" fill="#1c6e78" fill-opacity="0.72" stroke="#8de4ec" stroke-opacity="0.35"/>
+  <text x="168" y="74" text-anchor="middle" fill="#e6f7f9" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">HEALIM INSOMNIA COLUMN · 01</text>
+
+  <!-- Main Headline -->
+  <text x="52" y="156" fill="#ffffff" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="33" font-weight="800" letter-spacing="-0.8">불면증, 원인을 바로 아는 것이</text>
+  <text x="52" y="202" fill="#9ce6ee" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="33" font-weight="800" letter-spacing="-0.8">숙면의 시작입니다</text>
+
+  <!-- Subtext -->
+  <text x="52" y="248" fill="#d3ebee" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="17" font-weight="500">뇌 과각성 · 자율신경 · 생체리듬의 임상적 이해</text>
+
+  <!-- Right Emblem: Crescent Moon & Stars -->
+  <g transform="translate(632, 206)">
+    <circle cx="0" cy="0" r="82" fill="#08282f" fill-opacity="0.72" stroke="#8de4ec" stroke-opacity="0.32" stroke-width="2"/>
+    <circle cx="0" cy="0" r="64" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-dasharray="4 6" stroke-width="1.5"/>
+    <path d="M12 -34 A36 36 0 1 0 36 22 A28 28 0 1 1 12 -34 Z" fill="url(#moon1)"/>
+    <circle cx="24" cy="-20" r="3" fill="#fef3c7"/>
+    <circle cx="38" cy="-4" r="2.2" fill="#bae6fd"/>
+    <circle cx="-30" cy="-26" r="2" fill="#e0f2fe" fill-opacity="0.8"/>
+    <path d="M-38 26 Q-18 16 0 26 T38 26" fill="none" stroke="#7fe3ec" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.85"/>
+  </g>
+
+  <!-- Footer Bar -->
+  <line x1="52" y1="362" x2="748" y2="362" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="52" y="395" fill="#e2f3f5" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="14" font-weight="700">해아림한의원 한방신경정신과 원장단</text>
+  <rect x="612" y="376" width="136" height="28" rx="14" fill="#1c6e78" stroke="#9ce6ee" stroke-opacity="0.45"/>
+  <text x="680" y="395" text-anchor="middle" fill="#ffffff" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="700">불면증 임상 칼럼</text>
+</svg>

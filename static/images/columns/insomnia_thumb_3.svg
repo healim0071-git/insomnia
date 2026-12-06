@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b2929"/>
+      <stop offset="55%" stop-color="#12454a"/>
+      <stop offset="100%" stop-color="#1e6469"/>
+    </linearGradient>
+    <radialGradient id="glow3" cx="76%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#fcd34d" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#fcd34d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg3)"/>
+  <rect width="800" height="450" fill="url(#glow3)"/>
+  <rect x="24" y="24" width="752" height="402" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Soft horizon arcs -->
+  <path d="M24 352 Q400 286 776 352" fill="none" stroke="#fcd34d" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M24 374 Q400 318 776 374" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.5"/>
+
+  <!-- Top Pill Badge -->
+  <rect x="52" y="54" width="232" height="30" rx="15" fill="#1b5c62" fill-opacity="0.82" stroke="#fde68a" stroke-opacity="0.4"/>
+  <text x="168" y="74" text-anchor="middle" fill="#fef9c3" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">HEALIM INSOMNIA COLUMN · 03</text>
+
+  <!-- Main Headline -->
+  <text x="52" y="156" fill="#ffffff" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="33" font-weight="800" letter-spacing="-0.8">지친 밤을 편안한 휴식으로,</text>
+  <text x="52" y="202" fill="#fde68a" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="33" font-weight="800" letter-spacing="-0.8">불면증 임상 치유 칼럼</text>
+
+  <!-- Subtext -->
+  <text x="52" y="248" fill="#d8eeed" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="17" font-weight="500">16년 수면장애 진료 노하우와 일상 수면 위생</text>
+
+  <!-- Right Emblem: Warm Moonlight Balance & Calm Leaf -->
+  <g transform="translate(632, 206)">
+    <circle cx="0" cy="0" r="82" fill="#0b2e31" fill-opacity="0.76" stroke="#fde68a" stroke-opacity="0.34" stroke-width="2"/>
+    <circle cx="0" cy="-6" r="26" fill="#fde68a" fill-opacity="0.92"/>
+    <circle cx="10" cy="-14" r="22" fill="#0b2e31"/>
+    <!-- Calm breathing / balance lines -->
+    <path d="M-38 30 Q0 14 38 30" fill="none" stroke="#86efac" stroke-width="2.6" stroke-linecap="round" stroke-opacity="0.9"/>
+    <path d="M-26 42 Q0 30 26 42" fill="none" stroke="#fde68a" stroke-width="2" stroke-linecap="round" stroke-opacity="0.7"/>
+    <circle cx="-32" cy="-24" r="2.5" fill="#fef3c7"/>
+    <circle cx="34" cy="4" r="2.2" fill="#a7f3d0"/>
+  </g>
+
+  <!-- Footer Bar -->
+  <line x1="52" y1="362" x2="748" y2="362" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="52" y="395" fill="#e2f3f2" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="14" font-weight="700">해아림한의원 전국 16개 네트워크</text>
+  <rect x="612" y="376" width="136" height="28" rx="14" fill="#c16e1f" stroke="#fde68a" stroke-opacity="0.45"/>
+  <text x="680" y="395" text-anchor="middle" fill="#ffffff" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="700">수면 관리 칼럼</text>
+</svg>

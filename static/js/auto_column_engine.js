@@ -29,22 +29,11 @@
   var STORAGE_VAULT_KEY = 'healim_insomnia_vault_columns';
   var STORAGE_CUSTOM_KEY = 'healim_insomnia_custom_columns_posts';
 
-  var COLUMN_IMAGES = [
-    '/images/columns/column_5_neuroplasticity.svg',
-    '/images/columns/column_6_adrenal_fatigue.svg',
-    '/images/columns/column_7_cervical_cst.svg',
-    '/images/columns/column_12_brainfog_glymphatic.svg',
-    '/images/columns/column_13_caffeine_intolerance.svg',
-    '/images/columns/column_14_recovery_roadmap.svg',
-    '/images/columns/column_16_hormone.svg',
-    '/images/columns/column_17_alcohol.svg',
-    '/images/columns/column_18_gut_brain_axis.svg',
-    '/images/columns/column_19_burnout_vagus.svg',
-    '/images/columns/column_23_bruxism_tmj.svg',
-    '/images/columns/column_24_reactive_hypoglycemia.svg',
-    '/images/columns/column_29_panic_boundary.svg',
-    '/images/columns/column_30_cure_homeostasis.svg'
-  ];
+  var COLUMN_IMAGES = [];
+  if (typeof window !== 'undefined') {
+    window.COLUMN_CANONICAL_IMAGES = [];
+    window.getSafeColumnImage = function() { return ''; };
+  }
 
   function sanitizeMedicalCompliance(text) {
     if (!text) return '';
@@ -294,7 +283,7 @@
     return {
       idPrefix: spec.idPrefix,
       title: spec.title,
-      image: COLUMN_IMAGES[spec.img % COLUMN_IMAGES.length],
+      image: '',
       author: '해아림한의원',
       category: '칼럼',
       subCategory: spec.cat,
@@ -467,7 +456,7 @@
         author: '해아림한의원',
         date: formatKstDateOnlyCol(slot.timestamp),
         views: slot.views,
-        image: poolItem.image || COLUMN_IMAGES[sIdx % COLUMN_IMAGES.length],
+        image: '',
         title: colTitle,
         summary: poolItem.summary || colTitle,
         content: colContent,
@@ -523,7 +512,7 @@
       author: '해아림한의원',
       date: formatKstDateOnlyCol(now),
       views: 170 + Math.floor(Math.random() * 80),
-      image: chosen.image || COLUMN_IMAGES[0],
+      image: '',
       title: cleanTitle,
       summary: chosen.summary || cleanTitle,
       content: cleanContent,
@@ -590,7 +579,7 @@
       p4: '일정한 기상 시각 고정, 오전 20분 자연광 노출, 오후 2시 이후 카페인 제한, 취침 1시간 전 스마트폰 차단과 4-6 구순 복식호흡을 꾸준히 실천하시면 치료 효과가 한층 탄탄하게 자리 잡습니다.'
     });
 
-    var chosenImg = COLUMN_IMAGES[Math.abs(cleanTitle.length) % COLUMN_IMAGES.length];
+    var chosenImg = '';
     if (typeof document !== 'undefined' && !optionalTitle) {
       var sumEl = document.getElementById('customColSummaryInput');
       var contEl = document.getElementById('customColContentInput');
@@ -638,7 +627,7 @@
       author: '해아림한의원',
       date: formatKstDateOnlyCol(now),
       views: 1,
-      image: (imgEl && imgEl.value) ? imgEl.value : COLUMN_IMAGES[0],
+      image: '',
       title: sanitizeMedicalCompliance(title),
       summary: sanitizeMedicalCompliance((sumEl && sumEl.value.trim()) || title),
       content: ensureAeoGeoDirectAnswerCol(sanitizeMedicalCompliance(content), title, (sumEl && sumEl.value.trim()) || title, '임상 칼럼'),

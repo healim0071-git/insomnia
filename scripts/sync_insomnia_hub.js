@@ -32,7 +32,7 @@ const BOTTOM_PATHS = [
 ];
 
 const SITE_ORIGIN = 'https://healim-insomnia.com';
-const ASSET_VER = '20261206_insomnia_v2';
+const ASSET_VER = '20261206_insomnia_v3';
 const ALL_BOARDS = ['faq', 'columns', 'reviews', 'youtube'];
 
 function parseTargets(argv) {
@@ -629,25 +629,22 @@ function updateCommonBottomSections(hub, targets) {
       return src.slice(0, afterStart) + '\n' + innerHtml.trimEnd() + '\n        ' + src.slice(eIdx);
     }
 
-    // Replace static pre-rendered FAQ top 5 if faq is in targets
+    // Replace static pre-rendered FAQ top 5 if faq is in targets (텍스트 경량화: 사진 미포함)
     if (targets.includes('faq')) {
       let faqHtml = '';
       (hub.faq || []).slice(0, 5).forEach((item, idx) => {
         const safeId = escapeHtml(item.id);
         const safeTitle = escapeHtml(item.title);
         const preview = escapeHtml(stripMarkdownForPreview(item.content).slice(0, 260) + '...');
-        const img = escapeHtml(item.image || '/images/faq/faq_5_sleep.svg');
         faqHtml += `        <!-- Q${idx + 1} (${safeId}) -->
         <details class="faq-item" data-faq-id="${safeId}">
           <summary>
             <span class="flex items-center gap-1.5 text-left">
               <span class="text-sm font-extrabold text-[#1c6e78]">Q.</span>
-              <span class="text-[11px] font-bold px-1.5 py-0.5 rounded bg-[#f0f7f8] text-[#1c6e78] border border-[#badfe3] ml-1.5">📷 사진</span>
               <span class="font-bold text-[#0d3a42]">${safeTitle}</span>
             </span>
           </summary>
           <div class="faq-answer">
-            <div class="my-3.5 rounded-xl overflow-hidden border border-[#badfe3] bg-[#f8fafb] max-w-lg shadow-xs"><img src="${img}" alt="${safeTitle}" class="max-h-80 w-auto object-contain rounded-lg" loading="lazy" decoding="async" /></div>
             <div class="faq-content-body py-1 text-sm text-[#333333] leading-relaxed">
               ${preview}<br><br>
               <a href="${SITE_ORIGIN}/insomnia-diagnosis" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[#1c6e78] font-bold hover:underline py-0.5"><span>불면증 검사 알아보기</span><span class="text-xs">&gt;</span></a><br>
@@ -689,20 +686,25 @@ function updateCommonBottomSections(hub, targets) {
       html = replaceBetweenMarkers(html, '<!-- HEALIM_BOTTOM_REVIEWS_START -->', '<!-- HEALIM_BOTTOM_REVIEWS_END -->', revHtml);
     }
 
-    // Replace static pre-rendered Columns top 3 if columns is in targets
+    // Replace static pre-rendered Columns top 3 if columns is in targets (불면증 고정 3종 썸네일 적용)
     if (targets.includes('columns')) {
+      const FIXED_COL_THUMBS = [
+        '/images/columns/insomnia_thumb_1.svg',
+        '/images/columns/insomnia_thumb_2.svg',
+        '/images/columns/insomnia_thumb_3.svg'
+      ];
       let colHtml = '';
-      (hub.columns || []).slice(0, 3).forEach((item) => {
+      (hub.columns || []).slice(0, 3).forEach((item, colIdx) => {
         const safeId = escapeHtml(item.id);
         const safeTitle = escapeHtml(item.title);
         const safeCat = escapeHtml(item.category || '칼럼');
         const safeAuthor = escapeHtml(item.author || '해아림한의원');
         const safeDate = escapeHtml(item.date || '');
         const preview = escapeHtml(stripMarkdownForPreview(item.summary || item.content).slice(0, 110) + '...');
-        const img = escapeHtml(item.image || '/images/columns/column_5_neuroplasticity.svg');
+        const img = FIXED_COL_THUMBS[colIdx % FIXED_COL_THUMBS.length];
         colHtml += `        <div onclick="openCommonBottomDetail('columns', '${safeId}')" class="bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col group text-left cursor-pointer">
-          <div class="overflow-hidden h-44 bg-slate-100">
-            <img src="${img}" alt="의학 칼럼" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async">
+          <div class="overflow-hidden h-44 bg-[#0d3a42]">
+            <img src="${img}" alt="불면증 의학 칼럼" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async">
           </div>
           <div class="p-5 flex flex-col flex-grow">
             <span class="text-xs font-bold text-[#1c6e78] mb-1.5">${safeCat}</span>

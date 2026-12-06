@@ -26,22 +26,11 @@
   var VAULT_KEY = 'healim_insomnia_vault_faq';
   var CUSTOM_KEY = 'healim_insomnia_custom_faq_posts';
 
-  var FAQ_CANONICAL_IMAGES = [
-    '/images/faq/faq_5_sleep.svg', '/images/faq/faq_1_exam.svg', '/images/faq/faq_8_tapering.svg',
-    '/images/faq/faq_7_brainfog.svg', '/images/faq/faq_20_morning.svg', '/images/faq/faq_2_panic.svg',
-    '/images/faq/faq_3_thermal.svg', '/images/faq/faq_4_vagus.svg', '/images/faq/faq_9_cst.svg',
-    '/images/faq/faq_12_lifestyle.svg', '/images/faq/faq_13_vision.svg', '/images/faq/faq_14_weather.svg',
-    '/images/faq/faq_15_alcohol.svg', '/images/faq/faq_16_hormone.svg', '/images/faq/faq_18_recovery.svg',
-    '/images/faq/faq_24_bladder.svg', '/images/faq/faq_25_safety.svg', '/images/faq/faq_28_fasciculation.svg'
-  ];
+  var FAQ_CANONICAL_IMAGES = [];
   if (typeof window !== 'undefined') window.FAQ_CANONICAL_IMAGES = FAQ_CANONICAL_IMAGES;
 
   function getSafeFaqImage(imgOrSeed) {
-    if (typeof imgOrSeed === 'string' && imgOrSeed.indexOf('/images/faq/') === 0) return imgOrSeed;
-    var s = String(imgOrSeed || 'faq');
-    var h = 0;
-    for (var i = 0; i < s.length; i++) h = ((h << 5) - h) + s.charCodeAt(i);
-    return FAQ_CANONICAL_IMAGES[Math.abs(h) % FAQ_CANONICAL_IMAGES.length];
+    return '';
   }
   if (typeof window !== 'undefined') window.getSafeFaqImage = getSafeFaqImage;
 
@@ -105,7 +94,7 @@
   // ──────────────────────────────────────────────────────────
   var baseFaqSpecs = [
     {
-      id: 'ins-auto-faq-1', category: '침구/자세', image: '/images/faq/faq_9_cst.svg',
+      id: 'ins-auto-faq-1', category: '침구/자세', image: '',
       title: '베개 높이나 매트리스 강도가 불면증과 목 결림에 실제로 큰 영향을 주나요?',
       summary: '너무 높거나 낮은 베개는 상부 경추와 기도를 압박해 야간 각성과 아침 두통을 유발하므로 목 C자 커브를 지지하는 6~8cm 높이가 이상적입니다.',
       p1: '잠자리에 누워도 목이 편한 위치를 찾지 못해 베개를 접었다 폈다 하며 30분 이상 뒤척이고, 아침에 일어나면 뒷목이 뻣뻣하고 머리가 띵한 분들이 많습니다. 침구 선택은 생각보다 수면의 깊이에 직접적인 영향을 미칩니다.',
@@ -114,7 +103,7 @@
       p4: '침구를 교체해도 뒷목 경직과 불면이 계속된다면 이미 상부 경추 긴장과 자율신경 과각성이 누적된 상태이므로, 해아림한의원에서 두개천골요법(CST)과 경추 이완 침구·맞춤 한약으로 함께 다스려 보시길 권합니다.'
     },
     {
-      id: 'ins-auto-faq-2', category: '수면 영양', image: '/images/faq/faq_12_lifestyle.svg',
+      id: 'ins-auto-faq-2', category: '수면 영양', image: '',
       title: '마그네슘이나 테아닌 같은 수면 영양제를 먹으면 불면증 치료가 되나요?',
       summary: '마그네슘과 L-테아닌은 신경 이완과 알파파 생성에 보조적 도움을 주지만, 만성 과각성 불면의 원인을 단독 해결하기에는 한계가 있습니다.',
       p1: '약국 수면유도제나 처방 수면제가 부담스러워 마그네슘, L-테아닌, 감태추출물, 발레리안 루트 같은 수면 보조 영양제를 여러 가지 챙겨 드시는 분들이 많습니다. 실제로 어느 정도 효과를 기대할 수 있을까요?',
@@ -123,7 +112,7 @@
       p4: '해아림한의원에서는 HRV 자율신경검사와 체질 변진을 통해 내 불면의 정확한 뿌리를 먼저 확인하고, 개인 맞춤 한방 치료와 올바른 영양·생활 가이드를 조화롭게 설계해 드립니다.'
     },
     {
-      id: 'ins-auto-faq-3', category: '기상 습관', image: '/images/faq/faq_20_morning.svg',
+      id: 'ins-auto-faq-3', category: '기상 습관', image: '',
       title: '아침 알람을 5분 간격으로 여러 개 맞춰두고 스누즈(다시 울림)를 누르면 왜 더 피곤할까요?',
       summary: '스누즈 반복은 얕은 수면과 갑작스러운 각성을 여러 차례 되풀이시켜 수면 관성과 코르티솔 스트레스를 악화시킵니다.',
       p1: '아침에 한 번에 일어나기 힘들어 오전 6시 30분부터 5분 간격으로 알람을 6~7개씩 맞춰두고 껐다 다시 잠들기를 반복하는 습관은 직장인과 학생들에게 매우 흔합니다.',
@@ -132,7 +121,7 @@
       p4: '알람 한 번으로 일어나기 어려울 만큼 밤잠의 질이 크게 떨어져 있다면 해아림한의원에서 깊은 서파 수면 비율을 회복하는 맞춤 진료를 받아보시는 것이 도움이 됩니다.'
     },
     {
-      id: 'ins-auto-faq-4', category: '호흡/이완', image: '/images/faq/faq_4_vagus.svg',
+      id: 'ins-auto-faq-4', category: '호흡/이완', image: '',
       title: '4-7-8 호흡법이나 복식호흡이 실제로 잠드는 시간을 줄여주나요?',
       summary: '날숨을 들숨보다 길게 유지하는 느린 복식호흡은 미주신경(부교감신경)을 직접 자극해 심박수를 낮추고 뇌 과각성을 완화합니다.',
       p1: '잠이 안 올 때 인터넷에서 본 4-7-8 호흡법을 따라 해 보았는데 오히려 숨이 차고 신경이 쓰여 포기했다는 분들도 있고, 큰 도움을 받았다는 분들도 있습니다. 호흡법의 올바른 원리와 실천 요령은 무엇일까요?',
@@ -141,7 +130,7 @@
       p4: '해아림한의원에서는 진료실에서 자율신경 이완 호흡 코칭과 함께 심신 긴장을 낮추는 체질 맞춤 한약·침구 치료를 병행해 편안한 수면 진입을 돕습니다.'
     },
     {
-      id: 'ins-auto-faq-5', category: '수면 시간', image: '/images/faq/faq_5_sleep.svg',
+      id: 'ins-auto-faq-5', category: '수면 시간', image: '',
       title: '하루에 꼭 8시간을 자야 건강한가요? 6시간만 자도 괜찮은 사람이 있나요?',
       summary: '적정 수면 시간은 개인 유전과 연령에 따라 6.5~8시간으로 다르며, 숫자에 집착하기보다 낮 동안 맑은 활력과 개운함을 기준으로 삼아야 합니다.',
       p1: '"하루 8시간을 못 자면 건강이 망가진다"는 이야기 때문에 6시간 반 정도 자고 개운하게 일어났는데도 부족한 잠을 채우려고 억지로 다시 누워 뒤척이다가 불면증이 시작되는 경우가 의외로 많습니다.',
@@ -150,7 +139,7 @@
       p4: '해아림한의원에서는 수면 일지와 자율신경 검사를 통해 환자 개개인의 최적 수면 리듬을 설계하고, 짧은 시간에도 깊은 서파 수면 효율을 높이는 맞춤 진료를 제공합니다.'
     },
     {
-      id: 'ins-auto-faq-6', category: '감각/소음', image: '/images/faq/faq_23_sensory.svg',
+      id: 'ins-auto-faq-6', category: '감각/소음', image: '',
       title: '빗소리나 백색소음(화이트노이즈)을 틀어놓고 자면 숙면에 도움이 될까요?',
       summary: '일정한 저음량의 백색소음·핑크노이즈는 돌발 외부 소음을 덮어주는 마스킹 효과로 잠귀가 밝은 분들의 미세 각성을 줄여줍니다.',
       p1: '층간소음이나 도로 차 소리, 혹은 너무 조용해서 들리는 이명 때문에 잠을 설치는 분들이 유튜브나 앱으로 빗소리, 파도소리, 백색소음을 틀어놓고 주무시는 경우가 많습니다.',
@@ -159,7 +148,7 @@
       p4: '소리 마스킹으로도 잠귀 예민함이 가라앉지 않는다면 심담허겁과 청신경 과민을 다스리는 해아림한의원의 자율신경 안정 치료를 병행해 보시길 권합니다.'
     },
     {
-      id: 'ins-auto-faq-7', category: '수면과 체중', image: '/images/faq/faq_17_weight.svg',
+      id: 'ins-auto-faq-7', category: '수면과 체중', image: '',
       title: '불면증이 심해지면서 살이 자꾸 찌고 밤에 단 음식이 당기는 이유는 무엇인가요?',
       summary: '수면 부족은 식욕 억제 호르몬 렙틴을 줄이고 식욕 촉진 호르몬 그렐린과 코르티솔을 높여 야식 충동과 체중 증가를 유발합니다.',
       p1: '잠을 제대로 못 자면 피곤해서 살이 빠질 것 같은데, 오히려 불면증이 길어질수록 복부 살이 붙고 밤마다 빵이나 면, 단 음식이 강하게 당긴다는 환자분들이 매우 많습니다.',
@@ -168,7 +157,7 @@
       p4: '해아림한의원에서는 깨진 자율신경과 내분비 대사 균형을 함께 바로잡아 야간 식욕 폭주와 불면증을 동시에 안정시키는 체질 맞춤 진료를 시행합니다.'
     },
     {
-      id: 'ins-auto-faq-8', category: '계절/여름', image: '/images/faq/faq_3_thermal.svg',
+      id: 'ins-auto-faq-8', category: '계절/여름', image: '',
       title: '열대야나 겨울철 난방 때문에 잠을 못 잘 때 냉·난방은 어떻게 조절해야 하나요?',
       summary: '여름에는 24~26도 제습·취침 예약으로 습도를 낮추고, 겨울에는 전기장판 과열을 피해 침실 19~21도·습도 50%를 유지하는 것이 숙면에 유리합니다.',
       p1: '여름 열대야에는 더워서 뒤척이고, 겨울에는 추워서 전기장판을 뜨겁게 켜고 자다가 새벽에 땀이 나고 목이 말라 깨어나는 계절성 수면 불편이 반복됩니다.',
@@ -177,7 +166,7 @@
       p4: '계절 온도 변화에 유독 예민하고 상열하한 증상이 심하다면 해아림한의원에서 체온 조절 자율신경 균형을 잡아주는 수승화강 한방 치료를 받아보시는 것이 유익합니다.'
     },
     {
-      id: 'ins-auto-faq-9', category: '심혈관/혈압', image: '/images/faq/faq_2_panic.svg',
+      id: 'ins-auto-faq-9', category: '심혈관/혈압', image: '',
       title: '잠을 못 잔 다음 날 아침 혈압이 평소보다 높게 나오는데 불면증 때문인가요?',
       summary: '깊은 수면 중 일어나야 할 야간 혈압 하강이 교감신경 항진으로 방해받으면 아침 혈압 급상승과 두근거림이 나타날 수 있습니다.',
       p1: '평소 혈압 관리 중인 분들 가운데 밤잠을 설친 다음 날 아침 혈압을 재보면 평소보다 수축기 혈압이 15~20mmHg 이상 높게 나와 놀라는 경우가 많습니다.',
@@ -186,7 +175,7 @@
       p4: '해아림한의원에서는 혈압약과 안전하게 병행할 수 있는 자율신경 진정·순환 개선 맞춤 한방 치료로 편안한 숙면과 안정된 아침 컨디션을 함께 돕습니다.'
     },
     {
-      id: 'ins-auto-faq-10', category: '면역/피로', image: '/images/faq/faq_18_recovery.svg',
+      id: 'ins-auto-faq-10', category: '면역/피로', image: '',
       title: '불면증이 계속되면 감기에 자주 걸리고 입병(구내염)이 안 낫는 이유는 무엇인가요?',
       summary: '깊은 수면 중 분비되는 면역 사이토카인과 NK세포 활성이 수면 부족으로 급감하여 점막 회복력과 감염 방어력이 떨어지기 때문입니다.',
       p1: '몇 달째 잠을 설치기 시작하면서 입안이 자주 헐고 대상포진이나 감기가 유독 오래가며 몸살 기운이 떨어지지 않는다는 환자분들이 많습니다.',
@@ -195,7 +184,7 @@
       p4: '해아림한의원에서는 소모된 기혈과 진액을 보강하고 자율신경·면역 항상성을 함께 끌어올리는 체질 맞춤 한방 치료로 깊은 잠과 탄탄한 체력을 되찾아 드립니다.'
     },
     {
-      id: 'ins-auto-faq-11', category: '여행/낯선 곳', image: '/images/faq/faq_23_sensory.svg',
+      id: 'ins-auto-faq-11', category: '여행/낯선 곳', image: '',
       title: '집에서는 그럭저럭 자는데 호텔이나 여행지처럼 낯선 곳만 가면 한숨도 못 자는 이유는?',
       summary: '낯선 환경에서 좌뇌 반구가 경계 상태를 유지하는 첫날밤 효과(First-Night Effect)가 예민한 자율신경 체질에서 강하게 나타나기 때문입니다.',
       p1: '즐겁게 여행을 떠나거나 출장을 갔는데도 집이 아닌 호텔 침대에 눕기만 하면 밤새 한숨도 못 자고 다음 날 일정을 망쳐 여행 자체가 부담스럽다는 분들이 많습니다.',
@@ -204,7 +193,7 @@
       p4: '평소에도 환경 변화에 따라 수면이 쉽게 무너진다면 해아림한의원에서 신경계 경계 임계치를 안정시키는 맞춤 진료를 통해 어디서나 편안히 잠드는 회복력을 길러보시기 바랍니다.'
     },
     {
-      id: 'ins-auto-faq-12', category: '스마트워치', image: '/images/faq/faq_13_vision.svg',
+      id: 'ins-auto-faq-12', category: '스마트워치', image: '',
       title: '스마트워치에 "깊은 수면이 부족하다"고 나와서 불안한데 정말 정확한가요?',
       summary: '손목 기기는 움직임과 맥박 기반 추정치로 오차가 크며, 수면 점수에 과도하게 집착해 불면이 악화되는 오소섬니아를 주의해야 합니다.',
       p1: '아침에 눈을 뜨자마자 스마트폰 수면 앱을 열어 점수가 60점대로 나오면 그때부터 괜히 머리가 무겁고 "오늘 밤은 깊은 잠 비율을 높여야지"라며 긴장하는 분들이 많습니다.',
@@ -213,7 +202,7 @@
       p4: '객관적인 수면과 신경 상태 확인이 필요할 때는 해아림한의원의 의료용 HRV 자율신경검사와 뇌파 분석을 통해 정확하게 점검받아 보시기 바랍니다.'
     },
     {
-      id: 'ins-auto-faq-13', category: '야간 쥐/경련', image: '/images/faq/faq_28_fasciculation.svg',
+      id: 'ins-auto-faq-13', category: '야간 쥐/경련', image: '',
       title: '자다가 종아리에 쥐가 나서 비명을 지르며 깨는데 수면장애와 관련이 있나요?',
       summary: '야간 하지 경련은 말초 혈류 저하, 전해질 불균형, 근육 피로가 겹쳐 수면을 급격히 끊으므로 순환 개선과 온열 이완 관리가 필요합니다.',
       p1: '깊이 잠든 새벽녘에 갑자기 종아리 근육이 돌처럼 딱딱하게 꼬이며 극심한 통증으로 잠에서 깨고, 그 여파로 한참 동안 다시 잠들지 못하는 야간 하지 경련을 겪는 분들이 많습니다.',
@@ -222,7 +211,7 @@
       p4: '야간 쥐와 수족냉증, 불면증이 반복된다면 해아림한의원에서 근육과 혈액 순환을 보강하는 작약감초 계열 맞춤 한약과 하체 경혈 침구 치료로 편안한 밤을 되찾아 드립니다.'
     },
     {
-      id: 'ins-auto-faq-14', category: '소음/배우자', image: '/images/faq/faq_12_lifestyle.svg',
+      id: 'ins-auto-faq-14', category: '소음/배우자', image: '',
       title: '배우자의 코골이나 뒤척임 때문에 매일 밤 깨는데 어떻게 해결하는 게 좋을까요?',
       summary: '타인으로 인한 반복적 수면 분절이 오래되면 조건화 불면으로 굳어지므로, 이불 분리·수면 환경 조율과 배우자 코골이 치료를 함께 진행해야 합니다.',
       p1: '본인은 잘 잘 수 있는데 옆에서 자는 배우자의 코골이 소리나 이불을 잡아당기는 움직임, 늦게 잠자리에 드는 습관 때문에 매일 새벽에 깨어 만성 불면으로 악화되는 사례가 적지 않습니다.',
@@ -231,7 +220,7 @@
       p4: '이미 수면 분절로 신경이 예민해져 혼자 자도 잠이 얕다면 해아림한의원에서 자율신경 안정과 숙면력 회복 진료를 받아보시길 권합니다.'
     },
     {
-      id: 'ins-auto-faq-15', category: '두통/어지럼', image: '/images/faq/faq_6_pots.svg',
+      id: 'ins-auto-faq-15', category: '두통/어지럼', image: '',
       title: '잠을 못 잔 날 아침에 어지럽고 눈앞이 흐릿한데 뇌에 이상이 생긴 걸까요?',
       summary: '수면 부족으로 자율신경 혈관 수축 반사와 뇌척수액 순환이 일시 저하되어 나타나는 기능성 어지럼증으로, 숙면 회복 시 호전됩니다.',
       p1: '며칠 연속 3~4시간밖에 못 자고 나면 아침에 일어설 때 핑 도는 어지럼증과 머리 멍함, 눈 초점이 잘 안 맞는 증상이 찾아와 뇌졸중이나 심각한 뇌 질환이 아닌지 덜컥 겁이 나곤 합니다.',
@@ -240,7 +229,7 @@
       p4: '해아림한의원에서는 뇌혈류 순환과 자율신경 균형을 함께 돌보는 맞춤 한약 및 두개천골요법을 통해 불면증과 동반 어지럼·멍함을 통합적으로 개선합니다.'
     },
     {
-      id: 'ins-auto-faq-16', category: '다이어트/금식', image: '/images/faq/faq_17_weight.svg',
+      id: 'ins-auto-faq-16', category: '다이어트/금식', image: '',
       title: '저녁을 굶는 간헐적 단식이나 다이어트를 시작한 뒤 불면증이 생겼어요. 왜 그런가요?',
       summary: '과도한 공복과 극단적 탄수화물 제한은 각성 호르몬 오렉신·코르티솔을 높이고 트립토판 뇌 유입을 줄여 입면과 수면 유지를 방해합니다.',
       p1: '체중 감량을 위해 오후 4시 이후 완전히 굶거나 탄수화물을 아예 끊은 뒤부터 밤에 배가 고프고 정신이 말똥해져 새벽까지 잠을 설치는 분들이 많습니다.',
@@ -249,7 +238,7 @@
       p4: '다이어트 후 무너진 수면 리듬과 자율신경 과각성이 쉽게 돌아오지 않는다면 해아림한의원에서 대사와 수면 균형을 함께 회복하는 맞춤 상담을 받아보시기 바랍니다.'
     },
     {
-      id: 'ins-auto-faq-17', category: '재발 방지', image: '/images/faq/faq_18_recovery.svg',
+      id: 'ins-auto-faq-17', category: '재발 방지', image: '',
       title: '불면증 치료로 잘 자게 되었는데, 나중에 스트레스 받으면 다시 재발하지 않을까요?',
       summary: '일시적 스트레스로 하루 이틀 설쳐도 보상 행동(낮잠·일찍 눕기)을 피하고 평소 기상 리듬을 유지하면 만성 재발 없이 빠르게 복원됩니다.',
       p1: '수개월간 고생하던 불면증이 치료 후 몰라보게 좋아져 푹 자게 된 뒤에도, 중요한 일이 생겨 하루 정도 잠을 설치면 "다시 예전으로 돌아가는 건 아닐까" 불안해하시는 분들이 많습니다.',
@@ -258,7 +247,7 @@
       p4: '해아림한의원에서는 호전 이후에도 계절 변화나 큰 일정 전후에 실천할 수 있는 개인별 수면 유지 수칙을 함께 정리해 드려 평생 건강한 수면 습관을 지키도록 돕습니다.'
     },
     {
-      id: 'ins-auto-faq-18', category: '초진 안내', image: '/images/faq/faq_1_exam.svg',
+      id: 'ins-auto-faq-18', category: '초진 안내', image: '',
       title: '불면증으로 한의원 첫 내원 시 어떤 준비를 해 가면 진료에 도움이 되나요?',
       summary: '최근 1주일 수면 패턴 메모와 현재 복용 중인 수면제·내과 약 처방전, 최근 건강검진 결과지를 지참하시면 더욱 정밀한 맞춤 진단이 가능합니다.',
       p1: '불면증으로 한의원 진료를 처음 예약하신 분들께서 "첫날에 어떤 검사를 받는지, 미리 챙겨가야 할 것이 있는지" 자주 문의해 주십니다.',
@@ -284,32 +273,32 @@
   // ──────────────────────────────────────────────────────────
   var dynamicFaqTopics = [
     {
-      id: 'ins-dyn-faq-1', category: '수면 습관', image: '/images/faq/faq_5_sleep.svg',
+      id: 'ins-dyn-faq-1', category: '수면 습관', image: '',
       title: '잠들기 전 따뜻한 우유나 바나나를 먹으면 정말 입면 속도가 빨라지나요?',
       summary: '트립토판과 칼슘이 함유된 소량의 따뜻한 우유·바나나는 심리적 안정과 세로토닌 원료 공급에 보조적 도움을 줍니다.'
     },
     {
-      id: 'ins-dyn-faq-2', category: '야간 호흡', image: '/images/faq/faq_4_vagus.svg',
+      id: 'ins-dyn-faq-2', category: '야간 호흡', image: '',
       title: '입을 벌리고 자는 구강호흡이 아침 입 마름과 얕은 잠을 유발하는 이유는 무엇인가요?',
       summary: '구강호흡은 기도 건조와 혀뿌리 처짐을 유발해 코골이 및 미세 각성을 높이므로 비강 호흡 회복과 습도 관리가 중요합니다.'
     },
     {
-      id: 'ins-dyn-faq-3', category: '직장인 불면', image: '/images/faq/faq_7_brainfog.svg',
+      id: 'ins-dyn-faq-3', category: '직장인 불면', image: '',
       title: '퇴근 후 집에서도 업무 메신저 알림을 확인하면 왜 밤잠이 얕아지나요?',
       summary: '야간 업무 자극은 뇌의 경계 회로와 교감신경을 재점화하여 멜라토닌 분비와 깊은 서파 수면 진입을 방해합니다.'
     },
     {
-      id: 'ins-dyn-faq-4', category: '주말 수면', image: '/images/faq/faq_20_morning.svg',
+      id: 'ins-dyn-faq-4', category: '주말 수면', image: '',
       title: '평일 수면 부족을 주말 낮잠으로 보충할 때 안전한 시간 기준은 무엇인가요?',
       summary: '주말 보충 수면은 기상 시각 차이를 1시간 이내로 두고 오후 2시 이전 20분 이내 짧은 낮잠으로 제한해야 생체시계가 유지됩니다.'
     },
     {
-      id: 'ins-dyn-faq-5', category: '한방 치료', image: '/images/faq/faq_8_tapering.svg',
+      id: 'ins-dyn-faq-5', category: '한방 치료', image: '',
       title: '불면증 한약을 복용하는 동안 커피나 술은 어느 정도까지 줄여야 효과가 좋나요?',
       summary: '교감신경 자극과 반동 각성을 막기 위해 치료 기간 중 오후 카페인과 취침 전 음주를 중단하면 수면 회복 속도가 크게 높아집니다.'
     },
     {
-      id: 'ins-dyn-faq-6', category: '노년기 수면', image: '/images/faq/faq_24_bladder.svg',
+      id: 'ins-dyn-faq-6', category: '노년기 수면', image: '',
       title: '어르신이 초저녁 8시부터 소파에서 조는 습관이 새벽 3시 각성으로 이어지는 이유는?',
       summary: '초저녁 선잠이 야간 수면 압력을 미리 소진시키고 생체시계를 앞당겨 새벽 조기각성을 고착시키기 때문입니다.'
     }
@@ -485,7 +474,7 @@
         date: formatKstDateOnlyFaq(slot.timestamp),
         views: slot.views,
         title: faqTitle,
-        image: getSafeFaqImage(poolItem.image || poolItem.id),
+        image: '',
         summary: poolItem.summary || faqTitle,
         content: faqContent,
         isScheduledDeterministic: true,
@@ -541,7 +530,7 @@
       author: '해아림한의원',
       date: formatKstDateOnlyFaq(now),
       views: 150 + Math.floor(Math.random() * 60),
-      image: getSafeFaqImage(chosen.image || chosen.id),
+      image: '',
       title: cleanTitle,
       summary: chosen.summary || cleanTitle,
       content: cleanContent,

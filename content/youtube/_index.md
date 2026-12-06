@@ -606,7 +606,7 @@ sections:
             <textarea id="customColContentInput" rows="13" class="w-full px-3.5 py-2.5 text-xs border border-[#badfe3] rounded-lg focus:outline-none focus:border-[#1c6e78] bg-[#fbfdfd] leading-relaxed text-[#333333] font-sans" oninput="var cc = document.getElementById('customColCharCount'); if (cc) cc.textContent = this.value.length + '자';" placeholder="상단에 제목을 입력한 후 [제목작성 즉시발행] 버튼을 누르면 이곳에 맞춤 칼럼 본문이 자동 생성되어 수정 가능한 상태로 표시됩니다..."></textarea>
           </div>
 
-          <input type="hidden" id="customColImageInput" value="/images/columns/column_1_palpitation.svg" />
+          <input type="hidden" id="customColImageInput" value="" />
         </div>
 
         <!-- Footer: 아래에 있는 확인 버튼 -->
@@ -663,9 +663,9 @@ sections:
         <!-- ══════════════════════════════════════════════════════════════
         COMMUNITY ENGINES & REAL-TIME SYNCHRONIZATION (INSOMNIA SSOT)
         ══════════════════════════════════════════════════════════════ -->
-        <script src="/js/auto_faq_engine.js?v=20261206_insomnia_v2" defer></script>
-        <script src="/js/auto_column_engine.js?v=20261206_insomnia_v2" defer></script>
-        <script src="/js/auto_review_engine.js?v=20261206_insomnia_v2" defer></script>
-        <script src="/js/healim_cloud_db.js?v=20261206_insomnia_v2" defer></script>
-        <script src="/js/healim_community_engine.js?v=20261206_insomnia_v2" defer></script>
+        <script src="/js/auto_faq_engine.js?v=20261206_insomnia_v3" defer></script>
+        <script src="/js/auto_column_engine.js?v=20261206_insomnia_v3" defer></script>
+        <script src="/js/auto_review_engine.js?v=20261206_insomnia_v3" defer></script>
+        <script src="/js/healim_cloud_db.js?v=20261206_insomnia_v3" defer></script>
+        <script src="/js/healim_community_engine.js?v=20261206_insomnia_v3" defer></script>
 ---
