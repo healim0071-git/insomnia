@@ -3477,3 +3477,36 @@ section#section-markdown:first-of-type {
     line-height: 1 !important;
   }
 }
+
+/* Footer SEO Directory (Muted teal blend into #0d3a42 + compact typography) */
+.footer-seo-directory {
+  border-top: 1px solid rgba(28, 110, 120, 0.22);
+  padding: 0.9rem 0 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  font-size: 10.5px;
+  line-height: 1.45;
+  letter-spacing: -0.015em;
+}
+.footer-seo-directory-title {
+  color: #57868e !important;
+  font-size: 10.5px;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+.footer-seo-directory-links {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.65rem;
+  row-gap: 0.2rem;
+}
+.footer-seo-directory-links a {
+  color: #46737b !important;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+.footer-seo-directory-links a:hover {
+  color: #8ab8c0 !important;
+  text-decoration: underline;
+}
