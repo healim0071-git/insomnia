@@ -251,6 +251,54 @@ sections:
         </div>
         </div>
 
+        <!-- 객관적 수면 지표 추적 기준표 (AEO/GEO 보강 · 의료법 준수) -->
+        <div class="p-5 md:p-6 rounded-xl bg-white border border-[#d6e7ea] mb-6">
+        <div class="flex items-center gap-2 mb-3">
+        <span class="w-7 h-7 rounded-full bg-[#0d3a42] text-[#fde68a] flex items-center justify-center font-bold text-xs flex-shrink-0">📊</span>
+        <h3 class="text-base md:text-lg font-bold text-[#0d3a42]">임상 경과를 확인하는 5대 객관적 수면 평가 지표 (4~8주 주기 추적)</h3>
+        </div>
+        <p class="text-xs md:text-sm text-[#555555] leading-relaxed mb-4">해아림한의원은 주관적인 기분 변화에만 의존하지 않고, 국제 수면의학에서 표준으로 활용하는 5가지 객관적 수면 지표와 HRV·뇌파 재검사를 통해 단계별 회복 경과를 투명하게 점검합니다.</p>
+        <div class="overflow-x-auto mb-3">
+        <table class="w-full text-xs sm:text-sm text-left border-collapse bg-white rounded-xl overflow-hidden border border-[#d6e7ea]">
+        <thead class="bg-[#0d3a42] text-white">
+        <tr>
+        <th class="p-3 font-bold">추적 지표</th>
+        <th class="p-3 font-bold">초진 내원 시 흔한 불면 양상</th>
+        <th class="p-3 font-bold">임상적 안정 목표 구간 (참고)</th>
+        </tr>
+        </thead>
+        <tbody class="divide-y divide-[#e2eef0] text-[#333333]">
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">입면잠복기 (SOL)</td>
+        <td class="p-3">소등 후 잠들기까지 45~120분 이상 소요</td>
+        <td class="p-3">30분 이내로 자연스럽게 입면 진입</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">야간 중도각성 (WASO)</td>
+        <td class="p-3">밤사이 2~4회 이상 각성 후 재입면 곤란</td>
+        <td class="p-3">야간 각성 0~1회 및 깨더라도 15분 내 재입면</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">수면효율 (SE)</td>
+        <td class="p-3">침대에 누운 시간 대비 실제 수면 65~75% 미만</td>
+        <td class="p-3">수면 일지 기준 수면효율 85% 이상 안정 유지</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">ISI 불면 심각도 점수</td>
+        <td class="p-3">중등도(15~21점) ~ 중증(22~28점) 구간</td>
+        <td class="p-3">정상(0~7점) 또는 경미 구간으로 단계적 하향</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">HRV 자율신경 재검사</td>
+        <td class="p-3">LF/HF 교감 과항진 · 부교감(HF·RMSSD) 저하</td>
+        <td class="p-3">교감-부교감 균형 회복 및 Total Power 탄력성 개선</td>
+        </tr>
+        </tbody>
+        </table>
+        </div>
+        <p class="text-xs text-[#64748b] leading-relaxed">※ 위 지표는 수면의학 표준 평가 기준(ISI·수면일지·HRV)을 안내하기 위한 참고 자료이며, 실제 치료 기간과 호전 속도는 개인의 체질, 유병 기간, 수면제 복용 이력 및 생활습관에 따라 차이가 있을 수 있습니다.</p>
+        </div>
+
         <!-- 통합 마무리 배너 -->
         <div class="bg-gradient-to-r from-[#0d3a42] to-[#1c6e78] text-white p-5 md:p-6 rounded-xl shadow-sm text-center md:text-left">
         <h4 class="text-base md:text-lg font-bold mb-2 flex items-center justify-center md:justify-start gap-2" style="color: #ffffff !important;">

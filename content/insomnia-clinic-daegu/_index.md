@@ -56,12 +56,39 @@ sections:
         <li class="bg-white px-4 py-3 rounded-lg border border-[#e2eef0] text-sm text-[#333333] leading-relaxed">• 수면 부족과 함께 두통, 소화불량, 기립성 어지럼증이 동반되어 일상 효율이 떨어졌다.</li>
         </ul>
         </section>
+        <section class="mb-11 bg-white rounded-2xl border-2 border-[#1c6e78]/30 p-6 md:p-7 shadow-2xs">
+        <div class="text-xs font-extrabold text-[#1c6e78] uppercase tracking-wider mb-1">DAEGU MAIN BRANCH DIRECTOR · E-E-A-T</div>
+        <h2 class="text-xl md:text-2xl font-extrabold text-[#0d3a42] mb-2">해아림한의원 대구본점 대표원장 김대억 박사 프로필 및 학술 이력</h2>
+        <p class="text-sm text-[#444444] leading-relaxed mb-5">전국 16개 해아림한의원 네트워크의 본원인 대구본점은 16여 년간 불면증·자율신경실조증·공황장애 등 두뇌·신경정신 질환을 전담 연구해 온 한방신경정신과 박사 김대억 대표원장이 초진 문진부터 정량뇌파(QEEG)·HRV 판독, 맞춤 한약·침구 처방까지 1:1 책임 진료합니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-4">
+        <h3 class="text-sm font-extrabold text-[#0d3a42] mb-2">학력 · 학회 · 방송 및 공익 강연</h3>
+        <ul class="text-xs sm:text-sm text-[#334155] space-y-1.5 leading-relaxed">
+        <li>• 해아림한의원 네트워크 본점(대구본점) 대표원장</li>
+        <li>• 한방신경정신과 박사 / 연세대학교 졸업 / 대구한의대학교 졸업</li>
+        <li>• 대한한방신경정신과학회 정회원 / 행동진단검사 전문 과정 이수</li>
+        <li>• KBS 행복발견 · MBC 리얼스토리 · 평화방송 의학 자문 출연</li>
+        <li>• 대구시 교육청 · 경남 교육청 · 대구진로진학코칭센터 두뇌건강 초청 강연</li>
+        </ul>
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-4">
+        <h3 class="text-sm font-extrabold text-[#0d3a42] mb-2">대표 저서 (2권) 및 KCI · RISS 학술 연구 논문</h3>
+        <ul class="text-xs sm:text-sm text-[#334155] space-y-1.5 leading-relaxed">
+        <li>• 저서: <a href="https://product.kyobobook.co.kr/detail/S000001851814" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] font-semibold underline">《토닥토닥 틱장애 ADHD》</a> · <a href="https://product.kyobobook.co.kr/detail/S000212414668" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] font-semibold underline">《걱정마 공황장애 자율신경실조증》</a> (공저)</li>
+        <li>• KCI 논문: <a href="https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002390708" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">Scopolamine 유발 기억력손상 흰 쥐에서 영계감조탕가용골모려의 인지기능개선과 항산화 효과</a> (동의신경정신과학회지, 2018)</li>
+        <li>• RISS 논문: <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=0516f6154cc94955b36097776a77e665" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">틱장애 증상 환자의 뇌파비교 분석</a> (2016)</li>
+        <li>• RISS 논문: <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=e0323942878eca21b7998d826d417196" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">한방신경정신과 학술 연구 논문 원문 보기</a></li>
+        </ul>
+        </div>
+        </div>
+        <p class="text-xs text-[#64748b] leading-relaxed">※ 모든 불면증·수면장애 치료 경과는 개인의 체질, 유병 기간, 복용 약물 및 생활습관에 따라 차이가 있을 수 있습니다.</p>
+        </section>
         <section class="mb-11 bg-[#0d3a42] text-white rounded-2xl p-6 md:p-7">
         <div class="text-xs font-bold text-[#9ce6ee] uppercase tracking-wider mb-1">DAEGU MAIN BRANCH</div>
-        <h2 class="text-xl font-extrabold text-white mb-2">해아림한의원 대구본점 진료 및 접근 안내</h2>
-        <p class="text-sm text-slate-200 leading-relaxed mb-4">대구도시철도 2호선 범어역 인근에 자리한 대구본점은 수성구·중구·달서구·동구 전역은 물론 동대구역 KTX 이용 환자들의 접근성이 뛰어납니다. 정밀 기능 검사와 심층 상담을 위해 사전 예약제로 운영합니다.</p>
+        <h2 class="text-xl font-extrabold text-white mb-2">해아림한의원 대구본점 진료시간 · 주차 · 오시는 길 안내</h2>
+        <p class="text-sm text-slate-200 leading-relaxed mb-4">대구도시철도 2호선 범어역 1·4번 출구 도보 3분 거리에 자리한 대구본점은 수성구·중구·달서구·동구 전역은 물론 동대구역 KTX 이용 환자들의 접근성이 뛰어납니다. 평일 월·화·수·금 20시 야간진료와 토요일 점심시간 없는 진료를 운영합니다.</p>
         <div class="bg-[#08292f] border border-[#1c6e78]/50 rounded-xl p-4 text-sm text-slate-100 leading-relaxed">
-        <strong>지점명:</strong> 해아림한의원 대구본점<br><strong>주소:</strong> 대구시 수성구 범어동 179번지 두산위브더제니스 상가 3층<br><strong>예약 문의:</strong> <a href="tel:053-751-0071" class="text-[#fde68a] font-bold underline">053-751-0071</a> (100% 예약제)
+        <strong>지점명:</strong> 해아림한의원 대구본점 (<a href="https://healim-daegu.com/" target="_blank" rel="noopener noreferrer" class="text-[#9ce6ee] underline">대구본점 공식 홈페이지</a>)<br><strong>주소:</strong> 대구광역시 수성구 달구벌대로 2435 두산위브더제니스 상가 3층 (범어역 1·4번 출구 도보 3분 · 전용 주차장 2시간 무료)<br><strong>진료시간:</strong> 월·화·수·금 12:00~20:00 (야간진료) / 토요일 11:00~16:00 (점심시간 없음) / 목·일·공휴일 휴진<br><strong>예약 문의:</strong> <a href="tel:053-751-0071" class="text-[#fde68a] font-bold underline">053-751-0071</a> (100% 사전 예약제)
         </div>
         </section>
         <section class="mb-11">

@@ -226,6 +226,75 @@ sections:
         </div>
         </div>
 
+        <!-- 객관적 검사 장비 수치 기준표 & 초진 검사 타임라인 (AEO/GEO 보강) -->
+        <section class="bg-white p-6 md:p-10 rounded-2xl border border-[#e2e8ea] shadow-sm mb-12">
+        <div class="flex items-center gap-2 mb-3">
+        <span class="w-2.5 h-2.5 rounded-full bg-[#1c6e78] flex-shrink-0"></span>
+        <h2 class="text-xl md:text-2xl font-extrabold text-[#0d3a42]">초진 정밀 검사 실제 진행 순서 및 객관적 수치 해석 기준</h2>
+        </div>
+        <p class="text-sm md:text-base text-[#444444] leading-relaxed mb-6">처음 내원하시면 총 <strong>약 60~80분</strong> 동안 아래 4단계 순서로 비침습(무통증) 기능 검사와 1:1 심층 판독을 진행하며, 측정된 표준 지표를 토대로 불면증의 심각도와 과각성 패턴을 객관적으로 확인합니다.</p>
+        <h3 class="font-bold text-[#0d3a42] text-base mb-3">1. 초진 4단계 검사 타임라인 (총 60~80분 · 사전 예약제)</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-8">
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STEP 01 · 약 15분</div>
+        <div class="font-bold text-sm text-[#0d3a42] mb-1">수면 척도(ISI·PSQI) 및 생활 문진</div>
+        <p class="text-xs text-[#555555] leading-relaxed">입면 소요 시간, 야간 각성 빈도, 수면제 복용 이력 및 주간 피로도를 표준 설문으로 기록합니다.</p>
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STEP 02 · 약 20분</div>
+        <div class="font-bold text-sm text-[#0d3a42] mb-1">HRV 자율신경 · 뇌파(QEEG) 측정</div>
+        <p class="text-xs text-[#555555] leading-relaxed">통증 없는 센서로 심박변이도(교감·부교감 균형)와 대뇌 고베타파·알파파 각성 패턴을 정량 측정합니다.</p>
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STEP 03 · 약 20~25분</div>
+        <div class="font-bold text-sm text-[#0d3a42] mb-1">원장 1:1 결과 판독 및 변증 상담</div>
+        <p class="text-xs text-[#555555] leading-relaxed">검사 그래프와 맥진·복진 소견을 교차 설명하고, 체질별 불면 유형과 예상 회복 로드맵을 안내합니다.</p>
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STEP 04 · 약 15~20분</div>
+        <div class="font-bold text-sm text-[#0d3a42] mb-1">1차 신경 이완 치료 및 수면 루틴 처방</div>
+        <p class="text-xs text-[#555555] leading-relaxed">맞춤 처방 설계와 함께 침구·경추 이완 시술 및 가정에서 바로 적용할 수면 일지 가이드를 제공합니다.</p>
+        </div>
+        </div>
+        <h3 class="font-bold text-[#0d3a42] text-base mb-3">2. 주요 검사 장비 및 객관적 수치 지표 해석표</h3>
+        <div class="overflow-x-auto mb-6">
+        <table class="w-full text-xs sm:text-sm text-left border-collapse bg-white rounded-xl overflow-hidden border border-[#d6e7ea]">
+        <thead class="bg-[#0d3a42] text-white">
+        <tr>
+        <th class="p-3 font-bold">검사 도구</th>
+        <th class="p-3 font-bold">핵심 측정 수치·지표</th>
+        <th class="p-3 font-bold">임상적 해석 기준 (참고)</th>
+        </tr>
+        </thead>
+        <tbody class="divide-y divide-[#e2eef0] text-[#333333]">
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">ISI (불면증 심각도 척도)</td>
+        <td class="p-3">총점 0~28점 (7문항)</td>
+        <td class="p-3">0~7점 정상 · 8~14점 경계/경도 · 15~21점 중등도 불면 · 22~28점 중증 불면으로 단계 평가</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">PSQI (피츠버그 수면의 질)</td>
+        <td class="p-3">총점 0~21점 · 수면효율(SE %)</td>
+        <td class="p-3">총점 5점 초과 시 수면의 질 저하 시사 · 정상 수면효율(총 수면시간/침대 체류시간) 85% 이상 목표</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">HRV (심박변이도 검사)</td>
+        <td class="p-3">Total Power(TP), LF/HF 비율, HF·RMSSD</td>
+        <td class="p-3">LF/HF 상승 시 야간 교감신경 과항진 · HF·RMSSD 저하 시 부교감 이완력 약화 · TP 저하 시 만성 탈진</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">QEEG (정량 뇌파 검사)</td>
+        <td class="p-3">고베타파(20~30Hz) vs 알파·세타파 비율</td>
+        <td class="p-3">안정 시 고베타파 과잉 시 입면 지연·잡념 과각성 · 알파→세타 전환 지연 시 얕은 잠과 잦은 각성</td>
+        </tr>
+        </tbody>
+        </table>
+        </div>
+        <div class="bg-[#f2f7f7] rounded-xl border border-[#cde3e6] p-4 text-xs sm:text-sm text-[#334155] leading-relaxed">
+        <strong class="text-[#0d3a42]">검사 전 권장 준비 수칙:</strong> 정확한 HRV·뇌파 측정을 위해 검사 3~4시간 전부터 커피·에너지음료 등 카페인을 피하고, 기존 복용 중인 수면제·안정제는 임의로 끊지 말고 약품명(처방전)만 지참해 주세요.
+        </div>
+        </section>
+
         <!-- 딥 스프루스 신뢰 배너 -->
         <div class="healim-spruce-banner">
         <p>과잉진료를 방지하기 위해 꼭 필요한 정밀 검사만을 투명하게 선별 진행합니다.</p>

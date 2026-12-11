@@ -19,6 +19,9 @@ User-agent: Googlebot
 Allow: /
 
 # OpenAI / ChatGPT Search (GEO/AEO)
+User-agent: OAI-SearchBot
+Allow: /
+
 User-agent: GPTBot
 Allow: /
 
@@ -55,6 +58,7 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
-# Sitemaps & RSS Feeds
+# Sitemaps, RSS Feeds & AI Entity Summary
 Sitemap: https://healim-insomnia.com/sitemap.xml
 Sitemap: https://healim-insomnia.com/rss.xml
+# LLMs Entity Summary: https://healim-insomnia.com/llms.txt
