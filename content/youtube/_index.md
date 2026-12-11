@@ -58,11 +58,11 @@ sections:
         <div id="youtube" class="scroll-mt-28"></div>
         <div class="board-control-bar" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1.5rem;">
         <div class="flex items-center gap-2 text-xs text-[#0d3a42] bg-[#f0f7f8] px-3.5 py-2 rounded-lg border border-[#cde3e6]" id="youtubeSyncStatus">
-        <span class="inline-block w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
-        <span><strong>해아림TV 공식 채널 (@healimtv)</strong> 불면증 영상 매일 00:00 자동 연동 활성화</span>
+        <span class="inline-block w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+        <span><strong>해아림TV 공식 채널 (@healimtv)</strong> 불면증 의학 영상</span>
         <span class="text-[#888888] mx-1">|</span>
         <a href="https://www.youtube.com/@healimtv" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] font-bold hover:underline inline-flex items-center gap-1">@healimtv 바로가기 ↗</a>
-        <button type="button" onclick="syncHealimtvChannel(true)" class="ml-1 text-xs px-2.5 py-1 bg-white border border-[#badfe3] rounded hover:bg-[#eaf3f4] text-[#1c6e78] transition-colors" title="채널 불면증 최신 영상 즉시 새로고침">🔄 최신 동기화</button>
+        <span id="youtubeAdminSyncControls" style="display: none;" class="items-center gap-1.5"></span>
         </div>
         <div class="board-actions">
         <button type="button" class="btn-write-post" id="btnWriteYoutube" onclick="openWriteModal('youtube')" style="display: none;">

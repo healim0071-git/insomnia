@@ -58,14 +58,7 @@ sections:
         <div id="reviews" class="scroll-mt-16 md:scroll-mt-24"></div>
         <!-- Control Bar with Auto-Publishing Status (healim0071 Superadmin Only) -->
         <div class="board-control-bar" id="reviewAdminControlBar" style="display: none; justify-content: space-between; align-items: center; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.75rem;">
-        <div id="autoReviewStatusBadge" class="flex items-center gap-2 text-xs text-[#0d3a42] bg-[#f0f7f8] border border-[#badfe3] px-3.5 py-2 rounded-lg" style="display: none;">
-          <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
-          <span><strong>불면증 치료후기 자동 발행</strong>: 4개월당 2~6회 (랜덤 일시)</span>
-          <span class="text-[#888888] mx-1">|</span>
-          <span id="autoReviewNextScheduleText" class="text-[#1c6e78] font-semibold">다음 예정: 확인 중...</span>
-          <button type="button" id="btnTriggerReviewPublish" onclick="triggerAutoReviewPublishManual()" class="ml-1 text-xs px-2.5 py-1 bg-white border border-[#badfe3] rounded hover:bg-[#eaf3f4] text-[#1c6e78] font-bold transition-colors shadow-2xs" title="스케줄 대기 없이 지금 즉시 1편 자동 발행">⚡ 즉시 1편 발행</button>
-          <button type="button" onclick="forceSyncAllCommunity('reviews')" class="ml-1 text-xs px-2.5 py-1 bg-[#1c6e78] text-white rounded hover:bg-[#0d3a42] font-bold transition-colors shadow-2xs" title="치료후기 카테고리 최신 SSOT 즉시 동기화">🔄 최신 동기화</button>
-        </div>
+        <div id="autoReviewStatusBadge" class="flex items-center gap-2 text-xs text-[#0d3a42] bg-[#f0f7f8] border border-[#badfe3] px-3.5 py-2 rounded-lg" style="display: none;"></div>
         <div class="board-actions" style="margin-left: auto;">
         <button type="button" class="btn-write-post" id="btnWriteReview" onclick="checkAuthAndOpenWrite('reviews')" style="display: none;">
         <span>✏️ 치료후기 작성</span>

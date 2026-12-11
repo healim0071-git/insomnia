@@ -750,4 +750,106 @@
   document.addEventListener('visibilitychange', function() {
     if (!document.hidden) syncBottomCommunity();
   });
+
+  // ── Superadmin-Only Dynamic Auto-Publish & Sync Controls Hydrator ──
+  // Keeps static HTML 100% free of "자동 발행 / 자동 연동" strings for logged-out visitors & crawlers.
+  function hydrateSuperAdminAutoBadges() {
+    var isSuper = false;
+    try {
+      var raw = localStorage.getItem('healim_auth_user');
+      if (raw) {
+        var u = JSON.parse(raw);
+        isSuper = !!(u && (u.uid === 'healim0071' || u.id === 'healim0071' || u.grade === 'superadmin' || u.role === 'superadmin' || (u.role === 'admin' && (u.uid === 'healim0071' || u.id === 'healim0071'))));
+      }
+    } catch (e) {}
+
+    var colBadge = document.getElementById('autoColumnStatusBadge');
+    if (colBadge) {
+      if (isSuper) {
+        if (!colBadge.dataset.hydrated) {
+          colBadge.innerHTML =
+            '<span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>' +
+            '<span><strong>불면증 치료칼럼 자동 발행</strong>: 주 4~5회 (오전 08:00~11:00 랜덤)</span>' +
+            '<span class="text-[#888888] mx-1">|</span>' +
+            '<span id="autoColumnNextScheduleText" class="text-[#1c6e78] font-semibold">다음 예정: 확인 중...</span>' +
+            '<button type="button" id="btnTriggerColumnPublish" onclick="triggerAutoColumnPublishManual()" class="ml-1 text-xs px-2.5 py-1 bg-white border border-[#badfe3] rounded hover:bg-[#eaf3f4] text-[#1c6e78] font-bold transition-colors shadow-2xs" title="스케줄 대기 없이 지금 즉시 1편 자동 발행">⚡ 즉시 1편 발행</button>' +
+            '<button type="button" id="btnOpenCustomTitleColumnModal" onclick="openCustomTitleColumnModal()" class="ml-1 text-xs px-2.5 py-1 bg-[#1c6e78] text-white rounded hover:bg-[#0d3a42] font-bold transition-colors shadow-2xs" title="제목을 직접 입력하여 맞춤 임상 칼럼 생성 및 발행">✍️ 제목설정발행</button>' +
+            '<button type="button" onclick="forceSyncAllCommunity(\'columns\')" class="ml-1 text-xs px-2.5 py-1 bg-[#1c6e78] text-white rounded hover:bg-[#0d3a42] font-bold transition-colors shadow-2xs" title="칼럼 카테고리 최신 SSOT 즉시 동기화">🔄 최신 동기화</button>';
+          colBadge.dataset.hydrated = '1';
+        }
+        colBadge.style.display = 'flex';
+      } else {
+        colBadge.innerHTML = '';
+        delete colBadge.dataset.hydrated;
+        colBadge.style.display = 'none';
+      }
+    }
+
+    var faqBadge = document.getElementById('autoFaqStatusBadge');
+    if (faqBadge) {
+      if (isSuper) {
+        if (!faqBadge.dataset.hydrated) {
+          faqBadge.innerHTML =
+            '<span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>' +
+            '<span><strong>불면증 FAQ 자동 발행</strong>: 주 2~3회 (오전 08:00~11:00 랜덤)</span>' +
+            '<span class="text-[#888888] mx-1">|</span>' +
+            '<span id="autoFaqNextScheduleText" class="text-[#1c6e78] font-semibold">다음 예정: 확인 중...</span>' +
+            '<button type="button" id="btnTriggerFaqPublish" onclick="triggerAutoFaqPublishManual()" class="ml-1 text-xs px-2.5 py-1 bg-white border border-[#badfe3] rounded hover:bg-[#eaf3f4] text-[#1c6e78] font-bold transition-colors shadow-2xs" title="스케줄 대기 없이 지금 즉시 1편 자동 발행">⚡ 즉시 1편 발행</button>' +
+            '<button type="button" onclick="forceSyncAllCommunity(\'faq\')" class="ml-1 text-xs px-2.5 py-1 bg-[#1c6e78] text-white rounded hover:bg-[#0d3a42] font-bold transition-colors shadow-2xs" title="FAQ 카테고리 최신 SSOT 즉시 동기화">🔄 최신 동기화</button>';
+          faqBadge.dataset.hydrated = '1';
+        }
+        faqBadge.style.display = 'flex';
+      } else {
+        faqBadge.innerHTML = '';
+        delete faqBadge.dataset.hydrated;
+        faqBadge.style.display = 'none';
+      }
+    }
+
+    var revBadge = document.getElementById('autoReviewStatusBadge');
+    if (revBadge) {
+      if (isSuper) {
+        if (!revBadge.dataset.hydrated) {
+          revBadge.innerHTML =
+            '<span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>' +
+            '<span><strong>불면증 치료후기 자동 발행</strong>: 4개월당 2~6회 (랜덤 일시)</span>' +
+            '<span class="text-[#888888] mx-1">|</span>' +
+            '<span id="autoReviewNextScheduleText" class="text-[#1c6e78] font-semibold">다음 예정: 확인 중...</span>' +
+            '<button type="button" id="btnTriggerReviewPublish" onclick="triggerAutoReviewPublishManual()" class="ml-1 text-xs px-2.5 py-1 bg-white border border-[#badfe3] rounded hover:bg-[#eaf3f4] text-[#1c6e78] font-bold transition-colors shadow-2xs" title="스케줄 대기 없이 지금 즉시 1편 자동 발행">⚡ 즉시 1편 발행</button>' +
+            '<button type="button" onclick="forceSyncAllCommunity(\'reviews\')" class="ml-1 text-xs px-2.5 py-1 bg-[#1c6e78] text-white rounded hover:bg-[#0d3a42] font-bold transition-colors shadow-2xs" title="치료후기 카테고리 최신 SSOT 즉시 동기화">🔄 최신 동기화</button>';
+          revBadge.dataset.hydrated = '1';
+        }
+        revBadge.style.display = 'flex';
+      } else {
+        revBadge.innerHTML = '';
+        delete revBadge.dataset.hydrated;
+        revBadge.style.display = 'none';
+      }
+    }
+
+    var ytAdmin = document.getElementById('youtubeAdminSyncControls');
+    if (ytAdmin) {
+      if (isSuper) {
+        if (!ytAdmin.dataset.hydrated) {
+          ytAdmin.innerHTML =
+            '<span class="text-[#888888] mx-1">|</span>' +
+            '<span class="text-[#1c6e78] font-semibold">매일 00:00 자동 연동</span>' +
+            '<button type="button" onclick="syncHealimtvChannel(true)" class="ml-1 text-xs px-2.5 py-1 bg-white border border-[#badfe3] rounded hover:bg-[#eaf3f4] text-[#1c6e78] transition-colors" title="채널 불면증 최신 영상 즉시 새로고침">🔄 최신 동기화</button>';
+          ytAdmin.dataset.hydrated = '1';
+        }
+        ytAdmin.style.display = 'inline-flex';
+      } else {
+        ytAdmin.innerHTML = '';
+        delete ytAdmin.dataset.hydrated;
+        ytAdmin.style.display = 'none';
+      }
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', hydrateSuperAdminAutoBadges);
+  } else {
+    hydrateSuperAdminAutoBadges();
+  }
+  window.addEventListener('storage', hydrateSuperAdminAutoBadges);
 })();
