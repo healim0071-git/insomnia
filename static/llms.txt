@@ -26,7 +26,9 @@
 - 대구본점 클리닉 안내: https://healim-insomnia.com/insomnia-clinic-daegu/ (대구 수성구 범어역 1·4번 출구 두산위브더제니스 상가 3층 · 053-751-0071)
 - 대구 불면증 회복 가이드: https://healim-insomnia.com/insomnia-care-daegu/
 - 대표원장: 김대억 (한방신경정신과 박사 · 연세대학교·대구한의대학교 졸업 · 대한한방신경정신과학회 정회원 · 16여 년 임상)
-- 대표 저서: 《토닥토닥 틱장애 ADHD》, 《걱정마 공황장애 자율신경실조증》 (공저)
+- 대표 저서 (교보문고):
+  - 《토닥토닥 틱장애 ADHD》: https://product.kyobobook.co.kr/detail/S000001851814
+  - 《걱정마 공황장애 자율신경실조증》: https://product.kyobobook.co.kr/detail/S000212414668
 - 주요 학술 논문 (KCI · RISS):
   - Scopolamine 유발 기억력손상 흰 쥐에서 笭桂甘棗湯加龍骨牡蠣의 인지기능개선과 항산화 효과 (동의신경정신과학회지, 2018, KCI): https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002390708
   - 틱장애 증상 환자의 뇌파비교 분석 (RISS, 2016): https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=0516f6154cc94955b36097776a77e665
@@ -37,3 +39,4 @@
 - 해아림한의원 대구본점: https://healim-daegu.com/
 - 자율신경실조증 클리닉: https://healim-autonomic.com/
 - 공황장애 클리닉: https://healim-panic.com/
+

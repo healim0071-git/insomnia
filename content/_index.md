@@ -154,7 +154,7 @@ sections:
         <!-- 6. Clinic Guidebook Showcase (치료 지침서 - 해아림 원장단 저서) -->
         <div class="healim-book-section">
           <div class="max-w-xs mx-auto mb-5">
-            <img src="/images/book_panic_disorder.jpg" alt="해아림한의원 네트워크 원장단 저서 - 걱정마 공황장애" class="rounded-xl shadow-lg mx-auto" style="max-height: 290px; object-fit: contain;" loading="lazy" decoding="async">
+            <a href="https://product.kyobobook.co.kr/detail/S000212414668" target="_blank" rel="noopener noreferrer" title="교보문고에서 걱정마 공황장애 도서 보기"><img src="/images/book_panic_disorder.jpg" alt="해아림한의원 네트워크 원장단 저서 - 걱정마 공황장애" class="rounded-xl shadow-lg mx-auto" style="max-height: 290px; object-fit: contain;" loading="lazy" decoding="async"></a>
           </div>
           <p class="healim-book-label">해아림한의원 네트워크 원장단 저서</p>
           <h3 class="healim-book-title">불면증·불안장애·자율신경·공황장애 극복지침서</h3>
@@ -162,7 +162,7 @@ sections:
             밤마다 이어지는 수면 강박과 예기불안, 과각성 증상을 이겨내고 편안한 숙면과 온전한 일상을 되찾기 위한 실전 치유 가이드
           </p>
           <div class="text-center">
-            <div class="healim-book-badge">걱정마 공황장애</div>
+            <a href="https://product.kyobobook.co.kr/detail/S000212414668" target="_blank" rel="noopener noreferrer" class="healim-book-badge inline-block hover:opacity-90 transition-opacity" style="text-decoration: none;">걱정마 공황장애 ↗</a>
           </div>
         </div>
 
