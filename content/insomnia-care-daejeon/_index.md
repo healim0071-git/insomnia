@@ -50,7 +50,7 @@ sections:
         </tr>
         <tr>
         <td class="p-3.5 font-bold text-[#0d3a42]">거북목·경추 긴장형</td>
-        <td class="p-3.5">후두하근 경직으로 뇌척수액·혈류 순환 저하</td>
+        <td class="p-3.5">후두하근·상부 경추 경직으로 인한 두경부 긴장 및 입면 장애</td>
         <td class="p-3.5">경추 약침·두개천골요법(CST) + 베개 높이·자세 교정</td>
         </tr>
         </tbody>

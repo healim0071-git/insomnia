@@ -242,56 +242,124 @@ sections:
         </div>
         <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-4">
         <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STEP 02 · 약 20분</div>
-        <div class="font-bold text-sm text-[#0d3a42] mb-1">HRV 자율신경 · 뇌파(QEEG) 측정</div>
-        <p class="text-xs text-[#555555] leading-relaxed">통증 없는 센서로 심박변이도(교감·부교감 균형)와 대뇌 고베타파·알파파 각성 패턴을 정량 측정합니다.</p>
+        <div class="font-bold text-sm text-[#0d3a42] mb-1">HRV 심박변이도 · 정량 뇌파(QEEG) 보조 측정</div>
+        <p class="text-xs text-[#555555] leading-relaxed">조용한 좌위 안정 상태에서 5분간 비침습 센서로 심박변이도(RMSSD·HF·TP 등)와 안정 시 대뇌 각성 패턴을 보조 측정합니다.</p>
         </div>
         <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-4">
         <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STEP 03 · 약 20~25분</div>
-        <div class="font-bold text-sm text-[#0d3a42] mb-1">원장 1:1 결과 판독 및 변증 상담</div>
-        <p class="text-xs text-[#555555] leading-relaxed">검사 그래프와 맥진·복진 소견을 교차 설명하고, 체질별 불면 유형과 예상 회복 로드맵을 안내합니다.</p>
+        <div class="font-bold text-sm text-[#0d3a42] mb-1">원장 1:1 결과 판독 · 감별진단 · 변증 상담</div>
+        <p class="text-xs text-[#555555] leading-relaxed">임상 문진·수면 척도·보조 생체신호와 맥진·복진 소견을 종합 해석하며, 수면무호흡증 등 타 수면질환 의심 시 수면다원검사(PSG)를 안내합니다.</p>
         </div>
         <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-4">
         <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STEP 04 · 약 15~20분</div>
-        <div class="font-bold text-sm text-[#0d3a42] mb-1">1차 신경 이완 치료 및 수면 루틴 처방</div>
-        <p class="text-xs text-[#555555] leading-relaxed">맞춤 처방 설계와 함께 침구·경추 이완 시술 및 가정에서 바로 적용할 수면 일지 가이드를 제공합니다.</p>
+        <div class="font-bold text-sm text-[#0d3a42] mb-1">1차 신경 이완 치료 및 수면일기·CBT-I 안내</div>
+        <p class="text-xs text-[#555555] leading-relaxed">체질 맞춤 한방 치료 설계와 함께 자극조절·수면일기 기록법 등 근거 기반 수면 행동 가이드를 제공합니다.</p>
         </div>
         </div>
-        <h3 class="font-bold text-[#0d3a42] text-base mb-3">2. 주요 검사 장비 및 객관적 수치 지표 해석표</h3>
+        <h3 class="font-bold text-[#0d3a42] text-base mb-3">2. 주요 평가 도구 및 검사 지표 해석 원칙</h3>
         <div class="overflow-x-auto mb-6">
         <table class="w-full text-xs sm:text-sm text-left border-collapse bg-white rounded-xl overflow-hidden border border-[#d6e7ea]">
         <thead class="bg-[#0d3a42] text-white">
         <tr>
-        <th class="p-3 font-bold">검사 도구</th>
-        <th class="p-3 font-bold">핵심 측정 수치·지표</th>
-        <th class="p-3 font-bold">임상적 해석 기준 (참고)</th>
+        <th class="p-3 font-bold">평가·검사 도구</th>
+        <th class="p-3 font-bold">측정 방식 및 핵심 지표</th>
+        <th class="p-3 font-bold">임상적 해석 기준 및 한계 (의료진 종합 판독)</th>
         </tr>
         </thead>
         <tbody class="divide-y divide-[#e2eef0] text-[#333333]">
         <tr>
-        <td class="p-3 font-bold text-[#0d3a42]">ISI (불면증 심각도 척도)</td>
-        <td class="p-3">총점 0~28점 (7문항)</td>
-        <td class="p-3">0~7점 정상 · 8~14점 경계/경도 · 15~21점 중등도 불면 · 22~28점 중증 불면으로 단계 평가</td>
+        <td class="p-3 font-bold text-[#0d3a42]">임상 면담 · 수면일기<br>(1차 표준 진단)</td>
+        <td class="p-3">DSM-5 · ICSD-3 기준<br>SOL · WASO · 수면효율(SE)</td>
+        <td class="p-3">주 3회 이상, 3개월 이상 수면 곤란과 주간 기능 저하가 지속될 때 만성 불면장애로 평가합니다. 수면일기는 치료 전후 <strong>수면 경과 평가 지표</strong>의 핵심 기준입니다.</td>
         </tr>
         <tr>
-        <td class="p-3 font-bold text-[#0d3a42]">PSQI (피츠버그 수면의 질)</td>
-        <td class="p-3">총점 0~21점 · 수면효율(SE %)</td>
-        <td class="p-3">총점 5점 초과 시 수면의 질 저하 시사 · 정상 수면효율(총 수면시간/침대 체류시간) 85% 이상 목표</td>
+        <td class="p-3 font-bold text-[#0d3a42]">ISI · PSQI<br>(표준 수면 척도)</td>
+        <td class="p-3">ISI 0~28점 (7문항)<br>PSQI 0~21점</td>
+        <td class="p-3">ISI 0~7점 정상 · 8~14점 경계/경도 · 15~21점 중등도 · 22~28점 중증. PSQI 5점 초과 시 수면의 질 저하를 시사하며, 4주 간격 재측정으로 경과를 추적합니다.</td>
         </tr>
         <tr>
-        <td class="p-3 font-bold text-[#0d3a42]">HRV (심박변이도 검사)</td>
-        <td class="p-3">Total Power(TP), LF/HF 비율, HF·RMSSD</td>
-        <td class="p-3">LF/HF 상승 시 야간 교감신경 과항진 · HF·RMSSD 저하 시 부교감 이완력 약화 · TP 저하 시 만성 탈진</td>
+        <td class="p-3 font-bold text-[#0d3a42]">HRV 심박변이도<br>(자율신경 보조 지표)</td>
+        <td class="p-3">안정 좌위 5분 측정 · 잡음 보정<br>RMSSD · HF · Total Power · LF/HF</td>
+        <td class="p-3">RMSSD·HF는 부교감(미주신경) 이완 탄력성을, Total Power는 전반적 자율신경 변동성을 반영합니다. <strong>2026 국제 HRV 가이드라인</strong>에 따라 <strong>LF/HF 비율은 단독으로 교감신경 과항진이나 자율신경 균형을 단정하는 지표로 사용하지 않으며</strong>, 호흡·압수용체 반사 영향을 고려해 전체 지표 및 문진과 함께 보조적으로 해석합니다.</td>
         </tr>
         <tr>
-        <td class="p-3 font-bold text-[#0d3a42]">QEEG (정량 뇌파 검사)</td>
-        <td class="p-3">고베타파(20~30Hz) vs 알파·세타파 비율</td>
-        <td class="p-3">안정 시 고베타파 과잉 시 입면 지연·잡념 과각성 · 알파→세타 전환 지연 시 얕은 잠과 잦은 각성</td>
+        <td class="p-3 font-bold text-[#0d3a42]">QEEG 정량 뇌파<br>(각성 경향 보조 지표)</td>
+        <td class="p-3">폐안 안정 시 뇌파 스펙트럼<br>고베타파(20~30Hz) · 알파·세타파</td>
+        <td class="p-3">불면증을 단독 진단하는 확증 검사가 아니며, 입면 전 인지적 긴장·과각성 경향과 이완 훈련(뉴로피드백) 반응성을 참고하는 <strong>보조 평가 도구</strong>로 활용합니다.</td>
         </tr>
         </tbody>
         </table>
         </div>
-        <div class="bg-[#f2f7f7] rounded-xl border border-[#cde3e6] p-4 text-xs sm:text-sm text-[#334155] leading-relaxed">
-        <strong class="text-[#0d3a42]">검사 전 권장 준비 수칙:</strong> 정확한 HRV·뇌파 측정을 위해 검사 3~4시간 전부터 커피·에너지음료 등 카페인을 피하고, 기존 복용 중인 수면제·안정제는 임의로 끊지 말고 약품명(처방전)만 지참해 주세요.
+        <div class="bg-[#f2f7f7] rounded-xl border border-[#cde3e6] p-4 text-xs sm:text-sm text-[#334155] leading-relaxed mb-8">
+        <strong class="text-[#0d3a42]">검사 표준화 준비 수칙 및 의료진 판독 원칙:</strong> HRV·뇌파 측정의 재현성을 높이기 위해 검사 3~4시간 전 카페인·니코틴·과격한 운동을 피하고 5분 이상 충분히 안정을 취한 뒤 측정합니다. 측정 수치는 기계 출력값만 단편적으로 보지 않고, 담당 원장이 수면일기·복용 약물(베타차단제·향정신성 약물 등)·연령·호흡 패턴을 함께 반영해 해석합니다. 기존 복용 중인 수면제·안정제는 임의로 중단하지 말고 처방전(약품명)만 지참해 주세요.
+        </div>
+
+        <h3 class="font-bold text-[#0d3a42] text-base mb-3">3. 불면증 감별진단 및 수면다원검사(PSG)·타과 전문의 의뢰 기준</h3>
+        <p class="text-xs sm:text-sm text-[#444444] leading-relaxed mb-4">모든 수면장애가 단순 불면증은 아닙니다. 국내·국제 임상진료지침에 따라 아래 질환이 의심되거나 동반된 경우에는 한방 단독 진료에 머무르지 않고 <strong>수면클리닉(수면다원검사 PSG) 또는 정신건강의학과·신경과 전문의 협진 및 의뢰</strong>를 우선 권고합니다.</p>
+        <div class="overflow-x-auto mb-8">
+        <table class="w-full text-xs sm:text-sm text-left border-collapse bg-white rounded-xl overflow-hidden border border-[#d6e7ea]">
+        <thead class="bg-[#1c6e78] text-white">
+        <tr>
+        <th class="p-3 font-bold">감별 필요 질환</th>
+        <th class="p-3 font-bold">의심되는 대표 임상 신호</th>
+        <th class="p-3 font-bold">권장 조치 및 의뢰 기준</th>
+        </tr>
+        </thead>
+        <tbody class="divide-y divide-[#e2eef0] text-[#333333]">
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">폐쇄성 수면무호흡증 (OSA)</td>
+        <td class="p-3">심한 코골이, 수면 중 호흡 멈춤 목격, 숨 막힘으로 각성, 기상 시 입마름·두통, 극심한 주간 졸림</td>
+        <td class="p-3"><strong>야간 수면다원검사(PSG) 필수 권고</strong> (무호흡-저호흡 지수 AHI 평가 및 양압기·이비인후과적 평가 우선)</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">하지불안증후군 (RLS) · 주기성 사지운동</td>
+        <td class="p-3">저녁·취침 시 다리가 근질거리거나 벌레가 기어가는 불쾌감, 다리를 움직여야 일시 호전</td>
+        <td class="p-3"><strong>신경과·내과 혈액검사(혈청 페리틴·철분 저장량)</strong> 및 필요 시 수면다원검사 협진 안내</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">렘수면행동장애 (RBD) · 사건수면</td>
+        <td class="p-3">꿈 내용을 그대로 행동으로 옮기며 소리를 지르거나 팔다리를 휘둘러 본인·배우자 부상 위험</td>
+        <td class="p-3"><strong>비디오 수면다원검사(vPSG) 및 신경과 전문의 진료 의뢰</strong> (신경퇴행성 질환 조기 감별 중요)</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">중증 우울증 · 양극성장애 · 급성 자해 위험</td>
+        <td class="p-3">지속적인 절망감·극단적 생각, 수면 욕구 자체가 사라지는 조증 삽화, 심한 환청·망상 동반</td>
+        <td class="p-3"><strong>정신건강의학과 전문의 즉시 협진·의뢰</strong> (응급 시 자살예방상담전화 109 또는 응급실 내원 안내)</td>
+        </tr>
+        </tbody>
+        </table>
+        </div>
+
+        <h3 class="font-bold text-[#0d3a42] text-base mb-3">4. 해아림 불면증 클리닉이 따르고자 노력하는 3대 국제·국내 의학 가이드라인</h3>
+        <p class="text-xs sm:text-sm text-[#444444] leading-relaxed mb-4">해아림한의원 불면증 클리닉은 과학적 근거 수준에 부합하는 안전한 수면 진료를 지향하며, 아래의 국제·국내 최신 임상진료지침과 생체신호 해석 기준을 진료와 설명 과정에 충실히 반영하고자 노력하고 있습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-5 flex flex-col justify-between">
+        <div>
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">GUIDELINE 01 · AASM (2021)</div>
+        <h4 class="font-bold text-sm text-[#0d3a42] mb-2">미국수면의학회(AASM) 만성 불면증 행동·심리치료 임상진료지침</h4>
+        <p class="text-xs text-[#444444] leading-relaxed mb-3">성인 만성 불면장애의 1차 표준치료로 <strong>다요소 인지행동치료(CBT-I: 수면제한·자극조절·인지재구성·이완훈련)</strong>를 강력 권고(Strong Recommendation)하며, 단순 수면위생 교육 단독 시행은 치료 효과가 불충분하다고 명시합니다.</p>
+        <p class="text-xs text-[#0d3a42] font-medium leading-relaxed mb-3"><strong>해아림 적용 원칙:</strong> 단순 생활 안내에 그치지 않고, 수면일기 기반의 다요소 CBT-I 행동 프로토콜을 한방 치료와 체계적으로 병행하도록 안내합니다.</p>
+        </div>
+        <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7853203/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#1c6e78] underline hover:text-[#0d3a42]">원문 확인 (PMC7853203) ↗</a>
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-5 flex flex-col justify-between">
+        <div>
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">GUIDELINE 02 · KNPA (2020)</div>
+        <h4 class="font-bold text-sm text-[#0d3a42] mb-2">한국 성인 불면증 진단 및 치료 임상진료지침</h4>
+        <p class="text-xs text-[#444444] leading-relaxed mb-3">병력 청취·수면일기·표준 척도(ISI·PSQI)로 만성 불면장애(주 3회 이상·3개월 이상)를 진단하고, CBT-I를 1차 치료로 우선 고려하며, 수면제는 단기·최소 유효 용량 사용 및 점진적 감량을 권고합니다. 수면무호흡증 등 타 수면질환이 의심될 때 수면다원검사(PSG)를 시행하도록 정합니다.</p>
+        <p class="text-xs text-[#0d3a42] font-medium leading-relaxed mb-3"><strong>해아림 적용 원칙:</strong> 감별진단 기준에 따라 PSG·전문의 의뢰가 필요한 경우를 명확히 구분하고, 수면제 감량은 반드시 기존 처방 의사와 협의하여 단계적으로 진행하도록 안내합니다.</p>
+        </div>
+        <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7711116/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#1c6e78] underline hover:text-[#0d3a42]">원문 확인 (PMC7711116) ↗</a>
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-5 flex flex-col justify-between">
+        <div>
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">GUIDELINE 03 · AJP-Heart (2026)</div>
+        <h4 class="font-bold text-sm text-[#0d3a42] mb-2">2026 HRV 심박변이도 측정·해석 엄격성 및 재현성 가이드라인</h4>
+        <p class="text-xs text-[#444444] leading-relaxed mb-3">HRV 검사 시 안정 시간·호흡·카페인·약물·잡음(아티팩트) 통제의 표준화를 강조하며, 특히 <strong>LF/HF 비율을 교감신경 활성이나 자율신경 균형의 단독 직접 지표로 해석해서는 안 된다</strong>고 명확히 권고합니다.</p>
+        <p class="text-xs text-[#0d3a42] font-medium leading-relaxed mb-3"><strong>해아림 적용 원칙:</strong> 표준화된 안정 조건에서 HRV를 측정하고, LF/HF를 교감신경 과항진의 단정 지표로 표현하지 않으며 RMSSD·HF·TP 및 임상 문진을 종합해 보조 지표로 신중히 해석합니다.</p>
+        </div>
+        <a href="https://journals.physiology.org/doi/full/10.1152/ajpheart.00041.2026" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#1c6e78] underline hover:text-[#0d3a42]">원문 확인 (AJP-Heart 2026) ↗</a>
+        </div>
         </div>
         </section>
 

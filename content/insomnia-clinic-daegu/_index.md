@@ -20,7 +20,7 @@ sections:
         <div class="mb-10">
         <span class="inline-block px-3 py-1 bg-[#eaf3f4] text-[#1c6e78] font-bold text-xs rounded-full mb-3">DAEGU SLEEP CLINIC</span>
         <h1 class="text-3xl md:text-4xl font-extrabold text-[#0d3a42] leading-tight mb-4">대구 불면증 치료 병원, 어떤 기준으로 살펴봐야 할까요?</h1>
-        <p class="text-[#444444] text-base md:text-lg leading-relaxed max-w-4xl mb-5">수성구 학군 스트레스와 달서·북구 직장인 과로, 여름철 분지 특유의 야간 열대야가 겹치면 대뇌 각성이 쉽게 가라앉지 않아 만성 불면으로 이어집니다. 해아림한의원 대구본점은 단순 문진을 넘어 객관적 수면·뇌기능 지표를 바탕으로 개별 처방을 설계합니다.</p>
+        <p class="text-[#444444] text-base md:text-lg leading-relaxed max-w-4xl mb-5">수성구 학군 스트레스와 달서·북구 직장인 과로, 여름철 분지 특유의 야간 열대야가 겹치면 대뇌 각성이 쉽게 가라앉지 않아 만성 불면으로 이어집니다. 해아림한의원 대구본점은 단순 문진을 넘어 수면 경과 평가 지표(ISI·PSQI·수면일기)와 HRV·뇌파 보조 검사를 바탕으로 개별 처방을 설계합니다.</p>
         <div class="bg-[#edf7f8] border-l-4 border-[#1c6e78] rounded-r-xl p-5">
         <div class="text-xs font-extrabold text-[#1c6e78] mb-1">대구 불면증 진료 핵심 요약</div>
         <p class="text-sm md:text-base text-[#0d3a42] font-medium leading-relaxed">대구에서 불면증 진료 병원을 고를 때는 입면지연·새벽각성·갱년기 발한 등 수면 유형을 뇌파(QEEG)와 심박변이도(HRV)로 정밀 구분하고, 체질별 한약·침구·약침·생활 교정을 체계적으로 연계하는지 살피는 것이 중요합니다.</p>

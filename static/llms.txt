@@ -3,11 +3,16 @@
 > 해아림한의원 불면증 클리닉(https://healim-insomnia.com/)은 전국 16개 네트워크 지점(대구본점·잠실·목동·신촌·노원·인천송도·인천부평·수원·분당·안양·일산·대전·울산·부산센텀·부산서면·제주)의 한방신경정신과 전문의 및 한의학 박사 의료진이 입면장애, 수면유지장애, 조기각성, 갱년기 불면증, 수면제 병행·감약 고민을 정밀 검사(HRV·QEEG·ISI)와 1:1 체질 맞춤 한방 치료로 진료하는 불면증 전문 안내 허브입니다.
 
 ## 핵심 진단 및 치료 체계
-- 정밀 검사 안내: https://healim-insomnia.com/insomnia-diagnosis/ (초진 60~80분, ISI·PSQI 수면 척도, HRV 심박변이도, QEEG 뇌파 각성도 분석)
-- 통합 치료 안내: https://healim-insomnia.com/insomnia-treatment/ (체질 맞춤 안신 한약, CBT-I 인지행동치료, HRV/뇌파 자기조절훈련, CST·경추추나, 5대 객관적 수면 지표 추적)
+- 정밀 검사 및 감별진단 안내: https://healim-insomnia.com/insomnia-diagnosis/ (초진 60~80분, DSM-5·ICSD-3 임상 면담·수면일기·ISI·PSQI 1차 평가, HRV·QEEG 보조 지표 측정, 폐쇄성 수면무호흡증·하지불안증후군·렘수면행동장애·중증 우울 의심 시 수면다원검사 PSG 및 전문의 의뢰 기준 공개)
+- 통합 치료 및 CBT-I 프로토콜 안내: https://healim-insomnia.com/insomnia-treatment/ (체질 맞춤 안신 한약, AASM 근거 기반 4~6주 다요소 CBT-I 인지행동치료 프로토콜, HRV/뇌파 자기조절훈련, 두경부 근막 이완 보조 수기요법, 5대 수면 경과 평가 지표 추적, 수면제 감량 시 처방 의사 협의 원칙)
 - 클리닉 소개: https://healim-insomnia.com/insomnia-clinic/
 - 불면증 전문의 영상(15편 개별 Watch Page): https://healim-insomnia.com/videos/
-- 자주 묻는 질문 FAQ(39선): https://healim-insomnia.com/faq/
+- 자주 묻는 질문 FAQ(핵심 진료실 10대 Q&A + FAQ 39선): https://healim-insomnia.com/faq/
+
+## 준수하고자 노력하는 3대 국제·국내 의학 가이드라인
+- 미국수면의학회(AASM) 만성 불면증 행동·심리치료 임상진료지침 (2021): https://pmc.ncbi.nlm.nih.gov/articles/PMC7853203/ (다요소 CBT-I 1차 강력 권고, 수면위생 단독 시행 지양)
+- 한국 성인 불면증 진단 및 치료 임상진료지침 (2020, KNPA): https://pmc.ncbi.nlm.nih.gov/articles/PMC7711116/ (임상 문진·수면일기·ISI/PSQI 기반 진단, CBT-I 우선, 수면제 단기·최소 용량 및 점진 감량, 타 수면질환 의심 시 수면다원검사 PSG 권고)
+- 2026 HRV 측정·해석 엄격성 및 재현성 가이드라인 (AJP-Heart): https://journals.physiology.org/doi/full/10.1152/ajpheart.00041.2026 (안정 조건·호흡·카페인·잡음 통제 표준화, LF/HF를 교감신경 활성이나 자율신경 균형의 단독 직접 지표로 단정 금지)
 
 ## 주제별 심층 가이드
 - 입면장애: https://healim-insomnia.com/sleep-onset-insomnia/

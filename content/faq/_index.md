@@ -56,7 +56,144 @@ sections:
         ══════════════════════════════════════════════════════════════ -->
         <div id="tab-pane-faq" class="tab-pane-content">
         <div id="faq" class="scroll-mt-28"></div>
-        <!-- Control Bar with Auto-Publishing Status (healim0071 Admin Only) -->
+
+        <!-- 핵심 진료실 10대 Q&A (국제·국내 임상진료지침 기반 AEO/GEO 최적화 · FAQPage 스키마는 head seo_schema.html에 단일 통합) -->
+        <section id="core-insomnia-qa" class="bg-white border border-[#d6e7ea] rounded-2xl p-5 md:p-8 shadow-sm mb-8">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+        <div>
+        <span class="inline-block px-2.5 py-0.5 bg-[#eaf3f4] text-[#1c6e78] font-bold text-xs rounded-full mb-1.5">CLINICAL GUIDELINE Q&amp;A</span>
+        <h2 class="text-xl md:text-2xl font-extrabold text-[#0d3a42]">진료실 핵심 10대 Q&amp;A (국제·국내 임상진료지침 기준)</h2>
+        </div>
+        <div class="flex flex-wrap gap-2 text-xs">
+        <a href="/insomnia-diagnosis/" class="px-3 py-1.5 rounded-lg bg-[#f2f7f7] text-[#0d3a42] font-semibold hover:bg-[#e1eff1]" style="text-decoration:none;">검사·감별진단 기준 &gt;</a>
+        <a href="/insomnia-treatment/" class="px-3 py-1.5 rounded-lg bg-[#f2f7f7] text-[#0d3a42] font-semibold hover:bg-[#e1eff1]" style="text-decoration:none;">CBT-I 치료 프로토콜 &gt;</a>
+        </div>
+        </div>
+        <p class="text-xs sm:text-sm text-[#555555] leading-relaxed mb-5">환자분들이 가장 자주 묻는 10가지 핵심 질문에 대해 <strong>첫 문장 직접 답변</strong>과 함께 원인·검사·치료·주의사항을 의학적 근거 기준에 맞춰 정리했습니다.</p>
+        <div class="space-y-2.5">
+        <details class="group bg-[#f8fbfb] border border-[#dce9ec] rounded-xl p-4" open>
+        <summary class="font-bold text-sm sm:text-base text-[#0d3a42] cursor-pointer list-none flex items-center justify-between gap-2">
+        <span>Q1. 불면증은 어느 정도 지속되면 만성 불면증인가요?</span>
+        <span class="text-[#1c6e78] text-xs font-bold flex-shrink-0">열기/접기</span>
+        </summary>
+        <div class="mt-3 pt-3 border-t border-[#e2eef0] text-xs sm:text-sm text-[#333333] leading-relaxed space-y-1.5">
+        <p><strong class="text-[#0d3a42]">잠들기 어렵거나 자다 깨는 증상이 주 3회 이상, 3개월 이상 지속되고 피로·집중력 저하 등 주간 기능 장애가 동반될 때 만성 불면장애로 진단합니다.</strong></p>
+        <p><strong>· 원인:</strong> 초기 스트레스나 환경 변화로 시작된 급성 불면이 수면 예기불안, 침실 조건화 각성, 보상성 낮잠 등 유지 요인과 맞물리며 만성화됩니다.</p>
+        <p><strong>· 검사·치료:</strong> 수면일기와 불면증 심각도 척도(ISI)·피츠버그 수면의 질(PSQI)로 단계를 평가한 뒤, 1차 표준치료인 다요소 CBT-I와 체질 맞춤 한방 치료를 병행합니다.</p>
+        <p><strong>· 주의사항:</strong> 시차 적응·일시적 사건으로 며칠 못 잔 급성 불면 단계에서 수면 강박이 굳어지기 전에 생활 리듬을 조기 교정하는 것이 중요합니다.</p>
+        </div>
+        </details>
+        <details class="group bg-[#f8fbfb] border border-[#dce9ec] rounded-xl p-4">
+        <summary class="font-bold text-sm sm:text-base text-[#0d3a42] cursor-pointer list-none flex items-center justify-between gap-2">
+        <span>Q2. 불면증은 수면다원검사를 받아야 하나요?</span>
+        <span class="text-[#1c6e78] text-xs font-bold flex-shrink-0">열기/접기</span>
+        </summary>
+        <div class="mt-3 pt-3 border-t border-[#e2eef0] text-xs sm:text-sm text-[#333333] leading-relaxed space-y-1.5">
+        <p><strong class="text-[#0d3a42]">단순 만성 불면장애는 수면다원검사(PSG)를 일괄적으로 필수 시행하지 않으며, 임상 면담과 수면일기·ISI 척도가 1차 표준 진단입니다.</strong></p>
+        <p><strong>· 감별 필요 원인:</strong> 다만 심한 코골이·무호흡(폐쇄성 수면무호흡증), 다리 저림·불쾌감(하지불안증후군), 꿈 행동화(렘수면행동장애) 등 다른 수면질환이 의심될 때는 PSG가 필수적입니다.</p>
+        <p><strong>· 검사·치료 원칙:</strong> 한국 성인 불면증 임상진료지침에 따라 표준 치료에도 반응이 없거나 호흡·운동성 수면장애가 의심되면 야간 수면다원검사 시행 가능 병원으로 우선 의뢰합니다.</p>
+        <p><strong>· 주의사항:</strong> 불면증과 수면무호흡증이 공존하는 경우도 적지 않으므로 초진 시 코골이·주간 졸림·호흡 멈춤 여부를 반드시 의료진에게 알려주세요.</p>
+        </div>
+        </details>
+        <details class="group bg-[#f8fbfb] border border-[#dce9ec] rounded-xl p-4">
+        <summary class="font-bold text-sm sm:text-base text-[#0d3a42] cursor-pointer list-none flex items-center justify-between gap-2">
+        <span>Q3. 불면증과 수면무호흡증은 어떻게 구분하나요?</span>
+        <span class="text-[#1c6e78] text-xs font-bold flex-shrink-0">열기/접기</span>
+        </summary>
+        <div class="mt-3 pt-3 border-t border-[#e2eef0] text-xs sm:text-sm text-[#333333] leading-relaxed space-y-1.5">
+        <p><strong class="text-[#0d3a42]">불면증은 잠들기 어렵거나 깬 뒤 다시 못 자는 '수면 개시·유지 장애'이고, 수면무호흡증은 잠든 사이 기도가 좁아져 호흡이 반복 정지하는 '수면호흡장애'입니다.</strong></p>
+        <p><strong>· 원인·증상 차이:</strong> 불면증은 침대에서 각성과 잡념이 두드러지고 낮에는 피곤해도 막상 잠이 잘 오지 않는 반면, 수면무호흡증은 큰 코골이, 호흡 정지 목격, 숨 막힘 각성, 기상 시 입마름·두통, 극심한 주간 졸림이 특징입니다.</p>
+        <p><strong>· 검사·치료:</strong> 수면무호흡증 의심 시 수면다원검사(AHI 지수)로 확진하여 양압기(CPAP)·구강장치·이비인후과적 치료를 우선 검토해야 합니다.</p>
+        <p><strong>· 주의사항:</strong> 수면무호흡증이 있는데 단순 수면제만 복용하면 기도 근육 이완으로 무호흡이 악화될 수 있어 정확한 감별이 매우 중요합니다.</p>
+        </div>
+        </details>
+        <details class="group bg-[#f8fbfb] border border-[#dce9ec] rounded-xl p-4">
+        <summary class="font-bold text-sm sm:text-base text-[#0d3a42] cursor-pointer list-none flex items-center justify-between gap-2">
+        <span>Q4. 수면제를 오래 복용하면 반드시 감량해야 하나요?</span>
+        <span class="text-[#1c6e78] text-xs font-bold flex-shrink-0">열기/접기</span>
+        </summary>
+        <div class="mt-3 pt-3 border-t border-[#e2eef0] text-xs sm:text-sm text-[#333333] leading-relaxed space-y-1.5">
+        <p><strong class="text-[#0d3a42]">장기 복용 중인 수면제를 무조건 또는 갑자기 중단해야 하는 것은 아니며, 수면 안정도와 동반 질환을 고려해 기존 처방 의사와 협의하여 감량 여부를 결정해야 합니다.</strong></p>
+        <p><strong>· 원인·기전:</strong> 장기간 복용한 수면제를 임의로 하루아침에 끊으면 뇌의 억제성 수용체가 급격히 예민해져 반동 불면, 불안, 식은땀 등 금단 증상이 나타날 수 있습니다.</p>
+        <p><strong>· 검사·치료:</strong> 한국·미국 진료지침에 따라 CBT-I(인지행동치료)와 자율신경 이완 치료로 자생적 수면 리듬을 먼저 안정시킨 뒤, 처방 의사 지도 아래 수주~수개월에 걸쳐 점진적으로 감량(테이퍼링)합니다.</p>
+        <p><strong>· 주의사항:</strong> 환자 임의로 용량을 줄이거나 중단하지 마시고, 현재 복용 중인 처방전과 수면일기를 토대로 담당 의사와 단계별 계획을 세우셔야 안전합니다.</p>
+        </div>
+        </details>
+        <details class="group bg-[#f8fbfb] border border-[#dce9ec] rounded-xl p-4">
+        <summary class="font-bold text-sm sm:text-base text-[#0d3a42] cursor-pointer list-none flex items-center justify-between gap-2">
+        <span>Q5. 수면제와 한약을 같이 복용해도 되나요?</span>
+        <span class="text-[#1c6e78] text-xs font-bold flex-shrink-0">열기/접기</span>
+        </summary>
+        <div class="mt-3 pt-3 border-t border-[#e2eef0] text-xs sm:text-sm text-[#333333] leading-relaxed space-y-1.5">
+        <p><strong class="text-[#0d3a42]">복용 중인 수면제·향정신성 약물의 성분과 간·신장 대사, 약물 상호작용 가능성을 의료진이 먼저 검토하고 복용 간격을 조율하는 조건에서 신중히 병행할 수 있습니다.</strong></p>
+        <p><strong>· 원인·고려 사항:</strong> 수면제, 항불안제, 항우울제는 종류마다 반감기와 진정 강도, 대사 효소가 다르므로 모든 경우를 일괄적으로 "상호작용이 전혀 없다"고 단정할 수 없습니다.</p>
+        <p><strong>· 검사·치료:</strong> 내원 시 처방전을 확인해 중복 진정이나 대사 부담을 피하도록 체질 맞춤 처방을 설계하며, 보통 양약과 1~2시간 이상 간격을 두고 경과를 면밀히 모니터링합니다.</p>
+        <p><strong>· 주의사항:</strong> 병행 복용 중 과도한 낮 졸림, 어지럼증, 소화 불편이 나타나면 즉시 의료진에게 알려야 하며, 기존 양약 처방 의사에게도 한약 병행 사실을 공유하는 것이 안전합니다.</p>
+        </div>
+        </details>
+        <details class="group bg-[#f8fbfb] border border-[#dce9ec] rounded-xl p-4">
+        <summary class="font-bold text-sm sm:text-base text-[#0d3a42] cursor-pointer list-none flex items-center justify-between gap-2">
+        <span>Q6. CBT-I는 실제로 어떤 치료를 하나요?</span>
+        <span class="text-[#1c6e78] text-xs font-bold flex-shrink-0">열기/접기</span>
+        </summary>
+        <div class="mt-3 pt-3 border-t border-[#e2eef0] text-xs sm:text-sm text-[#333333] leading-relaxed space-y-1.5">
+        <p><strong class="text-[#0d3a42]">불면증 인지행동치료(CBT-I)는 만성 불면증을 유지시키는 잘못된 수면 습관과 수면 강박을 4~6주간 체계적으로 교정하는 다요소 1차 표준 치료입니다.</strong></p>
+        <p><strong>· 핵심 구성 요소:</strong> ① 수면일기 기반 <strong>수면제한요법</strong>(침대 체류시간을 실제 수면시간에 맞춰 수면효율 85% 이상 회복), ② <strong>자극조절요법</strong>(졸릴 때만 눕고 20분 이상 못 자면 침대 밖으로 이동), ③ <strong>인지재구성</strong>("못 자면 큰일 난다"는 파국적 사고 교정), ④ <strong>이완훈련</strong>(호흡·근이완)을 함께 시행합니다.</p>
+        <p><strong>· 근거·차별점:</strong> 미국수면의학회(AASM 2021) 지침은 단순 수면위생 교육 단독 시행은 효과가 부족하며, 반드시 다요소 CBT-I로 시행할 것을 강력 권고합니다.</p>
+        <p><strong>· 주의사항:</strong> 수면제한요법 초반 1~2주에는 일시적 졸림이 증가할 수 있어 운전·위험 작업 종사자나 양극성장애 병력이 있는 분은 의료진 지도에 따라 완화된 기준을 적용합니다.</p>
+        </div>
+        </details>
+        <details class="group bg-[#f8fbfb] border border-[#dce9ec] rounded-xl p-4">
+        <summary class="font-bold text-sm sm:text-base text-[#0d3a42] cursor-pointer list-none flex items-center justify-between gap-2">
+        <span>Q7. 불면증 치료 기간은 얼마나 걸리나요?</span>
+        <span class="text-[#1c6e78] text-xs font-bold flex-shrink-0">열기/접기</span>
+        </summary>
+        <div class="mt-3 pt-3 border-t border-[#e2eef0] text-xs sm:text-sm text-[#333333] leading-relaxed space-y-1.5">
+        <p><strong class="text-[#0d3a42]">발병 초기·경도 불면증은 보통 4~8주 이내에 수면 리듬 안정화를 목표로 하며, 6개월 이상 지속되거나 수면제를 장기 복용한 만성 불면증은 2~4개월 이상 단계적 경과 관찰이 필요한 경우가 많습니다.</strong></p>
+        <p><strong>· 영향 요인:</strong> 유병 기간, 수면제 복용 기간, 동반 우울·불안·갱년기 증상 여부, 그리고 수면일기·자극조절 등 일상 실천도에 따라 회복 속도에 개인차가 큽니다.</p>
+        <p><strong>· 경과 평가:</strong> 4주 간격으로 ISI·PSQI 점수와 수면일기(입면시간 SOL · 중도각성 WASO · 수면효율 SE) 변화를 함께 점검하며 치료 강도와 내원 간격을 조율합니다.</p>
+        <p><strong>· 주의사항:</strong> 치료 효과는 개인의 체질·병력·생활습관에 따라 차이가 있으며, 단기간 완벽한 수면을 강박적으로 추구하기보다 주간 컨디션과 수면효율의 점진적 개선을 확인하는 것이 바람직합니다.</p>
+        </div>
+        </details>
+        <details class="group bg-[#f8fbfb] border border-[#dce9ec] rounded-xl p-4">
+        <summary class="font-bold text-sm sm:text-base text-[#0d3a42] cursor-pointer list-none flex items-center justify-between gap-2">
+        <span>Q8. HRV 검사와 뇌파검사로 불면증을 진단할 수 있나요?</span>
+        <span class="text-[#1c6e78] text-xs font-bold flex-shrink-0">열기/접기</span>
+        </summary>
+        <div class="mt-3 pt-3 border-t border-[#e2eef0] text-xs sm:text-sm text-[#333333] leading-relaxed space-y-1.5">
+        <p><strong class="text-[#0d3a42]">HRV(심박변이도)와 정량 뇌파(QEEG) 검사는 불면증을 단독으로 확진하는 검사가 아니라, 자율신경 이완 탄력성과 안정 시 각성 경향을 살피는 보조 평가 도구입니다.</strong></p>
+        <p><strong>· 진단 원칙:</strong> 불면증의 1차 표준 진단은 DSM-5·ICSD-3 기준의 임상 면담과 수면일기·표준 척도(ISI·PSQI)로 이뤄집니다.</p>
+        <p><strong>· 최신 HRV 해석 기준:</strong> 2026 국제 HRV 측정·해석 가이드라인(AJP-Heart)에 따라 LF/HF 비율만으로 교감신경 과항진이나 자율신경 균형을 단정하지 않으며, 표준화된 안정 조건(카페인 통제·5분 좌위 안정)에서 측정한 RMSSD·HF·Total Power와 임상 문진을 의료진이 종합 판독합니다.</p>
+        <p><strong>· 주의사항:</strong> 베타차단제·항우울제 복용, 호흡 속도, 검사 직전 카페인 섭취 등이 수치에 영향을 줄 수 있으므로 검사 전 준비 수칙을 지켜주세요.</p>
+        </div>
+        </details>
+        <details class="group bg-[#f8fbfb] border border-[#dce9ec] rounded-xl p-4">
+        <summary class="font-bold text-sm sm:text-base text-[#0d3a42] cursor-pointer list-none flex items-center justify-between gap-2">
+        <span>Q9. 불면증과 우울증은 어떤 관계가 있나요?</span>
+        <span class="text-[#1c6e78] text-xs font-bold flex-shrink-0">열기/접기</span>
+        </summary>
+        <div class="mt-3 pt-3 border-t border-[#e2eef0] text-xs sm:text-sm text-[#333333] leading-relaxed space-y-1.5">
+        <p><strong class="text-[#0d3a42]">불면증과 우울증은 서로를 악화시키는 양방향 관계에 있으며, 만성 불면증은 우울증 발병과 재발의 주요 위험 요인이자 초기 경고 신호가 될 수 있습니다.</strong></p>
+        <p><strong>· 원인·증상 특징:</strong> 수면 부족이 장기화되면 편도체 과활성화와 전전두엽 정서 조절력 저하로 우울·불안이 깊어지고, 반대로 우울증이 있으면 새벽 4~5시에 깨어 다시 못 자는 조기각성과 아침 무기력이 흔히 나타납니다.</p>
+        <p><strong>· 검사·치료:</strong> 2주 이상 우울감·흥미 상실·조기각성이 동반되면 수면 척도와 함께 정서 평가를 병행하여 수면과 정서를 동시에 다룹니다.</p>
+        <p><strong>· 주의사항:</strong> 극심한 절망감이나 자해·극단적 생각이 동반된 경우에는 정신건강의학과 전문의의 즉각적인 협진·진료(응급 시 자살예방상담전화 109)가 최우선입니다.</p>
+        </div>
+        </details>
+        <details class="group bg-[#f8fbfb] border border-[#dce9ec] rounded-xl p-4">
+        <summary class="font-bold text-sm sm:text-base text-[#0d3a42] cursor-pointer list-none flex items-center justify-between gap-2">
+        <span>Q10. 한의원에서는 불면증을 어떤 기준으로 진료하나요?</span>
+        <span class="text-[#1c6e78] text-xs font-bold flex-shrink-0">열기/접기</span>
+        </summary>
+        <div class="mt-3 pt-3 border-t border-[#e2eef0] text-xs sm:text-sm text-[#333333] leading-relaxed space-y-1.5">
+        <p><strong class="text-[#0d3a42]">해아림한의원은 미국수면의학회(AASM)와 한국 성인 불면증 임상진료지침의 기준을 존중하며, 표준 임상 평가·감별진단·보조 생체신호·한의학적 체질 변증을 결합해 1:1 맞춤 진료합니다.</strong></p>
+        <p><strong>· 1단계(평가·감별):</strong> DSM-5 기준 면담과 수면일기·ISI/PSQI 척도로 불면 유형을 분류하고, 수면무호흡증·하지불안증후군·중증 우울 의심 시 수면다원검사(PSG) 및 전문의 의뢰를 먼저 안내합니다.</p>
+        <p><strong>· 2단계(맞춤 치료):</strong> HRV·QEEG 보조 평가와 체질 변증을 바탕으로 다요소 CBT-I 행동 프로토콜, 체질 맞춤 안신 한약, 침구·약침, 두경부 근막 이완 보조 수기요법을 통합 설계합니다.</p>
+        <p><strong>· 3단계(경과 추적):</strong> 4주 간격으로 수면 경과 평가 지표(SOL·WASO·SE·ISI)를 점검하며, 수면제 복용 중인 분은 기존 처방 의사와 협의하여 안전하게 병행·감량을 도모합니다.</p>
+        </div>
+        </details>
+        </div>
+        </section>
+        
         <div class="board-control-bar" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 0.75rem;">
         <div id="autoFaqStatusBadge" class="flex items-center gap-2 text-xs text-[#0d3a42] bg-[#f0f7f8] border border-[#badfe3] px-3.5 py-2 rounded-lg" style="display: none;"></div>
         <div class="board-actions" style="margin-left: auto;">
@@ -106,7 +243,7 @@ sections:
             <span class="text-xs text-[#888888]">2025.05.12</span>
           </div>
           <h3 class="text-base font-bold text-[#0d3a42] mb-2 leading-snug">수면제를 오래 복용했는데 끊으면 반동 불면이 무서워요. 안전하게 줄일 수 있나요?</h3>
-          <p class="text-xs text-[#666666] leading-relaxed line-clamp-2">수면제를 갑자기 중단하면 반동 불면이 심하게 오므로, 뇌신경의 자생적 수면력을 한방 치료로 먼저 보강한 뒤 단계적으로 감량(테이퍼링)해야 안전합니다.</p>
+          <p class="text-xs text-[#666666] leading-relaxed line-clamp-2">수면제를 임의로 갑자기 중단하면 반동 불면이 올 수 있으므로, 반드시 기존 처방 의사와 협의하여 수면 안정도를 확인하면서 단계적으로 감량(테이퍼링)해야 합니다.</p>
         </div>
         <div class="faq-item bg-white border border-[#e0eaec] rounded-xl p-5 shadow-2xs hover:shadow-xs transition-all cursor-pointer" onclick="openDetailModal('faq', 'faq-hub-34-1732592761000')">
           <div class="flex items-center justify-between gap-3 mb-2">
@@ -114,7 +251,7 @@ sections:
             <span class="text-xs text-[#888888]">2024.11.26</span>
           </div>
           <h3 class="text-base font-bold text-[#0d3a42] mb-2 leading-snug">정신과 수면제나 항불안제를 먹으면서 불면증 한약을 함께 복용해도 괜찮나요?</h3>
-          <p class="text-xs text-[#666666] leading-relaxed line-clamp-2">양약과 한약은 작용 기전이 상호 보완적이므로 1시간 이상 시간 간격을 두고 복용하면 안전하게 병행 치료를 진행할 수 있습니다.</p>
+          <p class="text-xs text-[#666666] leading-relaxed line-clamp-2">복용 중인 수면제·향정신성 약물의 성분과 간·신장 대사 및 상호작용 가능성을 의료진이 먼저 확인한 뒤, 복용 간격을 조율하고 담당 의사와 공유하며 신중하게 병행합니다.</p>
         </div>
         <div class="faq-item bg-white border border-[#e0eaec] rounded-xl p-5 shadow-2xs hover:shadow-xs transition-all cursor-pointer" onclick="openDetailModal('faq', 'faq-hub-33-1720137852000')">
           <div class="flex items-center justify-between gap-3 mb-2">
@@ -405,240 +542,10 @@ sections:
         <a href="#branches" class="btn-healim" style="padding: 0.85rem 2.25rem; font-size: 1.05rem;">가까운 16개 지점 찾기 &gt;</a>
         </div>
 
-        <!-- ══════════════════════════════════════════════════════════════
-        UNIVERSAL WRITE MODAL (healim-tic 1:1 Spec)
-        ══════════════════════════════════════════════════════════════ -->
-        <div class="healim-modal-backdrop" id="writeModalBackdrop">
-        <div class="healim-modal-dialog healim-write-dialog">
-        <!-- Top Bar: Left < (Back), Center Dynamic Title, Right 작성 Submit Button -->
-        <div class="healim-write-header">
-        <button type="button" class="healim-write-back-btn" onclick="closeWriteModal()" title="뒤로가기">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-        <polyline points="15 18 9 12 15 6"></polyline>
-        </svg>
-        </button>
-        <h3 class="healim-write-title" id="writeModalTitle">FAQ</h3>
-        <button type="submit" form="writePostForm" class="healim-write-submit-btn">작성</button>
-        </div>
+        
+        <div class="healim-modal-backdrop" id="writeModalBackdrop"></div>
 
-        <form id="writePostForm" onsubmit="handlePostSubmit(event)" class="healim-write-form">
-        <input type="hidden" id="postBoardType" value="faq" />
-        <input type="hidden" id="postEditId" value="" />
-
-        <!-- Category Pills Row (Hidden for all boards) -->
-        <div id="categoryFormGroup" class="healim-write-cat-row" style="display: none;">
-        <span class="cat-label">분류:</span>
-        <div id="categoryPillsWrapper" class="cat-pills-wrapper">
-        <!-- Dynamically populated pills -->
-        </div>
-        <input type="hidden" id="postCategory" value="" />
-        </div>
-
-        <!-- Row 1: Split 2 columns: 작성자 이름 | 비밀번호 -->
-        <div class="healim-write-row-split">
-        <div class="healim-write-col">
-        <input type="text" id="postAuthor" value="해아림한의원" placeholder="해아림한의원" required />
-        </div>
-        <div class="healim-write-col">
-        <input type="password" id="postPassword" placeholder="비밀번호" oninput="checkAdminPassword(this.value)" />
-        </div>
-        </div>
-
-        <!-- Row 2: Full-width 제목 -->
-        <div class="healim-write-row-title">
-        <input type="text" id="postTitle" placeholder="제목" required />
-        </div>
-
-        <!-- Youtube Video URL (Only for Youtube board) -->
-        <div id="youtubeUrlGroup" class="healim-write-youtube-group" style="display: none;">
-        <label for="postYoutubeUrl">유튜브 영상 URL 또는 영상 ID</label>
-        <input type="text" id="postYoutubeUrl" class="modal-input" placeholder="예: https://www.youtube.com/watch?v=51rIQ1T5dIU" />
-        </div>
-
-        <!-- Row 3: Left [대표 이미지 설정] & Chip | Right [🔒] Secret Post Toggle -->
-        <div id="imageUploadGroup" class="healim-write-row-meta">
-        <div class="healim-write-meta-left">
-        <input type="file" id="postImageInput" accept="image/*" style="display: none;" onchange="handleImageSelect(event)" />
-        <input type="file" id="postInlineImageInput" accept="image/*" multiple style="display: none;" onchange="handleInlineImageSelect(event)" />
-        <button type="button" class="btn-set-featured-img" onclick="document.getElementById('postImageInput').click()" title="대표 이미지 파일 첨부">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-        <circle cx="8.5" cy="8.5" r="1.5"></circle>
-        <polyline points="21 15 16 10 5 21"></polyline>
-        </svg>
-        <span>대표 이미지 설정</span>
-        </button>
-        <div id="selectedImageChip" class="selected-img-chip" style="display: none;">
-        <span id="selectedImageName">선택된 사진 없음</span>
-        <button type="button" id="btnRemoveImage" onclick="removeSelectedImage()" title="삭제">&times;</button>
-        </div>
-        </div>
-        <div id="secretFormGroup" class="healim-write-meta-right">
-        <input type="checkbox" id="postIsSecret" style="display: none;" onchange="updateSecretLockState()" />
-        <button type="button" id="btnToggleSecret" onclick="toggleSecretPost()" title="비밀글 설정 (클릭하여 켜기/끄기)">
-        <svg id="secretLockIcon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-        <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-        </svg>
-        </button>
-        </div>
-        </div>
-
-        <!-- Attached Representative Image Preview Container -->
-        <div id="imagePreviewContainer" style="display: none; padding: 10px 20px; background: #f8fafb; border-bottom: 1px solid #edf2f4;">
-        <div class="healim-preview-card">
-        <img id="imagePreview" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="대표 이미지 미리보기" decoding="async" />
-        <button type="button" class="btn-remove-preview" onclick="removeSelectedImage()" title="사진 제거">&times;</button>
-        <span class="preview-badge">대표 이미지</span>
-        </div>
-        </div>
-
-        <!-- Row 4: healim-tic Rich Text Editor Icon Toolbar -->
-        <div class="healim-toolbar-row">
-        <button type="button" class="healim-tool-btn" title="본문 사진 첨부 (커서 위치에 삽입)" onmousedown="event.preventDefault()" onclick="triggerInlineImageUpload()">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-        </button>
-        <button type="button" class="healim-tool-btn" title="영상 링크" onmousedown="event.preventDefault()" onclick="insertEditorFormat('video')">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
-        </button>
-        <button type="button" class="healim-tool-btn" title="링크 삽입" onmousedown="event.preventDefault()" onclick="insertEditorFormat('link')">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-        </button>
-        <button type="button" class="healim-tool-btn" title="자료/문서 서식" onmousedown="event.preventDefault()" onclick="insertEditorFormat('doc')">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-        </button>
-        <span class="healim-tool-sep">|</span>
-        <button type="button" class="healim-tool-btn" title="글자 크기 / 제목" onmousedown="event.preventDefault()" onclick="insertEditorFormat('heading')">
-        <span style="display:inline-flex;align-items:center;gap:1px;font-size:13px;font-weight:700;font-family:sans-serif;">T<span style="font-size:10px;">T</span><svg width="7" height="7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="margin-left:1px;"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
-        </button>
-        <button type="button" class="healim-tool-btn" title="굵게 (Bold)" onmousedown="event.preventDefault()" onclick="insertEditorFormat('bold')">
-        <strong style="font-size: 13.5px; font-weight: 800;">B</strong>
-        </button>
-        <button type="button" class="healim-tool-btn" title="기울임 (Italic)" onmousedown="event.preventDefault()" onclick="insertEditorFormat('italic')">
-        <em style="font-size: 13.5px; font-family: serif; font-weight: bold;">I</em>
-        </button>
-        <button type="button" class="healim-tool-btn" title="밑줄 (Underline)" onmousedown="event.preventDefault()" onclick="insertEditorFormat('underline')">
-        <u style="font-size: 13.5px; font-weight: 600;">U</u>
-        </button>
-        <button type="button" class="healim-tool-btn" title="취소선 (Strike)" onmousedown="event.preventDefault()" onclick="insertEditorFormat('strike')">
-        <s style="font-size: 13.5px; font-weight: 600;">S</s>
-        </button>
-        <button type="button" class="healim-tool-btn" title="가운데 정렬" onmousedown="event.preventDefault()" onclick="insertEditorFormat('align')">
-        <span style="display:inline-flex;align-items:center;gap:1px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="21" y1="6" x2="3" y2="6"/><line x1="17" y1="12" x2="7" y2="12"/><line x1="19" y1="18" x2="5" y2="18"/></svg><svg width="7" height="7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="margin-left:1px;"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
-        </button>
-        <button type="button" class="healim-tool-btn" title="글자색" onmousedown="event.preventDefault()" onclick="insertEditorFormat('color')">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
-        </button>
-        <button type="button" class="healim-tool-btn" title="서식 지우기" onmousedown="event.preventDefault()" onclick="insertEditorFormat('clear')">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2l4 4"/><path d="M14.5 5.5l4 4"/><path d="M2.5 17.5l9.5-9.5 4 4-9.5 9.5H2.5v-4z"/></svg>
-        </button>
-        <span class="healim-tool-sep">|</span>
-        <button type="button" class="healim-tool-btn" title="인용구" onmousedown="event.preventDefault()" onclick="insertEditorFormat('quote')">
-        <span style="font-size: 15px; font-weight: bold; line-height: 1;">❝</span>
-        </button>
-        <button type="button" class="healim-tool-btn" title="구분선" onmousedown="event.preventDefault()" onclick="insertEditorFormat('hr')">
-        <span style="font-size: 14px; font-weight: bold; line-height: 1;">―</span>
-        </button>
-        <button type="button" class="healim-tool-btn" title="글머리 기호 목록" onmousedown="event.preventDefault()" onclick="insertEditorFormat('ul')">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="9" y1="6" x2="20" y2="6"/><line x1="9" y1="12" x2="20" y2="12"/><line x1="9" y1="18" x2="20" y2="18"/><circle cx="4" cy="6" r="2" fill="currentColor"/><circle cx="4" cy="12" r="2" fill="currentColor"/><circle cx="4" cy="18" r="2" fill="currentColor"/></svg>
-        </button>
-        <button type="button" class="healim-tool-btn" title="번호 목록" onmousedown="event.preventDefault()" onclick="insertEditorFormat('ol')">
-        <span style="display:inline-flex;align-items:center;gap:1px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="10" y1="6" x2="21" y2="6"/><line x1="10" y1="12" x2="21" y2="12"/><line x1="10" y1="18" x2="21" y2="18"/><path d="M4 6h1v4"/><path d="M4 10h2"/><path d="M6 18H4c0-1 2-2 2-3s-1-1.5-2-1"/></svg><svg width="7" height="7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="margin-left:1px;"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
-        </button>
-        </div>
-
-        <!-- Row 5: Content Area with Rich Visual WYSIWYG Editor -->
-        <div class="healim-write-row-content">
-        <div id="postContentEditor" class="healim-content-editor" contenteditable="true" data-placeholder="내용을 입력해주세요. (사진 아이콘 클릭 또는 사진 복사 붙여넣기(Ctrl+V)로 본문에 사진을 넣을 수 있습니다)"></div>
-        <textarea id="postContent" style="display: none !important;" tabindex="-1" aria-hidden="true" disabled></textarea>
-        </div>
-
-        <!-- Admin-only Custom Date & Views Override (healim0071 / Super Admin) -->
-        <div id="adminCustomOptionsGroup" class="healim-admin-override-box" style="display: none;">
-        <div class="override-title">
-        <span>👑 최고관리자 권한: 작성일자 및 조회수 임의 지정</span>
-        </div>
-        <div class="override-inputs">
-        <div>
-        <label for="postCustomDate">작성일자 지정 (선택)</label>
-        <input type="text" id="postCustomDate" class="modal-input" placeholder="예: 2026.08.15 (미입력시 오늘)" />
-        </div>
-        <div>
-        <label for="postCustomViews">초기 조회수 설정 (선택)</label>
-        <input type="number" id="postCustomViews" class="modal-input" placeholder="예: 1250 (미입력시 1)" />
-        </div>
-        </div>
-        </div>
-        </form>
-        </div>
-        </div>
-
-        <!-- ══════════════════════════════════════════════════════════════
-        UNIVERSAL DETAIL VIEW MODAL
-        ══════════════════════════════════════════════════════════════ -->
-        <div class="healim-modal-backdrop" id="customColumnModalBackdrop" style="z-index: 100050;">
-        <div class="healim-modal-dialog" style="max-width: 740px; width: 95%; max-height: 92vh; display: flex; flex-direction: column;">
-        <!-- Header -->
-        <div class="healim-modal-header" style="padding-bottom: 0.85rem; border-bottom: 1px solid #e2e8ea; display: flex; align-items: center; justify-content: space-between;">
-          <div class="flex items-center gap-2">
-            <span class="px-2 py-0.5 text-xs font-bold bg-[#1c6e78] text-white rounded">치료칼럼</span>
-            <h3 class="text-base font-bold text-[#0d3a42] m-0">✍️ 제목설정 맞춤 치료칼럼 즉시발행</h3>
-          </div>
-          <button type="button" class="btn-modal-close text-xl text-gray-500 hover:text-gray-800 cursor-pointer p-1" onclick="closeCustomTitleColumnModal()">&times;</button>
-        </div>
-
-        <!-- Body (Scrollable) -->
-        <div style="overflow-y: auto; padding: 1rem 0; flex: 1;">
-          <div class="p-3 bg-[#f0f7f8] border border-[#badfe3] rounded-lg text-xs text-[#0d3a42] leading-relaxed mb-4">
-            💡 <strong>발행 안내</strong>: 발행하고자 하는 칼럼의 제목(환자 호소 증상, 연령, 불면 유형 등)을 입력하고 바로 아래의 <strong>[제목작성 즉시발행]</strong> 버튼을 누르면, 세팅된 임상 기준(정부 통계치, 1:1 환자 맞춤 한약 처방, 불면증·뇌 과각성 기전, 필수 3대 링크 등)에 맞춘 고품질 본문이 자동 생성됩니다. 생성된 본문은 직접 수정이 가능하며, 하단의 <strong>[확인 (포스팅)]</strong>을 누르면 치료칼럼에 즉시 발행됩니다.
-          </div>
-
-          <!-- 1. 제목 입력창 -->
-          <div class="mb-3">
-            <label for="customColTitleInput" class="block text-xs font-bold text-[#0d3a42] mb-1.5 flex items-center justify-between">
-              <span>칼럼 제목 <span class="text-rose-500">*</span></span>
-              <span class="text-[11px] text-gray-500 font-normal">예: 새벽 3시마다 깨어 잠 못 이루는 40대 만성 불면증 치료사례</span>
-            </label>
-            <input type="text" id="customColTitleInput" class="w-full px-3.5 py-2.5 text-sm border border-[#badfe3] rounded-lg focus:outline-none focus:border-[#1c6e78] focus:ring-1 focus:ring-[#1c6e78] bg-white font-semibold text-[#222222]" placeholder="발행할 칼럼의 제목을 구체적으로 입력하세요..." />
-          </div>
-
-          <!-- 2. 바로 아래 붙어있는 '제목작성 즉시발행' 버튼 -->
-          <div class="mb-4">
-            <button type="button" id="btnGenerateCustomColContent" onclick="generateCustomColumnContentByTitle()" class="w-full py-2.5 px-4 bg-gradient-to-r from-[#1c6e78] to-[#0d3a42] hover:from-[#0d3a42] hover:to-[#1c6e78] text-white text-sm font-bold rounded-lg shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer">
-              <span>⚡ 제목작성 즉시발행 (제목 맞춤형 본문 자동 생성)</span>
-            </button>
-          </div>
-
-          <!-- 3. 핵심 요약 (선택) -->
-          <div class="mb-3">
-            <label for="customColSummaryInput" class="block text-xs font-bold text-[#0d3a42] mb-1">핵심 요약 (목록 노출용)</label>
-            <input type="text" id="customColSummaryInput" class="w-full px-3 py-2 text-xs border border-[#badfe3] rounded-lg focus:outline-none focus:border-[#1c6e78] bg-white text-[#444444]" placeholder="본문 생성 시 자동 추출되며 필요시 직접 수정할 수 있습니다." />
-          </div>
-
-          <!-- 4. 본문 내용 에디터 (수정 가능한 상태) -->
-          <div class="mb-3">
-            <label for="customColContentInput" class="block text-xs font-bold text-[#0d3a42] mb-1 flex items-center justify-between">
-              <span>칼럼 본문 내용 (자유롭게 검토 및 수정 가능) <span class="text-rose-500">*</span></span>
-              <span id="customColCharCount" class="text-[11px] text-gray-500 font-normal">0자</span>
-            </label>
-            <textarea id="customColContentInput" rows="13" class="w-full px-3.5 py-2.5 text-xs border border-[#badfe3] rounded-lg focus:outline-none focus:border-[#1c6e78] bg-[#fbfdfd] leading-relaxed text-[#333333] font-sans" oninput="var cc = document.getElementById('customColCharCount'); if (cc) cc.textContent = this.value.length + '자';" placeholder="상단에 제목을 입력한 후 [제목작성 즉시발행] 버튼을 누르면 이곳에 맞춤 칼럼 본문이 자동 생성되어 수정 가능한 상태로 표시됩니다..."></textarea>
-          </div>
-
-          <input type="hidden" id="customColImageInput" value="" />
-        </div>
-
-        <!-- Footer: 아래에 있는 확인 버튼 -->
-        <div class="modal-footer pt-3 border-t border-[#edf2f4] flex items-center justify-between">
-          <span class="text-xs text-gray-500">작성자: <strong>해아림한의원</strong> | 카테고리: <strong>칼럼</strong></span>
-          <div class="flex items-center gap-2">
-            <button type="button" onclick="closeCustomTitleColumnModal()" class="px-4 py-2 text-xs font-medium text-[#666666] bg-gray-100 hover:bg-gray-200 rounded-lg transition-colors cursor-pointer">취소</button>
-            <button type="button" id="btnConfirmPublishCustomColumn" onclick="publishCustomColumnPost()" class="px-5 py-2 text-xs font-bold text-white bg-[#0d3a42] hover:bg-[#1c6e78] rounded-lg shadow-sm transition-all flex items-center gap-1.5 cursor-pointer">
-              <span>✅ 확인 (치료칼럼에 즉시 포스팅)</span>
-            </button>
-          </div>
-        </div>
-        </div>
-        </div>
+        <div class="healim-modal-backdrop" id="customColumnModalBackdrop" style="z-index: 100050;"></div>
 
         <div class="healim-modal-backdrop" id="detailModalBackdrop">
         <div class="healim-modal-dialog">
@@ -667,10 +574,7 @@ sections:
         내용이 여기에 표시됩니다.
         </div>
         <div class="modal-footer" style="display: flex; justify-content: space-between; align-items: center;">
-        <div class="flex items-center gap-2">
-        <button type="button" id="btnDetailModalEdit" style="display:none; background:#1c6e78; color:white; padding:8px 14px; border-radius:6px; font-size:12px; font-weight:600; border:none; cursor:pointer;" onclick="handleEditCurrentPost()">✏️ 수정</button>
-        <button type="button" id="btnDetailModalDelete" style="display:none; background:#dc2626; color:white; padding:8px 14px; border-radius:6px; font-size:12px; font-weight:600; border:none; cursor:pointer;" onclick="handleDeleteCurrentPost()">🗑️ 최고관리자 권한 삭제</button>
-        </div>
+        <div id="detailModalAdminBtns" class="flex items-center gap-2"></div>
         <div>
         <button type="button" class="btn-modal-cancel" onclick="closeDetailModal()">닫기</button>
         </div>
@@ -685,5 +589,6 @@ sections:
         <script src="/js/auto_column_engine.js?v=20261206_insomnia_v3" defer></script>
         <script src="/js/auto_review_engine.js?v=20261206_insomnia_v3" defer></script>
         <script src="/js/healim_cloud_db.js?v=20261206_insomnia_v3" defer></script>
+        <script src="/js/healim_admin_modals.js?v=20261212" defer></script>
         <script src="/js/healim_community_engine.js?v=20261206_insomnia_v3" defer></script>
 ---

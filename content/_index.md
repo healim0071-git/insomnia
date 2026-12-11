@@ -128,7 +128,7 @@ sections:
             </div>
             <div class="healim-card white-bg">
               <div class="healim-card-title">CST 두개천골요법</div>
-              <div class="healim-card-sub">두개골 미세 리듬 정상화 &amp; 뇌척수액 순환을 통한 중추 이완</div>
+              <div class="healim-card-sub">두경부·후두하근 근막 이완 및 심신 긴장 완화를 돕는 보조 수기 요법</div>
             </div>
             <div class="healim-card white-bg">
               <div class="healim-card-title">경추추나 및 경락 이완</div>

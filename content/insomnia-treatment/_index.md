@@ -147,7 +147,7 @@ sections:
         <span>💆</span> <span>CST 두개천골 &amp; 경추추나</span>
         </h4>
         <p class="text-xs md:text-[13px] text-[#555555] leading-relaxed">
-        긴장된 두개골·상부 경추·목어깨 근막을 부드럽게 이완하여 뇌척수액 순환과 뇌간 수면 중추 주변의 혈류·신경 압박을 완화
+        긴장된 두경부·후두하근·상부 경추·목어깨 근막을 부드럽게 이완하여 신체 긴장도와 심신 과각성을 완화하는 보조 수기 요법으로 활용합니다.
         </p>
         </div>
         </div>
@@ -251,52 +251,86 @@ sections:
         </div>
         </div>
 
-        <!-- 객관적 수면 지표 추적 기준표 (AEO/GEO 보강 · 의료법 준수) -->
+        <!-- 수면 경과 평가 지표 추적 기준표 (AEO/GEO 보강 · 의료법 준수) -->
         <div class="p-5 md:p-6 rounded-xl bg-white border border-[#d6e7ea] mb-6">
         <div class="flex items-center gap-2 mb-3">
         <span class="w-7 h-7 rounded-full bg-[#0d3a42] text-[#fde68a] flex items-center justify-center font-bold text-xs flex-shrink-0">📊</span>
-        <h3 class="text-base md:text-lg font-bold text-[#0d3a42]">임상 경과를 확인하는 5대 객관적 수면 평가 지표 (4~8주 주기 추적)</h3>
+        <h3 class="text-base md:text-lg font-bold text-[#0d3a42]">임상 경과를 확인하는 5대 수면 경과 평가 지표 (4~8주 주기 추적)</h3>
         </div>
-        <p class="text-xs md:text-sm text-[#555555] leading-relaxed mb-4">해아림한의원은 주관적인 기분 변화에만 의존하지 않고, 국제 수면의학에서 표준으로 활용하는 5가지 객관적 수면 지표와 HRV·뇌파 재검사를 통해 단계별 회복 경과를 투명하게 점검합니다.</p>
+        <p class="text-xs md:text-sm text-[#555555] leading-relaxed mb-4">해아림한의원은 막연한 인상 평가에만 의존하지 않고, 국제 수면의학에서 표준으로 활용하는 <strong>수면일기·표준 설문 기반 수면 경과 평가 지표(SOL·WASO·SE·ISI)</strong>와 <strong>HRV·뇌파 보조 재검사</strong>를 함께 비교해 단계별 회복 추이를 점검합니다.</p>
         <div class="overflow-x-auto mb-3">
         <table class="w-full text-xs sm:text-sm text-left border-collapse bg-white rounded-xl overflow-hidden border border-[#d6e7ea]">
         <thead class="bg-[#0d3a42] text-white">
         <tr>
-        <th class="p-3 font-bold">추적 지표</th>
+        <th class="p-3 font-bold">추적 지표 (구분)</th>
         <th class="p-3 font-bold">초진 내원 시 흔한 불면 양상</th>
         <th class="p-3 font-bold">임상적 안정 목표 구간 (참고)</th>
         </tr>
         </thead>
         <tbody class="divide-y divide-[#e2eef0] text-[#333333]">
         <tr>
-        <td class="p-3 font-bold text-[#0d3a42]">입면잠복기 (SOL)</td>
+        <td class="p-3 font-bold text-[#0d3a42]">입면잠복기 (SOL · 수면일기)</td>
         <td class="p-3">소등 후 잠들기까지 45~120분 이상 소요</td>
         <td class="p-3">30분 이내로 자연스럽게 입면 진입</td>
         </tr>
         <tr>
-        <td class="p-3 font-bold text-[#0d3a42]">야간 중도각성 (WASO)</td>
+        <td class="p-3 font-bold text-[#0d3a42]">야간 중도각성 (WASO · 수면일기)</td>
         <td class="p-3">밤사이 2~4회 이상 각성 후 재입면 곤란</td>
         <td class="p-3">야간 각성 0~1회 및 깨더라도 15분 내 재입면</td>
         </tr>
         <tr>
-        <td class="p-3 font-bold text-[#0d3a42]">수면효율 (SE)</td>
+        <td class="p-3 font-bold text-[#0d3a42]">수면효율 (SE · 수면일기)</td>
         <td class="p-3">침대에 누운 시간 대비 실제 수면 65~75% 미만</td>
-        <td class="p-3">수면 일지 기준 수면효율 85% 이상 안정 유지</td>
+        <td class="p-3">수면일기 기준 수면효율 85% 이상 안정 유지</td>
         </tr>
         <tr>
-        <td class="p-3 font-bold text-[#0d3a42]">ISI 불면 심각도 점수</td>
+        <td class="p-3 font-bold text-[#0d3a42]">ISI 불면 심각도 (표준 설문)</td>
         <td class="p-3">중등도(15~21점) ~ 중증(22~28점) 구간</td>
         <td class="p-3">정상(0~7점) 또는 경미 구간으로 단계적 하향</td>
         </tr>
         <tr>
-        <td class="p-3 font-bold text-[#0d3a42]">HRV 자율신경 재검사</td>
-        <td class="p-3">LF/HF 교감 과항진 · 부교감(HF·RMSSD) 저하</td>
-        <td class="p-3">교감-부교감 균형 회복 및 Total Power 탄력성 개선</td>
+        <td class="p-3 font-bold text-[#0d3a42]">HRV 자율신경 재검사 (보조 생체신호)</td>
+        <td class="p-3">부교감 지표(HF·RMSSD) 및 총 활성도(TP) 저하 양상</td>
+        <td class="p-3">2026 HRV 가이드라인 기준 다지표 탄력성 회복 추이 참고 (단일 LF/HF 단독 판정 배제)</td>
         </tr>
         </tbody>
         </table>
         </div>
-        <p class="text-xs text-[#64748b] leading-relaxed">※ 위 지표는 수면의학 표준 평가 기준(ISI·수면일지·HRV)을 안내하기 위한 참고 자료이며, 실제 치료 기간과 호전 속도는 개인의 체질, 유병 기간, 수면제 복용 이력 및 생활습관에 따라 차이가 있을 수 있습니다.</p>
+        <p class="text-xs text-[#64748b] leading-relaxed">※ 위 표는 수면일기·표준 설문(ISI) 기반의 수면 경과 평가 지표와 보조 생체신호(HRV) 참고 기준이며, 수면다원검사(PSG)를 대체하지 않습니다. 실제 치료 기간과 호전 속도는 개인의 체질, 유병 기간, 수면제 복용 이력 및 생활습관에 따라 차이가 있을 수 있습니다.</p>
+        </div>
+
+        <!-- CBT-I 4~6주 실제 진료 프로토콜 공개 (AASM 2021 · 한국 2020 지침 기반) -->
+        <div class="p-5 md:p-6 rounded-xl bg-[#f8fbfb] border border-[#cde3e6] mb-6">
+        <div class="flex items-center gap-2 mb-2">
+        <span class="w-7 h-7 rounded-full bg-[#1c6e78] text-white flex items-center justify-center font-bold text-xs flex-shrink-0">🧭</span>
+        <h3 class="text-base md:text-lg font-bold text-[#0d3a42]">AASM 2021 가이드라인 기반 다요소 CBT-I (불면증 인지행동치료) 4~6주 실제 시행 프로토콜</h3>
+        </div>
+        <p class="text-xs md:text-sm text-[#555555] leading-relaxed mb-4">미국수면의학회(<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7853203/" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] font-bold underline">AASM 2021 CBT-I 임상진료지침</a>)와 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7711116/" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] font-bold underline">한국 성인 불면증 임상진료지침(2020)</a>은 만성 불면증의 1차 표준 치료로 <strong>다요소 CBT-I</strong>를 강력 권고하며, 수면위생 교육 단독 시행은 비권고합니다. 해아림한의원은 이 기준을 존중하여 아래 단계별 CBT-I를 한방 진료와 통합 적용하고자 노력합니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3 mb-4">
+        <div class="bg-white rounded-xl border border-[#d6e7ea] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">1주차 · 기준선 평가</div>
+        <div class="font-bold text-sm text-[#0d3a42] mb-1">수면일기 &amp; 수면효율(SE) 산출</div>
+        <p class="text-xs text-[#555555] leading-relaxed">취침·입면·각성·기상 시각을 매일 기록해 실제 평균 수면시간과 침대 체류시간의 괴리를 정밀 파악합니다.</p>
+        </div>
+        <div class="bg-white rounded-xl border border-[#d6e7ea] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">2주차 · 자극조절법</div>
+        <div class="font-bold text-sm text-[#0d3a42] mb-1">침실=수면 조건화 재학습</div>
+        <p class="text-xs text-[#555555] leading-relaxed">졸릴 때만 눕기, 15~20분 내 잠들지 못하면 침대에서 나와 저조도 휴식 후 졸릴 때 복귀, 매일 동일 기상시간 고정.</p>
+        </div>
+        <div class="bg-white rounded-xl border border-[#d6e7ea] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">3~4주차 · 수면제한/압축</div>
+        <div class="font-bold text-sm text-[#0d3a42] mb-1">수면 욕구 응축 &amp; 점진 확장</div>
+        <p class="text-xs text-[#555555] leading-relaxed">과도한 침대 체류시간을 줄여 수면 압력을 높인 뒤, 주간 수면효율이 85% 이상 유지되면 취침 시간을 15분씩 단계 확장합니다. (※ 운전·야간작업·양극성 장애 환자는 안전을 위해 완화된 수면압축법 적용)</p>
+        </div>
+        <div class="bg-white rounded-xl border border-[#d6e7ea] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">4~6주차 · 인지재구성·이완</div>
+        <div class="font-bold text-sm text-[#0d3a42] mb-1">수면 강박 교정 &amp; 재발 방지</div>
+        <p class="text-xs text-[#555555] leading-relaxed">"오늘 못 자면 큰일 난다"는 파국적 수면 신념을 교정하고, 복식호흡·점진적 근이완과 한방 심신 안정을 결합해 장기 안정 습관을 정착합니다.</p>
+        </div>
+        </div>
+        <div class="bg-white rounded-lg border border-[#dcebed] p-3.5 text-xs text-[#475569] leading-relaxed">
+        <strong class="text-[#0d3a42]">수면제 병용 및 감량(테이퍼링) 안전 원칙:</strong> 현재 수면제·향정신성 약물을 복용 중이라면 임의로 중단하지 마시고, 초진 시 복용 약물 성분과 간·신장 대사 특성을 함께 확인한 뒤 복용 간격을 조율합니다. 약물 감량은 수면 안정도가 충분히 확보된 상태에서 <strong>반드시 기존 처방 의사와 협의하여 단계적으로 진행</strong>합니다.
+        </div>
         </div>
 
         <!-- 통합 마무리 배너 -->
@@ -350,7 +384,7 @@ sections:
         <span class="healim-check">✓</span>
         <span>CST 두개천골요법</span>
         </div>
-        <div class="healim-card-sub">두개골 미세 리듬 정상화와 뇌척수액 순환을 통한 중추신경 이완</div>
+        <div class="healim-card-sub">두경부·후두하근 근막 이완 및 심신 긴장 완화를 돕는 보조 수기 요법</div>
         </div>
         <div class="healim-card white-bg">
         <div class="healim-card-title">
