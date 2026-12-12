@@ -68,7 +68,7 @@ sections:
         <!-- E-E-A-T 의료 감수 안내 -->
         <section class="mb-8 bg-white rounded-xl border border-[#d6e7ea] p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div class="text-xs md:text-sm text-[#444444] leading-relaxed">
-        <strong class="text-[#0d3a42]">의료 감수:</strong> 김대억 대표원장(한의학 박사) 외 해아림한의원 한방신경정신과 원장단 · 전국 16개 네트워크 16년 임상 기반
+        <strong class="text-[#0d3a42]">의료 감수:</strong> 김대억 대표원장(한방신경정신과 박사) 외 해아림한의원 한방신경정신과 원장단 · 전국 16개 네트워크 16년 임상 기반
         </div>
         <a href="/insomnia-clinic/" class="text-xs font-bold text-[#1c6e78] hover:underline shrink-0">의료진·클리닉 소개 &gt;</a>
         </section>
