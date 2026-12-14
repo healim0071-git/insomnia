@@ -58,7 +58,7 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
-# Sitemaps, RSS Feeds & AI Entity Summary
+# Sitemap, RSS Feed & AI Entity Summary
 Sitemap: https://healim-insomnia.com/sitemap.xml
-Sitemap: https://healim-insomnia.com/rss.xml
+# RSS Feed: https://healim-insomnia.com/index.xml
 # LLMs Entity Summary: https://healim-insomnia.com/llms.txt

@@ -14,9 +14,9 @@
       <link>{{ .Permalink }}</link>
     </image>
 
-    {{/* 1. Static Pages */}}
+    {{/* 1. Static Pages (Canonical URLs only — no duplicate ?id= query parameters) */}}
     {{- range site.Pages -}}
-      {{- if and (not .IsHome) (ne .Params.private true) (not (in .RelPermalink "/admin/")) (not (in .RelPermalink "/login/")) (not (in .RelPermalink "/register/")) (not (in .RelPermalink "/site_join_type_choice/")) (not (in .RelPermalink "/community/")) (not (in .RelPermalink "/tags/")) (not (in .RelPermalink "/categories/")) (not (in .RelPermalink "/authors/")) -}}
+      {{- if and (not .IsHome) (ne .Params.private true) (ne .Params.robots "noindex, nofollow") (not (in .RelPermalink "/admin/")) (not (in .RelPermalink "/login/")) (not (in .RelPermalink "/register/")) (not (in .RelPermalink "/site_join_type_choice/")) (not (in .RelPermalink "/community/")) (not (in .RelPermalink "/tags/")) (not (in .RelPermalink "/categories/")) (not (in .RelPermalink "/authors/")) -}}
     <item>
       <title>{{ .Title }}</title>
       <link>{{ .Permalink }}</link>
@@ -25,34 +25,6 @@
       <guid isPermaLink="true">{{ .Permalink }}</guid>
       <description>{{ .Description | default .Summary | plainify }}</description>
       <category>불면증</category>
-    </item>
-      {{- end -}}
-    {{- end -}}
-
-    {{/* 2. Auto-Published Clinical Columns (AEO / GEO / SEO) */}}
-    {{- with hugo.Data.healim_community_hub -}}
-      {{- range .columns -}}
-    <item>
-      <title>[칼럼] {{ .title }}</title>
-      <link>https://healim-insomnia.com/columns/?id={{ .id }}</link>
-      <pubDate>{{ now.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</pubDate>
-      <author>healim@healim.com (해아림한의원 전문의료진)</author>
-      <guid isPermaLink="false">https://healim-insomnia.com/columns/?id={{ .id }}</guid>
-      <description>{{ .summary | default .title | plainify }}</description>
-      <category>불면증 칼럼</category>
-    </item>
-      {{- end -}}
-
-      {{/* 3. Auto-Published Clinical FAQs (AEO / GEO / SEO) */}}
-      {{- range .faq -}}
-    <item>
-      <title>[FAQ] {{ .title }}</title>
-      <link>https://healim-insomnia.com/faq/?id={{ .id }}</link>
-      <pubDate>{{ now.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</pubDate>
-      <author>healim@healim.com (해아림한의원 전문의료진)</author>
-      <guid isPermaLink="false">https://healim-insomnia.com/faq/?id={{ .id }}</guid>
-      <description>{{ .summary | default .title | plainify }}</description>
-      <category>불면증 FAQ</category>
     </item>
       {{- end -}}
     {{- end -}}

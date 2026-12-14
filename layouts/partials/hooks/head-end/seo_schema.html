@@ -1,5 +1,4 @@
-{{/* Canonical URL & SEO / AEO / GEO Meta Tags */}}
-<link rel="canonical" href="{{ with .Params.canonical }}{{ . }}{{ else }}https://healim-insomnia.com{{ .RelPermalink }}{{ end }}" />
+{{/* SEO / AEO / GEO Meta Tags (Single canonical tag is emitted by Hugo Blox head) */}}
 <meta name="naver-site-verification" content="5ce75aa33f9b660a1a913692d56767ddbd7f7453" />
 
 {{/* Primary Meta Tags for Google, Naver, and Generative AI (GEO/AEO) */}}
@@ -10,7 +9,7 @@
 <meta name="coverage" content="전국" />
 <meta name="distribution" content="Global" />
 <meta name="rating" content="General" />
-{{- if or .Params.private (eq .Params.robots "noindex, nofollow") (in .RelPermalink "/admin/") (in .RelPermalink "/login/") (in .RelPermalink "/register/") (in .RelPermalink "/site_join_type_choice/") -}}
+{{- if or .Params.private (eq .Params.robots "noindex, nofollow") (in .RelPermalink "/admin/") (in .RelPermalink "/login/") (in .RelPermalink "/register/") (in .RelPermalink "/site_join_type_choice/") (in .RelPermalink "/community/") -}}
 <meta name="robots" content="noindex, nofollow" />
 {{- else -}}
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -474,7 +473,7 @@
             "@type": "MedicalWebPage",
             "headline": {{ $col.title | jsonify | safeJS }},
             "description": {{ $col.summary | jsonify | safeJS }},
-            "url": {{ printf "https://healim-insomnia.com/columns/?id=%s" $col.id | jsonify | safeJS }},
+            "url": {{ printf "https://healim-insomnia.com/columns/#col-%s" $col.id | jsonify | safeJS }},
             "author": {
               "@id": "https://healim-insomnia.com/#physician"
             },

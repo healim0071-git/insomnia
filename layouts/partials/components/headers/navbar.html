@@ -37,8 +37,8 @@
 
     <!-- Right Member Utility Links (로그인 / 회원가입) -->
     <div class="healim-auth-links" id="healim-top-auth">
-      <a href="/login/" class="auth-btn-login">로그인</a>
-      <a href="/site_join_type_choice/" class="auth-btn-register">회원가입</a>
+      <a href="/login/" rel="nofollow" class="auth-btn-login">로그인</a>
+      <a href="/site_join_type_choice/" rel="nofollow" class="auth-btn-register">회원가입</a>
     </div>
   </div>
 
@@ -74,10 +74,10 @@
               {{ if eq .Name "커뮤니티" }}
               <!-- Desktop Dropdown Menu (healim-tic 1:1 rectangular box) -->
               <ul class="healim-sub-dropdown">
-                <li><a href="/faq">FAQ 불면증 치료 정보</a></li>
-                <li><a href="/reviews">불면증 치료후기</a></li>
-                <li><a href="/youtube">불면증 유튜브</a></li>
-                <li><a href="/columns">불면증 치료 칼럼</a></li>
+                <li><a href="/faq/">FAQ 불면증 치료 정보</a></li>
+                <li><a href="/reviews/">불면증 치료후기</a></li>
+                <li><a href="/youtube/">불면증 유튜브</a></li>
+                <li><a href="/columns/">불면증 치료 칼럼</a></li>
                 <li><a href="https://www.healim.com/5-6">한약과 비용고시</a></li>
               </ul>
               {{ end }}
@@ -131,13 +131,13 @@
       }
 
       // Logged out guest state
-      authBox.innerHTML = '<a href="/login/?back_url=' + encodedBackUrl + '" class="auth-btn-login">로그인</a>' +
-        '<a href="/site_join_type_choice/?back_url=' + encodedBackUrl + '" class="auth-btn-register hidden sm:inline-flex">회원가입</a>';
+      authBox.innerHTML = '<a href="/login/?back_url=' + encodedBackUrl + '" rel="nofollow" class="auth-btn-login">로그인</a>' +
+        '<a href="/site_join_type_choice/?back_url=' + encodedBackUrl + '" rel="nofollow" class="auth-btn-register hidden sm:inline-flex">회원가입</a>';
 
       if (drawerBox) {
         drawerBox.innerHTML = '<div class="mobile-drawer-guest-card" style="display:flex; gap:8px; width:100%; padding:0.5rem 0;">' +
-          '<a href="/login/?back_url=' + encodedBackUrl + '" style="flex:1; text-align:center; background:#1c6e78; color:#fff !important; font-weight:700; font-size:13px; padding:8px 0; border-radius:6px; text-decoration:none; box-shadow:0 2px 6px rgba(28,110,120,0.2);">로그인</a>' +
-          '<a href="/site_join_type_choice/?back_url=' + encodedBackUrl + '" style="flex:1; text-align:center; background:#f2f6f7; color:#0d3a42 !important; font-weight:700; font-size:13px; padding:8px 0; border-radius:6px; text-decoration:none; border:1px solid #badfe3;">회원가입</a>' +
+          '<a href="/login/?back_url=' + encodedBackUrl + '" rel="nofollow" style="flex:1; text-align:center; background:#1c6e78; color:#fff !important; font-weight:700; font-size:13px; padding:8px 0; border-radius:6px; text-decoration:none; box-shadow:0 2px 6px rgba(28,110,120,0.2);">로그인</a>' +
+          '<a href="/site_join_type_choice/?back_url=' + encodedBackUrl + '" rel="nofollow" style="flex:1; text-align:center; background:#f2f6f7; color:#0d3a42 !important; font-weight:700; font-size:13px; padding:8px 0; border-radius:6px; text-decoration:none; border:1px solid #badfe3;">회원가입</a>' +
           '</div>';
       }
     }

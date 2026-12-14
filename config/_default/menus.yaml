@@ -16,5 +16,5 @@ main:
     url: /insomnia-treatment/
     weight: 50
   - name: 커뮤니티
-    url: /community/
+    url: /columns/
     weight: 60

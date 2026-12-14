@@ -24,22 +24,22 @@ sections:
         <div class="community-tabs-container">
         <ul class="community-tabs-list" id="communityTabList">
         <li>
-        <a href="/faq" class="community-tab-btn " data-tab="faq" style="text-decoration:none;">
+        <a href="/faq/" class="community-tab-btn " data-tab="faq" style="text-decoration:none;">
         FAQ 불면증 치료 정보
         </a>
         </li>
         <li>
-        <a href="/reviews" class="community-tab-btn " data-tab="reviews" style="text-decoration:none;">
+        <a href="/reviews/" class="community-tab-btn " data-tab="reviews" style="text-decoration:none;">
         불면증 치료후기 <span class="lock-tag">🔒</span>
         </a>
         </li>
         <li>
-        <a href="/youtube" class="community-tab-btn active" data-tab="youtube" style="text-decoration:none;">
+        <a href="/youtube/" class="community-tab-btn active" data-tab="youtube" style="text-decoration:none;">
         불면증 유튜브
         </a>
         </li>
         <li>
-        <a href="/columns" class="community-tab-btn " data-tab="columns" style="text-decoration:none;">
+        <a href="/columns/" class="community-tab-btn " data-tab="columns" style="text-decoration:none;">
         불면증 치료 칼럼
         </a>
         </li>

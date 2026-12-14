@@ -89,7 +89,7 @@ cascade:
 
 outputs:
   home: [HTML, RSS, backlinks]
-  section: [HTML, RSS]
+  section: [HTML]
 
 ############################
 ## ADVANCED
