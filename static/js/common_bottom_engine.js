@@ -21,7 +21,7 @@
             var kept = (JSON.parse(rawC) || []).filter(function(p) {
               if (!p || !p.id) return false;
               var sid = String(p.id);
-              return p.isEdited === true || p.isManualCustom === true ||
+              return p.isEdited === true || p.isManualCustom === true || p.isManualInstantPublish === true ||
                 (p.isCustom === true && !p.isAutoPublished && !/^(faq-auto-|col-auto-|col-p51-|faq-hub-|col-hub-|faq-sched-|col-sched-|rev-sched-|reviews-\d{10,})/.test(sid));
             });
             safeSet(cKey, JSON.stringify(kept));
@@ -395,7 +395,7 @@
     // If hub data hasn't finished loading yet on a cold visit, load it once and open modal seamlessly
     var loadHub = (window.HealimCloudDB && typeof window.HealimCloudDB.getHubData === 'function')
       ? window.HealimCloudDB.getHubData(false)
-      : fetch('/data/healim_community_hub.json?v=20261206_insomnia_v3').then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; });
+      : fetch('/data/healim_community_hub.json?v=20261225_rev66').then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; });
 
     loadHub.then(function(data) {
       if (data) hydrateHubCache(data);
@@ -523,7 +523,7 @@
     function isGenuineManualBottomPost(p) {
       if (!p || !p.id) return false;
       var sid = String(p.id);
-      if (p.isEdited === true || p.isManualCustom === true) return true;
+      if (p.isEdited === true || p.isManualCustom === true || p.isManualInstantPublish === true) return true;
       return p.isCustom === true && !p.isAutoPublished && !/^(faq-auto-|col-auto-|col-p51-|faq-hub-|col-hub-|faq-sched-|col-sched-|rev-sched-|reviews-\d{10,})/.test(sid);
     }
 
@@ -772,12 +772,14 @@
             '<span><strong>불면증 치료칼럼 자동 발행</strong>: 주 4~5회 (오전 08:00~11:00 랜덤)</span>' +
             '<span class="text-[#888888] mx-1">|</span>' +
             '<span id="autoColumnNextScheduleText" class="text-[#1c6e78] font-semibold">다음 예정: 확인 중...</span>' +
-            '<button type="button" id="btnTriggerColumnPublish" onclick="triggerAutoColumnPublishManual()" class="ml-1 text-xs px-2.5 py-1 bg-white border border-[#badfe3] rounded hover:bg-[#eaf3f4] text-[#1c6e78] font-bold transition-colors shadow-2xs" title="스케줄 대기 없이 지금 즉시 1편 자동 발행">⚡ 즉시 1편 발행</button>' +
+            '<button type="button" id="btnTriggerColumnPublish" onclick="triggerAutoColumnPublishManual()" class="ml-1 text-xs px-2.5 py-1 bg-white border border-[#badfe3] rounded hover:bg-[#eaf3f4] text-[#1c6e78] font-bold transition-colors shadow-2xs" title="현재 브라우저 미리보기용 즉시 1편 발행">⚡ 즉시 1편 발행</button>' +
+            '<a href="https://github.com/healim0071-git/insomnia/actions/workflows/auto-publish.yml" target="_blank" rel="noopener noreferrer" class="ml-1 text-xs px-2.5 py-1 bg-[#0d3a42] text-white rounded hover:bg-[#1c6e78] font-bold transition-colors shadow-2xs no-underline" title="토큰 없이 PC·모바일·모든 방문자에게 100% 공식 즉시발행 (Run workflow 클릭)">🌐 PC·모바일 공식발행 ↗</a>' +
             '<button type="button" id="btnOpenCustomTitleColumnModal" onclick="openCustomTitleColumnModal()" class="ml-1 text-xs px-2.5 py-1 bg-[#1c6e78] text-white rounded hover:bg-[#0d3a42] font-bold transition-colors shadow-2xs" title="제목을 직접 입력하여 맞춤 임상 칼럼 생성 및 발행">✍️ 제목설정발행</button>' +
             '<button type="button" onclick="forceSyncAllCommunity(\'columns\')" class="ml-1 text-xs px-2.5 py-1 bg-[#1c6e78] text-white rounded hover:bg-[#0d3a42] font-bold transition-colors shadow-2xs" title="칼럼 카테고리 최신 SSOT 즉시 동기화">🔄 최신 동기화</button>';
           colBadge.dataset.hydrated = '1';
         }
         colBadge.style.display = 'flex';
+        if (typeof window.checkAndRunAutoColumnPublish === 'function') { try { window.checkAndRunAutoColumnPublish(false); } catch(e) {} }
       } else {
         colBadge.innerHTML = '';
         delete colBadge.dataset.hydrated;
@@ -794,11 +796,13 @@
             '<span><strong>불면증 FAQ 자동 발행</strong>: 주 2~3회 (오전 08:00~11:00 랜덤)</span>' +
             '<span class="text-[#888888] mx-1">|</span>' +
             '<span id="autoFaqNextScheduleText" class="text-[#1c6e78] font-semibold">다음 예정: 확인 중...</span>' +
-            '<button type="button" id="btnTriggerFaqPublish" onclick="triggerAutoFaqPublishManual()" class="ml-1 text-xs px-2.5 py-1 bg-white border border-[#badfe3] rounded hover:bg-[#eaf3f4] text-[#1c6e78] font-bold transition-colors shadow-2xs" title="스케줄 대기 없이 지금 즉시 1편 자동 발행">⚡ 즉시 1편 발행</button>' +
+            '<button type="button" id="btnTriggerFaqPublish" onclick="triggerAutoFaqPublishManual()" class="ml-1 text-xs px-2.5 py-1 bg-white border border-[#badfe3] rounded hover:bg-[#eaf3f4] text-[#1c6e78] font-bold transition-colors shadow-2xs" title="현재 브라우저 미리보기용 즉시 1편 발행">⚡ 즉시 1편 발행</button>' +
+            '<a href="https://github.com/healim0071-git/insomnia/actions/workflows/auto-publish.yml" target="_blank" rel="noopener noreferrer" class="ml-1 text-xs px-2.5 py-1 bg-[#0d3a42] text-white rounded hover:bg-[#1c6e78] font-bold transition-colors shadow-2xs no-underline" title="토큰 없이 PC·모바일·모든 방문자에게 100% 공식 즉시발행 (Run workflow 클릭)">🌐 PC·모바일 공식발행 ↗</a>' +
             '<button type="button" onclick="forceSyncAllCommunity(\'faq\')" class="ml-1 text-xs px-2.5 py-1 bg-[#1c6e78] text-white rounded hover:bg-[#0d3a42] font-bold transition-colors shadow-2xs" title="FAQ 카테고리 최신 SSOT 즉시 동기화">🔄 최신 동기화</button>';
           faqBadge.dataset.hydrated = '1';
         }
         faqBadge.style.display = 'flex';
+        if (typeof window.checkAndRunAutoFaqPublish === 'function') { try { window.checkAndRunAutoFaqPublish(false); } catch(e) {} }
       } else {
         faqBadge.innerHTML = '';
         delete faqBadge.dataset.hydrated;
@@ -815,11 +819,13 @@
             '<span><strong>불면증 치료후기 자동 발행</strong>: 4개월당 2~6회 (랜덤 일시)</span>' +
             '<span class="text-[#888888] mx-1">|</span>' +
             '<span id="autoReviewNextScheduleText" class="text-[#1c6e78] font-semibold">다음 예정: 확인 중...</span>' +
-            '<button type="button" id="btnTriggerReviewPublish" onclick="triggerAutoReviewPublishManual()" class="ml-1 text-xs px-2.5 py-1 bg-white border border-[#badfe3] rounded hover:bg-[#eaf3f4] text-[#1c6e78] font-bold transition-colors shadow-2xs" title="스케줄 대기 없이 지금 즉시 1편 자동 발행">⚡ 즉시 1편 발행</button>' +
+            '<button type="button" id="btnTriggerReviewPublish" onclick="triggerAutoReviewPublishManual()" class="ml-1 text-xs px-2.5 py-1 bg-white border border-[#badfe3] rounded hover:bg-[#eaf3f4] text-[#1c6e78] font-bold transition-colors shadow-2xs" title="현재 브라우저 미리보기용 즉시 1편 발행">⚡ 즉시 1편 발행</button>' +
+            '<a href="https://github.com/healim0071-git/insomnia/actions/workflows/auto-publish.yml" target="_blank" rel="noopener noreferrer" class="ml-1 text-xs px-2.5 py-1 bg-[#0d3a42] text-white rounded hover:bg-[#1c6e78] font-bold transition-colors shadow-2xs no-underline" title="토큰 없이 PC·모바일·모든 방문자에게 100% 공식 즉시발행 (Run workflow 클릭)">🌐 PC·모바일 공식발행 ↗</a>' +
             '<button type="button" onclick="forceSyncAllCommunity(\'reviews\')" class="ml-1 text-xs px-2.5 py-1 bg-[#1c6e78] text-white rounded hover:bg-[#0d3a42] font-bold transition-colors shadow-2xs" title="치료후기 카테고리 최신 SSOT 즉시 동기화">🔄 최신 동기화</button>';
           revBadge.dataset.hydrated = '1';
         }
         revBadge.style.display = 'flex';
+        if (typeof window.checkAndRunAutoReviewPublish === 'function') { try { window.checkAndRunAutoReviewPublish(false); } catch(e) {} }
       } else {
         revBadge.innerHTML = '';
         delete revBadge.dataset.hydrated;

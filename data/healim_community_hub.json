@@ -1,7 +1,7 @@
 {
   "version": "2026.12.06-insomnia-ssot-v1",
   "site": "healim-insomnia",
-  "updated_at": "2026-12-06T06:16:07.320Z",
+  "updated_at": 1798190212693,
   "columns": [
     {
       "id": "col-hub-78-1796343703000",
@@ -1801,6 +1801,21 @@
     }
   ],
   "reviews": [
+    {
+      "id": "rev-hub-66-1798189200000",
+      "poolId": "ins-auto-rev-3",
+      "category": "경추/두개천골",
+      "author": "40대 설계사 윤OO 님",
+      "date": "2026.12.25",
+      "views": 184,
+      "image": "/images/reviews/review_3.jpg",
+      "title": "후두부 압박감과 거북목이 동반된 만성 불면, CST와 한약으로 풀렸습니다",
+      "content": "도면 작업으로 하루 종일 고개를 숙이고 일하다 보니 뒷목과 뒤통수가 묵직하게 조여 오며 밤에 베개를 베고 누워도 영 편하지 않아 1년 넘게 선잠만 잤습니다.\n\n해아림한의원에서 상부 경추 긴장과 두경부 근막 경직이 수면을 방해한다는 설명을 듣고 맞춤 한약과 두개천골요법(CST)을 함께 받았습니다. 목과 머리 뒤쪽의 묵직함이 풀리면서 밤잠이 훨씬 깊어졌고 아침 개운함이 몰라보게 달라졌습니다.",
+      "hasTreatment": true,
+      "treatmentType": "한약 + 두개천골요법 CST",
+      "createdAt": 1798189200000,
+      "updatedAt": 1798189200000
+    },
     {
       "id": "rev-hub-65-1796280299000",
       "poolId": "ins-rev-1",

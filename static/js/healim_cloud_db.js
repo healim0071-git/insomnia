@@ -17,7 +17,7 @@
 
   var DEFAULT_CLOUD_DB_URL = '';
   var STORAGE_KEY_CONFIG = 'healim_insomnia_cloud_db_url';
-  var HUB_ASSET_VERSION = '20261206_insomnia_v1';
+  var HUB_ASSET_VERSION = '20261225_rev66';
   var HUB_TTL_MS = 60000;
 
   var callbacks = [];

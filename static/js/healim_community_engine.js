@@ -11,7 +11,7 @@
             window.__HEALIM_COMMUNITY_ENGINE_LOADED = true;
           }
 
-          var HUB_BOARD_VERSIONS = {"faq":"a6af9ab6c7","columns":"9868144717","reviews":"d86aa541d8","youtube":"986c7adfa1"};
+          var HUB_BOARD_VERSIONS = {"faq":"a6af9ab6c7","columns":"9868144717","reviews":"f0ccbf7c3b","youtube":"986c7adfa1"};
           window.__HEALIM_INSOMNIA_BOARD_VERSIONS__ = HUB_BOARD_VERSIONS;
 
           function isManualUserPostForCleanup(p) {
@@ -655,6 +655,21 @@
         window.defaultFaqData = defaultFaqData;
 
         var defaultReviewsData = [
+          {
+                    "id": "rev-hub-66-1798189200000",
+                    "poolId": "ins-auto-rev-3",
+                    "category": "경추/두개천골",
+                    "author": "40대 설계사 윤OO 님",
+                    "date": "2026.12.25",
+                    "views": 184,
+                    "image": "/images/reviews/review_3.jpg",
+                    "title": "후두부 압박감과 거북목이 동반된 만성 불면, CST와 한약으로 풀렸습니다",
+                    "content": "도면 작업으로 하루 종일 고개를 숙이고 일하다 보니 뒷목과 뒤통수가 묵직하게 조여 오며 밤에 베개를 베고 누워도 영 편하지 않아 1년 넘게 선잠만 잤습니다.\n\n해아림한의원에서 상부 경추 긴장과 두경부 근막 경직이 수면을 방해한다는 설명을 듣고 맞춤 한약과 두개천골요법(CST)을 함께 받았습니다. 목과 머리 뒤쪽의 묵직함이 풀리면서 밤잠이 훨씬 깊어졌고 아침 개운함이 몰라보게 달라졌습니다.",
+                    "hasTreatment": true,
+                    "treatmentType": "한약 + 두개천골요법 CST",
+                    "createdAt": 1798189200000,
+                    "updatedAt": 1798189200000
+          },
           {
                     "id": "rev-hub-65-1796280299000",
                     "poolId": "ins-rev-1",
@@ -3935,7 +3950,7 @@
             // Reuse shared deduplicated fetch from HealimCloudDB (eliminates redundant 600KB downloads)
             var hubPromise = (window.HealimCloudDB && typeof window.HealimCloudDB.getHubData === 'function')
               ? window.HealimCloudDB.getHubData(!!force)
-              : fetch('/data/healim_community_hub.json?v=20261206_insomnia_v1' + (force ? ('&t=' + Date.now()) : ''))
+              : fetch('/data/healim_community_hub.json?v=20261225_rev66' + (force ? ('&t=' + Date.now()) : ''))
                   .then(function(res) { if (!res.ok) throw new Error('Static hub offline'); return res.json(); })
                   .then(function(json) { return json ? (json.data || json) : null; });
 
@@ -4456,10 +4471,22 @@
           if (isGenuineManualPost(p)) addPostItem(p);
         });
 
-        // 3. Single Source of Truth (SSOT) - Official 78 Columns / 39 FAQs / 65 Reviews (Absolute Core)
-        // Guarantees PC & Mobile match 100% identically!
-        if (Array.isArray(fallback)) {
-          fallback.forEach(addPostItem);
+        // 3. Single Source of Truth (SSOT) - Prefer live Server Hub JSON (/data/healim_community_hub.json) over inline fallback
+        // Guarantees PC, Mobile, and GitHub Actions official posts match 100% identically!
+        var liveHubList = null;
+        try {
+          if (typeof HealimUniversalSync !== 'undefined' && typeof HealimUniversalSync.getInMemoryHubData === 'function') {
+            var uhd = HealimUniversalSync.getInMemoryHubData();
+            if (uhd && Array.isArray(uhd[key]) && uhd[key].length > 0) liveHubList = uhd[key];
+          }
+          if (!liveHubList && window.HealimCloudDB && typeof window.HealimCloudDB.getData === 'function') {
+            var cdd = window.HealimCloudDB.getData();
+            if (cdd && Array.isArray(cdd[key]) && cdd[key].length > 0) liveHubList = cdd[key];
+          }
+        } catch(e) {}
+        var authoritativeSeed = (liveHubList && liveHubList.length > 0) ? liveHubList : fallback;
+        if (Array.isArray(authoritativeSeed)) {
+          authoritativeSeed.forEach(addPostItem);
         }
 
         // 4. Deterministic Universal Scheduled Auto-Published Posts (100% identical across PC & Mobile)
